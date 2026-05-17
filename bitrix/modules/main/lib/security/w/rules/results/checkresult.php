@@ -1,0 +1,1 @@
+<? namespace Bitrix\Main\Security\W\Rules\Results; class CheckResult extends RuleResult{ protected $_1015768241; protected $_1825996741; public function __construct($_1015768241, $_1825996741){ $this->_1015768241= $_1015768241; $this->_1825996741= $_1825996741;} public function isSuccess(){ return $this->_1015768241;}  public function getAction(){ return $this->_1825996741;}}?>

@@ -1,0 +1,11 @@
+<?
+$aMenuLinks = Array(
+	Array(
+		"Полезная информация", 
+		"/poleznaya-informatsiya/index.php", 
+		Array(), 
+		Array(), 
+		"" 
+	)
+);
+?>

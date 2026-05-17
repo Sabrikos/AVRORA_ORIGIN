@@ -1,0 +1,280 @@
+
+07.04.2020 17:55:36 START UPDATE 1.0.0 -> 1.0.1
+
+
+07.04.2020 17:55:39 START UPDATE 1.0.1 -> 1.0.2
+
+
+07.04.2020 17:55:42 START UPDATE 1.0.2 -> 1.0.3
+
+
+07.04.2020 17:55:44 START UPDATE 1.0.3 -> 1.0.4
+
+
+07.04.2020 17:55:46 START UPDATE 1.0.4 -> 1.0.5
+
+
+07.04.2020 17:55:50 START UPDATE 1.0.5 -> 1.0.6
+
+
+07.04.2020 17:56:17 START UPDATE 1.0.6 -> 1.0.7
+
+
+07.04.2020 17:56:20 START UPDATE 1.0.7 -> 1.0.8
+
+
+07.04.2020 17:56:23 START UPDATE 1.0.8 -> 1.0.9
+
+
+07.04.2020 17:56:27 START UPDATE 1.0.9 -> 1.0.10
+
+
+07.04.2020 17:56:31 START UPDATE 1.0.10 -> 1.0.11
+
+
+07.04.2020 17:56:35 START UPDATE 1.0.11 -> 1.0.12
+
+
+07.04.2020 17:56:38 START UPDATE 1.0.12 -> 1.1.0
+
+
+07.04.2020 17:56:42 START UPDATE 1.1.0 -> 1.1.1
+
+
+07.04.2020 17:56:46 START UPDATE 1.1.1 -> 1.1.2
+
+
+07.04.2020 17:56:51 START UPDATE 1.1.2 -> 1.1.3
+
+
+07.04.2020 17:56:54 START UPDATE 1.1.3 -> 1.1.4
+
+
+07.04.2020 17:56:57 START UPDATE 1.1.4 -> 1.1.5
+
+
+07.04.2020 17:57:02 START UPDATE 1.1.5 -> 1.1.6
+
+
+07.04.2020 17:57:10 START UPDATE 1.1.6 -> 1.1.7
+
+
+07.04.2020 17:57:15 START UPDATE 1.1.7 -> 1.2.0
+
+
+07.04.2020 17:57:17 START UPDATE 1.2.0 -> 1.2.1
+
+
+07.04.2020 17:57:19 START UPDATE 1.2.1 -> 1.2.9
+
+
+07.04.2020 17:57:23 START UPDATE 1.2.9 -> 1.3.0
+
+
+07.04.2020 17:57:26 START UPDATE 1.3.0 -> 1.3.1
+
+
+07.04.2020 17:57:33 START UPDATE 1.3.1 -> 1.4.0
+
+
+07.04.2020 17:57:36 START UPDATE 1.4.0 -> 1.4.1
+
+
+07.04.2020 17:57:40 START UPDATE 1.4.1 -> 1.4.2
+
+
+07.04.2020 17:57:44 START UPDATE 1.4.2 -> 1.4.3
+
+
+07.04.2020 17:57:47 START UPDATE 1.4.3 -> 1.4.4
+
+
+07.04.2020 17:57:51 START UPDATE 1.4.4 -> 1.4.5
+
+
+07.04.2020 17:57:54 START UPDATE 1.4.5 -> 1.4.6
+
+
+07.04.2020 17:57:57 START UPDATE 1.4.6 -> 1.4.7
+
+
+07.04.2020 17:58:01 START UPDATE 1.4.7 -> 1.5.0
+
+
+07.04.2020 17:58:05 START UPDATE 1.5.0 -> 1.5.1
+
+
+07.04.2020 17:58:08 START UPDATE 1.5.1 -> 1.5.2
+
+
+07.04.2020 17:58:12 START UPDATE 1.5.2 -> 1.6.0
+
+
+07.04.2020 17:58:14 START UPDATE 1.6.0 -> 1.6.1
+
+
+07.04.2020 17:58:17 START UPDATE 1.6.1 -> 1.6.2
+
+
+07.04.2020 17:58:20 START UPDATE 1.6.2 -> 1.6.3
+
+
+07.04.2020 17:58:23 START UPDATE 1.6.3 -> 1.7.0
+
+
+07.04.2020 17:58:27 START UPDATE 1.7.0 -> 1.7.1
+
+
+07.04.2020 17:58:31 START UPDATE 1.7.1 -> 1.7.2
+
+
+07.04.2020 17:58:35 START UPDATE 1.7.2 -> 1.7.3
+
+
+07.04.2020 17:58:38 START UPDATE 1.7.3 -> 1.7.4
+
+
+07.04.2020 17:58:41 START UPDATE 1.7.4 -> 1.7.5
+
+
+19.12.2020 14:51:28 START UPDATE 1.7.5 -> 1.7.6
+
+19.12.2020 14:51:29 Update /ajax/js_item_detail.php
+19.12.2020 14:51:29 Update /ajax/fast_view.php
+19.12.2020 14:51:29 Update /ajax/js_item_detail.php
+19.12.2020 14:51:29 Update /ajax/fast_view.php
+
+19.12.2020 14:51:31 START UPDATE 1.7.6 -> 1.7.7
+
+19.12.2020 14:51:32 Update /ajax/js_item_detail.php
+19.12.2020 14:51:32 Update /include/mainpage/comp_catalog_sections.php
+19.12.2020 14:51:32 Update /.top_catalog_wide.menu_ext.php
+19.12.2020 14:51:34 Update /ajax/js_item_detail.php
+
+19.12.2020 14:51:38 START UPDATE 1.7.7 -> 1.7.8
+
+19.12.2020 14:51:38 Update /ajax/form.php
+19.12.2020 14:51:38 Update /ajax/fast_view.php
+19.12.2020 14:51:38 Update /form/index.php
+19.12.2020 14:51:38 Update /include/mainpage/comp_instagramm.php
+19.12.2020 14:51:38 Update /.top_catalog_wide.menu_ext.php
+19.12.2020 14:51:38 Update /catalog/.left.menu_ext.php
+19.12.2020 14:51:38 Create user_field UF_CATALOG_ICON
+
+19.12.2020 14:51:38 Update /ajax/form.php
+19.12.2020 14:51:38 Update /ajax/fast_view.php
+19.12.2020 14:51:38 Create user_field UF_CATALOG_ICON
+
+19.12.2020 14:51:38 FINISH UPDATE 1.7.7 -> 1.7.8
+
+
+19.12.2020 14:51:40 START UPDATE 1.7.8 -> 1.7.9
+
+19.12.2020 14:51:41 Update /ajax/productStoreAmount.php
+19.12.2020 14:51:41 Update /ajax/productStoreAmount.php
+19.12.2020 14:51:41 FINISH UPDATE 1.7.8 -> 1.7.9
+
+
+19.12.2020 14:51:42 START UPDATE 1.7.9 -> 1.7.10
+
+19.12.2020 14:51:43 Update /ajax/js_item_detail.php
+19.12.2020 14:51:43 Update /ajax/productStoreAmountCompact.php
+19.12.2020 14:51:43 Update /ajax/js_item_detail.php
+19.12.2020 14:51:43 Update /ajax/productStoreAmountCompact.php
+19.12.2020 14:51:43 FINISH UPDATE 1.7.9 -> 1.7.10
+
+
+19.12.2020 14:51:45 START UPDATE 1.7.10 -> 1.7.11
+
+19.12.2020 14:51:45 Update /include/footer/comp_viewed.php
+19.12.2020 14:51:45 Update /include/news.detail.products_block.php
+19.12.2020 14:51:45 Update /include/news.detail.products_slider.php
+19.12.2020 14:51:45 FINISH UPDATE 1.7.10 -> 1.7.11
+
+
+19.12.2020 14:51:46 START UPDATE 1.7.11 -> 1.7.12
+
+19.12.2020 14:51:47 FINISH UPDATE 1.7.11 -> 1.7.12
+
+
+19.12.2020 14:51:49 START UPDATE 1.7.12 -> 1.8.0
+
+19.12.2020 14:51:49 Update /include/news.detail.products_block.php
+19.12.2020 14:51:49 Update /include/news.detail.products_slider.php
+19.12.2020 14:51:49 Update /include/mainpage/comp_catalog_ajax.php
+19.12.2020 14:51:49 Update /ajax/js_item_detail.php
+19.12.2020 14:51:49 Update /include/comp_basket_bigdata.php
+19.12.2020 14:51:49 Create user_field UF_CATALOG_ICON
+
+19.12.2020 14:51:50 IBLOCK_TYPE: 17. Add EXTENDED_REVIEWS_COUNT property=545
+19.12.2020 14:51:50 IBLOCK_TYPE: 17. Add EXTENDED_REVIEWS_RAITING property=546
+19.12.2020 14:51:50 Update /include/news.detail.products_block.php
+19.12.2020 14:51:50 Update /include/news.detail.products_slider.php
+19.12.2020 14:51:50 Update /include/mainpage/comp_catalog_ajax.php
+19.12.2020 14:51:50 Update /ajax/js_item_detail.php
+19.12.2020 14:51:50 Update /include/comp_basket_bigdata.php
+19.12.2020 14:51:50 Create user_field UF_CATALOG_ICON
+
+19.12.2020 14:51:50 IBLOCK_TYPE: 41. Add EXTENDED_REVIEWS_COUNT property=547
+19.12.2020 14:51:50 IBLOCK_TYPE: 41. Add EXTENDED_REVIEWS_RAITING property=548
+19.12.2020 14:51:50 FINISH UPDATE 1.7.12 -> 1.8.0
+
+
+19.12.2020 14:51:51 START UPDATE 1.8.0 -> 1.8.1
+
+19.12.2020 14:51:52 Update /ajax/form.php
+19.12.2020 14:51:52 Update /ajax/review.php
+19.12.2020 14:51:52 Update /form/index.php
+19.12.2020 14:51:54 Update /home/r/roman61/kamenvsemru/public_html//company/reviews/index.php
+19.12.2020 14:51:54 add /include/mainpage/comp_reviews.php
+19.12.2020 14:51:54 Update /indexblocks_index1.php
+19.12.2020 14:51:54 Update /indexblocks_index2.php
+19.12.2020 14:51:54 Update /indexblocks_index3.php
+19.12.2020 14:51:54 Update /indexblocks_index4.php
+19.12.2020 14:51:54 Update /ajax/form.php
+19.12.2020 14:51:54 Update /ajax/review.php
+19.12.2020 14:51:54 Update /form/index.php
+19.12.2020 14:51:55 add /include/mainpage/comp_reviews.php
+19.12.2020 14:51:55 Update /indexblocks_index1.php
+19.12.2020 14:51:55 Update /indexblocks_index2.php
+19.12.2020 14:51:55 Update /indexblocks_index3.php
+19.12.2020 14:51:55 Update /indexblocks_index4.php
+19.12.2020 14:51:55 FINISH UPDATE 1.8.0 -> 1.8.1
+
+
+19.12.2020 14:51:57 START UPDATE 1.8.1 -> 1.8.2
+
+19.12.2020 14:51:57 Update /ajax/action_basket.php
+19.12.2020 14:51:57 Update /ajax/item.php
+19.12.2020 14:51:57 Update /ajax/action_basket.php
+19.12.2020 14:51:57 Update /ajax/item.php
+19.12.2020 14:51:57 FINISH UPDATE 1.8.1 -> 1.8.2
+
+
+19.12.2020 14:51:58 START UPDATE 1.8.2 -> 1.8.3
+
+19.12.2020 14:51:59 FINISH UPDATE 1.8.2 -> 1.8.3
+
+
+19.12.2020 14:52:00 START UPDATE 1.8.3 -> 1.8.4
+
+19.12.2020 14:52:01 FINISH UPDATE 1.8.3 -> 1.8.4
+
+
+19.12.2020 14:52:03 START UPDATE 1.8.4 -> 1.8.5
+
+19.12.2020 14:52:04 Update /ajax/one_click_buy.php
+19.12.2020 14:52:04 Update /ajax/one_click_buy_basket.php
+19.12.2020 14:52:04 Update /include/offer_detail.php
+19.12.2020 14:52:04 Update /include/offer_text.php
+19.12.2020 14:52:04 Update /ajax/one_click_buy.php
+19.12.2020 14:52:04 Update /ajax/one_click_buy_basket.php
+19.12.2020 14:52:04 Update /include/offer_detail.php
+19.12.2020 14:52:04 Update /include/offer_text.php
+19.12.2020 14:52:04 FINISH UPDATE 1.8.4 -> 1.8.5
+
+
+19.12.2020 14:52:05 START UPDATE 1.8.5 -> 1.8.6
+
+19.12.2020 14:52:05 FINISH UPDATE 1.8.5 -> 1.8.6
+

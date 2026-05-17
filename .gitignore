@@ -1,0 +1,37 @@
+# Local editor/runtime files
+.vscode/*
+!.vscode/php-router.php
+!.vscode/bitrix-cli-bootstrap.php
+*.log
+*.err
+
+# Bitrix runtime/cache
+/bitrix/cache/
+/bitrix/managed_cache/
+/bitrix/stack_cache/
+/bitrix/html_pages/
+/bitrix/tmp/
+/bitrix/backup/
+/bitrix/updates/
+/bitrix/modules/updater_partner.log
+/bitrix/site_checker_*.log
+
+# Generated image cache
+/upload/resize_cache/
+/upload/tmp/
+
+# Local/database dumps and archives
+*.sql
+*.sql.gz
+*.tar
+*.tar.gz
+*.bak
+*.backup
+
+# OS/editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Legacy local dump that is not used by the Bitrix site
+/old_site/

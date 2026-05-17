@@ -1,0 +1,163 @@
+/*NOTE: This file is intended for programmers. Aspro technical support is not advised to work with him.*/
+
+/* Examples (uncomment to use):*/
+
+/* Expand site width */
+/* body .wrapper { max-width: 1400px !important;  } */
+
+/* Set site background image */
+/* body {  background: url(image_source) top no-repeat; }
+
+/* Hide compare button */
+/* a.compare_item { display: none !important;  }*/
+
+.inner-table-block.nopadding.logo-block .logo img{
+	width: auto;
+}
+
+.inner-table-block.nopadding.logo-block{
+	text-align: center;
+}
+
+.textp {
+ 	float: right;
+	max-width: 550px;
+	max-height: 480px;
+	margin-left: 15px;
+}
+
+.textleft {
+	font-size: 17px;
+	line-height: 23px;
+}
+
+.price-iw {
+    border: 1px solid #aaa;
+    padding: 5px;
+    color: #888!important;
+}
+
+.price-iw:hover, .price-iw:active, .price-iw:focus {
+    color: #ffffff !important;
+    border-color: #282b2f;
+    background: #282b2f;
+}
+
+body .ajax_load.table .main_item_wrapper div.button_block.wide .small-iw {
+	margin-bottom: 7px;
+}
+.chekbox-wrapper-iw{
+	margin-top: 30px;
+	font-size: 18px;
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+}
+
+.button_toCalc {
+    text-align: center;
+    position: fixed;
+    border: 1px solid black;
+    border-radius: 3px;
+    height: 50px;
+    padding: 5px 10px;
+    width: 170px;
+    white-space: break-spaces;
+    right: 40px;
+    bottom: 150px;
+}
+
+.services-list .row {
+	display: flex;
+    flex-wrap: wrap;
+}
+
+.services-title {
+	color: #000;
+	margin: 0;
+	font-weight: 600;
+	padding: 2px 0 15px;
+	font-size: 20px;
+}
+
+.item-block {
+	padding: 0 14px;
+    margin-bottom: 30px;
+}
+
+.border-box {
+	border: 1px solid #ebeef1;
+    margin: 0 10px 20px 10px;
+    padding: 30px 10px 0 10px;
+    background: #f3f3f4;
+}
+
+.text-block {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.text-block ul {
+	margin: 0 0 20px;
+}
+
+.chekbox-wrapper-iw label{
+	font-weight: 400;
+}
+@media (max-width: 1024px) {
+	.textp {
+		max-width: 385px;
+	}
+}
+
+@media (max-width: 768px) {
+	.textp {
+		max-width: 480px;
+	}
+	.viewed_block .item_block .item.has-item {
+		position: relative;
+	}
+/*	.cost.prices.clearfix .small-iw {
+		position: absolute;
+	    left: 0;
+   		bottom: 0;
+	    margin: 0 auto;
+	    width: 100%;
+	}*/
+}
+
+@media (max-width: 600px) {
+
+	.button_toCalc {
+		text-align: center;
+		position: fixed;
+		border: 1px solid black;
+		border-radius: 3px;
+		height: 42px;
+		padding: 2px 4px;
+		width: 100px;
+		white-space: break-spaces;
+		right: 6px;
+		bottom: 90px;
+	}
+
+
+
+	.textp {
+		max-width: 285px;
+	}
+}
+
+@media (max-width: 450px) {
+	body .ajax_load.table .main_item_wrapper .cost.prices.clearfix div.button_block.wide {
+		width: 100%;
+	}
+}
+
+
+@media (max-width: 360px) {
+	.textp {
+		max-width: 325px;
+	}
+}

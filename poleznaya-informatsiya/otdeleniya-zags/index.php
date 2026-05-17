@@ -1,0 +1,150 @@
+<?
+require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
+$APPLICATION->SetTitle("Отделения ЗАГС");
+?><?/*<p>
+	 Городской (Кировский) ЗАГС: г. Ростов-на-Дону, пер. Университетский, д. 48
+</p>
+<p>
+	 Советский ЗАГС: г. Ростов-на-Дону, пр. Коммунистический, д. 25
+</p>
+<p>
+	 Пролетарский ЗАГС: г. Ростов-на-Дону, ул. 1-я Майская, д. 20
+</p>
+<p>
+	 Первомайский ЗАГС: г. Ростов-на-Дону, пр. Сельмаш, д. 10
+</p>
+<p>
+	 Октябрьский ЗАГС: г. Ростов-на-Дону, пр. Текучёва, д. 137
+</p>
+<p>
+	 Ленинский ЗАГС: г. Ростов-на-Дону, пер. Соборный, д. 34
+</p>
+<p>
+	 ЗАГС Железнодорожного района: г. Ростов-на-Дону, ул. Профсоюзная, д. 31/33
+</p>
+<p>
+	 Ворошиловский ЗАГС: г. Ростов-на-Дону, пр. Космонавтов, д. 21
+</p>*/?><?$APPLICATION->IncludeComponent(
+	"bitrix:news", 
+	"shops", 
+	array(
+		"ADD_ELEMENT_CHAIN" => "Y",
+		"ADD_SECTIONS_CHAIN" => "N",
+		"AJAX_MODE" => "N",
+		"AJAX_OPTION_ADDITIONAL" => "",
+		"AJAX_OPTION_HISTORY" => "N",
+		"AJAX_OPTION_JUMP" => "N",
+		"AJAX_OPTION_STYLE" => "Y",
+		"BROWSER_TITLE" => "-",
+		"CACHE_FILTER" => "N",
+		"CACHE_GROUPS" => "N",
+		"CACHE_TIME" => "36000000",
+		"CACHE_TYPE" => "A",
+		"CHECK_DATES" => "Y",
+		"COMPOSITE_FRAME_MODE" => "A",
+		"COMPOSITE_FRAME_TYPE" => "AUTO",
+		"DETAIL_ACTIVE_DATE_FORMAT" => "j F Y",
+		"DETAIL_DISPLAY_BOTTOM_PAGER" => "Y",
+		"DETAIL_DISPLAY_TOP_PAGER" => "N",
+		"DETAIL_FIELD_CODE" => array(
+			0 => "NAME",
+			1 => "PREVIEW_TEXT",
+			2 => "DETAIL_TEXT",
+			3 => "DETAIL_PICTURE",
+			4 => "DATE_ACTIVE_FROM",
+			5 => "",
+		),
+		"DETAIL_PAGER_SHOW_ALL" => "Y",
+		"DETAIL_PAGER_TEMPLATE" => "",
+		"DETAIL_PAGER_TITLE" => "Страница",
+		"DETAIL_PROPERTY_CODE" => array(
+			0 => "EMAIL",
+			1 => "ADDRESS",
+			2 => "MAP",
+			3 => "SCHEDULE",
+			4 => "PHONE",
+			5 => "",
+		),
+		"DETAIL_SET_CANONICAL_URL" => "N",
+		"DISPLAY_BOTTOM_PAGER" => "Y",
+		"DISPLAY_DATE" => "Y",
+		"DISPLAY_NAME" => "N",
+		"DISPLAY_PICTURE" => "Y",
+		"DISPLAY_PREVIEW_TEXT" => "Y",
+		"DISPLAY_TOP_PAGER" => "N",
+		"HIDE_LINK_WHEN_NO_DETAIL" => "N",
+		"IBLOCK_ID" => "54",
+		"IBLOCK_TYPE" => "aspro_next_content",
+		"INCLUDE_IBLOCK_INTO_CHAIN" => "N",
+		"LIST_ACTIVE_DATE_FORMAT" => "d.m.Y",
+		"LIST_FIELD_CODE" => array(
+			0 => "NAME",
+			1 => "PREVIEW_TEXT",
+			2 => "PREVIEW_PICTURE",
+			3 => "DATE_ACTIVE_FROM",
+			4 => "",
+		),
+		"LIST_PROPERTY_CODE" => array(
+			0 => "EMAIL",
+			1 => "MAP",
+			2 => "SCHEDULE",
+			3 => "PHONE",
+			4 => "",
+		),
+		"MESSAGE_404" => "",
+		"META_DESCRIPTION" => "-",
+		"META_KEYWORDS" => "-",
+		"NEWS_COUNT" => "20",
+		"PAGER_BASE_LINK_ENABLE" => "N",
+		"PAGER_DESC_NUMBERING" => "N",
+		"PAGER_DESC_NUMBERING_CACHE_TIME" => "36000",
+		"PAGER_SHOW_ALL" => "N",
+		"PAGER_SHOW_ALWAYS" => "N",
+		"PAGER_TEMPLATE" => ".default",
+		"PAGER_TITLE" => "Новости",
+		"PREVIEW_TRUNCATE_LEN" => "",
+		"SEF_FOLDER" => "/poleznaya-informatsiya/otdeleniya-zags/",
+		"SEF_MODE" => "Y",
+		"SET_LAST_MODIFIED" => "N",
+		"SET_STATUS_404" => "N",
+		"SET_TITLE" => "Y",
+		"SHOW_404" => "N",
+		"SHOW_TOP_MAP" => "N",
+		"SORT_BY1" => "ACTIVE_FROM",
+		"SORT_BY2" => "SORT",
+		"SORT_ORDER1" => "DESC",
+		"SORT_ORDER2" => "ASC",
+		"STRICT_SECTION_CHECK" => "N",
+		"USE_CATEGORIES" => "N",
+		"USE_FILTER" => "Y",
+		"USE_PERMISSIONS" => "N",
+		"USE_RATING" => "N",
+		"USE_REVIEW" => "N",
+		"USE_RSS" => "Y",
+		"USE_SEARCH" => "N",
+		"USE_SHARE" => "N",
+		"COMPONENT_TEMPLATE" => "shops",
+		"NUM_NEWS" => "20",
+		"NUM_DAYS" => "30",
+		"YANDEX" => "N",
+		"FILTER_NAME" => "arFilterNews",
+		"FILTER_FIELD_CODE" => array(
+			0 => "",
+			1 => "",
+		),
+		"FILTER_PROPERTY_CODE" => array(
+			0 => "",
+			1 => "",
+		),
+		"GOOGLE_API_KEY" => "",
+		"MAP_TYPE" => "0",
+		"SEF_URL_TEMPLATES" => array(
+			"news" => "",
+			"section" => "",
+			"detail" => "#ELEMENT_CODE#/",
+			"rss" => "rss/",
+			"rss_section" => "#SECTION_ID#/rss/",
+		)
+	),
+	false
+);?><?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>
