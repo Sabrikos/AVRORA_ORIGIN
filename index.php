@@ -530,12 +530,6 @@
         min-height: 530px;
       }
 
-      .social-block iframe[src*="yandex.ru"],
-      .footer-metrics-col,
-      .bx_areas {
-        display: none !important;
-      }
-
       .button_toCalc {
         position: fixed !important;
         right: 32px !important;
@@ -5654,6 +5648,7 @@
 
               #footer .footer-rating {
                 margin-top: 18px;
+                text-align: right;
               }
 
               #footer .footer-bottom-row {
@@ -5865,12 +5860,7 @@
                     </div>
                     <div class="footer-rating">
                       <!-- noindex -->
-                      <iframe
-                        src="about:blank"
-                        width="150"
-                        height="50"
-                        class="border0"
-                      ></iframe>
+                      <iframe src="https://yandex.ru/sprav/widget/rating-badge/1313391712" width="150" height="50" class="border0"></iframe>
                       <!-- /noindex -->
                     </div>
                   </div>
