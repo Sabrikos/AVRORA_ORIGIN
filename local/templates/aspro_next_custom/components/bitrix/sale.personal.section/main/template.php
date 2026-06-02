@@ -9,6 +9,15 @@ $theme = Bitrix\Main\Config\Option::get("main", "wizard_eshop_bootstrap_theme_id
 
 $availablePages = array();
 
+if ($arParams['SHOW_PRIVATE_PAGE'] === 'Y')
+{
+	$availablePages[] = array(
+		"path" => $arResult['PATH_TO_PRIVATE'],
+		"name" => Loc::getMessage("SPS_PERSONAL_PAGE_NAME"),
+		"icon" => '<i class="personal"></i>'
+	);
+}
+
 if ($arParams['SHOW_ORDER_PAGE'] === 'Y')
 {
 	$availablePages[] = array(
@@ -24,15 +33,6 @@ if ($arParams['SHOW_ACCOUNT_PAGE'] === 'Y')
 		"path" => $arResult['PATH_TO_ACCOUNT'],
 		"name" => Loc::getMessage("SPS_ACCOUNT_PAGE_NAME"),
 		"icon" => '<i class="bill"></i>'
-	);
-}
-
-if ($arParams['SHOW_PRIVATE_PAGE'] === 'Y')
-{
-	$availablePages[] = array(
-		"path" => $arResult['PATH_TO_PRIVATE'],
-		"name" => Loc::getMessage("SPS_PERSONAL_PAGE_NAME"),
-		"icon" => '<i class="personal"></i>'
 	);
 }
 

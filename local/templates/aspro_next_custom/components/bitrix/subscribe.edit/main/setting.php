@@ -54,8 +54,7 @@
 			</div>
 		</div>
 	<?endif;?>
-	<input type="submit" name="Save" class="btn btn-default" value="<?echo ($arResult["ID"] > 0? GetMessage("subscr_upd"):GetMessage("subscr_add"))?>" />
-	<input type="reset" class="btn btn-default white" value="<?echo GetMessage("subscr_reset")?>" name="reset" />
+	<input type="submit" name="Save" class="btn btn-default" value="Сохранить" />
 </td></tr></tfoot>
 </table>
 <input type="hidden" name="PostAction" value="<?echo ($arResult["ID"]>0? "Update":"Add")?>" />

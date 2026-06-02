@@ -1772,8 +1772,7 @@
                           <!-- noindex --><a
                             rel="nofollow"
                             title="Мой кабинет"
-                            class="personal-link dark-color animate-load"
-                            data-event="jqm"
+                            class="personal-link dark-color"
                             data-param-type="auth"
                             data-param-backurl="/"
                             data-name="auth"
@@ -3273,8 +3272,7 @@
                 <!-- noindex --><a
                   rel="nofollow"
                   title="Мой кабинет"
-                  class="personal-link dark-color animate-load"
-                  data-event="jqm"
+                  class="personal-link dark-color"
                   data-param-type="auth"
                   data-param-backurl="/"
                   data-name="auth"
@@ -3569,8 +3567,7 @@
                 <!-- noindex --><a
                   rel="nofollow"
                   title="Мой кабинет"
-                  class="personal-link dark-color animate-load"
-                  data-event="jqm"
+                  class="personal-link dark-color"
                   data-param-type="auth"
                   data-param-backurl="/"
                   data-name="auth"
@@ -6307,6 +6304,49 @@
         } else {
           initDocking();
         }
+      })();
+    </script>
+    <script>
+      (function () {
+        if (!window.fetch || !window.DOMParser) {
+          return;
+        }
+
+        function updatePersonalLinks(state) {
+          var links = document.querySelectorAll(".personal-link.dark-color");
+          var isAuthorized = !!(state && state.authorized);
+          var profileUrl = state && state.profileUrl ? state.profileUrl : "/personal/";
+
+          links.forEach(function (link) {
+            link.setAttribute("href", profileUrl);
+            link.removeAttribute("data-event");
+            link.removeAttribute("data-param-type");
+            link.removeAttribute("data-name");
+            link.classList.remove("animate-load");
+
+            var name = link.querySelector(".name");
+            if (name) {
+              name.textContent = isAuthorized ? "Мой кабинет" : "Войти";
+            }
+
+            var title = link.querySelector(".title");
+            if (title) {
+              title.textContent = isAuthorized ? "" : "Мой кабинет";
+            }
+          });
+        }
+
+        fetch("/ajax/user_state.php", {
+          credentials: "same-origin",
+          cache: "no-store",
+        })
+          .then(function (response) {
+            return response.json();
+          })
+          .then(updatePersonalLinks)
+          .catch(function () {
+            updatePersonalLinks({ authorized: false, profileUrl: "/personal/" });
+          });
       })();
     </script>
   </body>

@@ -8,21 +8,7 @@ $aMenuLinks = Array(
 		"" 
 	),
 	Array(
-		"Текущие заказы", 
-		"/personal/orders/", 
-		Array(), 
-		Array(), 
-		"" 
-	),
-	Array(
-		"Личный счет", 
-		"/personal/account/", 
-		Array(), 
-		Array(), 
-		"CBXFeatures::IsFeatureEnabled('SaleAccounts')" 
-	),
-	Array(
-		"Личные данные", 
+		"Профиль", 
 		"/personal/private/", 
 		Array(), 
 		Array(), 
@@ -36,8 +22,8 @@ $aMenuLinks = Array(
 		"" 
 	),
 	Array(
-		"История заказов", 
-		"/personal/orders/?filter_history=Y", 
+		"Текущие заказы", 
+		"/personal/orders/", 
 		Array(), 
 		Array(), 
 		"" 
@@ -57,6 +43,13 @@ $aMenuLinks = Array(
 		"" 
 	),
 	Array(
+		"История заказов", 
+		"/personal/orders/?filter_history=Y", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
 		"Подписки", 
 		"/personal/subscribe/", 
 		Array(), 
@@ -69,6 +62,13 @@ $aMenuLinks = Array(
 		Array(), 
 		Array(), 
 		"" 
+	),
+	Array(
+		"Личный счет", 
+		"/personal/account/", 
+		Array(), 
+		Array(), 
+		"CBXFeatures::IsFeatureEnabled('SaleAccounts')" 
 	),
 	Array(
 		"Выйти", 
