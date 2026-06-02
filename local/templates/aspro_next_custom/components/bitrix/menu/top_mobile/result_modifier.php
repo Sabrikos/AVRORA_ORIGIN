@@ -1,4 +1,6 @@
 <?$arResult = CNext::getChilds($arResult);
+require_once $_SERVER['DOCUMENT_ROOT'].'/local/include/avrora_menu_filter.php';
+$arResult = avroraFilterRemovedMenuItems($arResult);
 global $arRegion, $arTheme;
 
 if(isset($arTheme['HEADER_MOBILE_MENU_CATALOG_EXPANDED']['VALUE']) && $arTheme['HEADER_MOBILE_MENU_CATALOG_EXPANDED']['VALUE'] === 'Y') {

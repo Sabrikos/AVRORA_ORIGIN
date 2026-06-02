@@ -1,10 +1,79 @@
 <?
 require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
+$APPLICATION->AddHeadString('<style>
+.right_block {
+	padding: 0 !important;
+	border: 0;
+	background: transparent;
+}
+.help-text-panel {
+	padding: 30px;
+	border: 1px solid #dedede;
+	background: #fff;
+}
+.help-text-panel + .help-text-panel {
+	margin-top: 28px;
+}
+.help-text-panel > h2:first-child,
+.help-text-panel > h3:first-child,
+.help-text-panel > .no-top-space:first-child {
+	margin-top: 0 !important;
+}
+.right_block h2,
+.right_block h3,
+.right_block h4 {
+	color: #1d2029;
+	line-height: 1.3;
+}
+.right_block h2 {
+	margin: 0 0 22px;
+	font-size: 22px;
+	font-weight: 700;
+}
+.right_block h3 {
+    margin: 34px 0 16px;
+    font-size: 22px;
+    font-weight: 700;
+}
+.right_block h4 {
+    margin: 28px 0 12px;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+}
+.right_block .text-subtitle {
+    display: block;
+    margin: 28px 0 12px;
+    color: #1d2029;
+    font-size: 15px !important;
+    line-height: 1.3;
+    font-weight: 700 !important;
+}
+.right_block p,
+.right_block li {
+	color: #555;
+	font-size: 14px;
+	line-height: 1.6;
+}
+.right_block p {
+	margin: 0 0 18px;
+}
+.right_block ul,
+.right_block ol {
+	margin-top: 0;
+	margin-bottom: 22px;
+}
+@media (max-width: 767px) {
+	.help-text-panel {
+		padding: 22px;
+	}
+}
+</style>');
 $APPLICATION->SetPageProperty("title", "Как купить");
 $APPLICATION->SetPageProperty("keywords", "Как купить, как оформить заказ на ритуальные товары");
 $APPLICATION->SetPageProperty("description", "Как купить, как оформить заказ, памятка покупателям");
 $APPLICATION->SetTitle("Как купить");
-?><h2 class="no-top-space">Как оформить заказ</h2>
+?><div class="help-text-panel">
+<h2 class="no-top-space">Как оформить заказ</h2>
 <p>
 	 Оформить заказ на нашем сайте легко. Просто добавьте выбранные товары в корзину, а затем перейдите на страницу Корзина, проверьте правильность заказанных позиций и нажмите кнопку «Оформить заказ» или «Быстрый заказ».
 </p>
@@ -47,9 +116,11 @@ $APPLICATION->SetTitle("Как купить");
 <p>
 	 Наш сервис запоминает данные о пользователе, информацию о заказе и в следующий раз предложит вам повторить к вводу данные предыдущего заказа. Если условия вам не подходят, выбирайте другие варианты.
 </p>
-<h4>ПАМЯТКА ДЛЯ ПОКУПАТЕЛЯ</h4>
+</div>
+<div class="help-text-panel">
+<h3>ПАМЯТКА ДЛЯ ПОКУПАТЕЛЯ</h3>
 <p>
- <b>Список ритуальных услуг и товара для оформления похорон:</b>
+ <b class="text-subtitle">Список ритуальных услуг и товара для оформления похорон:</b>
 </p>
 <ol>
 	<li>Рытье могилы</li>
@@ -115,7 +186,7 @@ $APPLICATION->SetTitle("Как купить");
 	<li>отказаться от исполнения договора и потребовать возврата уплаченной за товар суммы.</li>
 </ul>
 <p>
- <b>Все вышеперечисленные требования по возврату товара ненадлежащего качества могут быть предъявлены в следующие сроки:</b>
+ <b class="text-subtitle">Все вышеперечисленные требования по возврату товара ненадлежащего качества могут быть предъявлены в следующие сроки:</b>
 </p>
 <ul>
 	<li>
@@ -125,4 +196,4 @@ $APPLICATION->SetTitle("Как купить");
 </ul>
 <p>
 	 В случае возникновения разногласий по качеству или причинам возникновения недостатков, Интернет-магазин вправе провести независимую экспертизу за свой счет. Покупатель может участвовать в экспертизе и оспорить ее решение в суде. Если в результате экспертизы установлено, что недостатки товара возникли по вине Покупателя, то Покупатель обязан возместить Интернет-магазину стоимость экспертизы, а также связанные с ее проведением расходы на транспортировку и хранение товара.
-</p><?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>
+</p></div><?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>

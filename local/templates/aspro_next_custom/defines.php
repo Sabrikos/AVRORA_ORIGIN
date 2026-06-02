@@ -26,7 +26,7 @@ $isShowBlog = ($arTheme["INDEX_TYPE"]["SUB_PARAMS"][$indexType]["BLOG"]["VALUE"]
 $bInstagrammIndex = (isset($arTheme["INDEX_TYPE"]["SUB_PARAMS"][$indexType]["INSTAGRAMM"]["VALUE"]) ? $arTheme["INDEX_TYPE"]["SUB_PARAMS"][$indexType]["INSTAGRAMM"]["VALUE"] != "N" : true);
 
 
-$bShowHeaderSimple = $bShowFooterSimple = ( CSite::InDir($arTheme['BASKET_PAGE_URL']['VALUE']) || CSite::InDir($arTheme['ORDER_PAGE_URL']['VALUE']) ) && $arTheme['SIMPLE_BASKET']['VALUE'] == 'Y';
+$bShowHeaderSimple = $bShowFooterSimple = CSite::InDir($arTheme['ORDER_PAGE_URL']['VALUE']) && $arTheme['SIMPLE_BASKET']['VALUE'] == 'Y';
 
 global $arRegion;
 if($isIndex)

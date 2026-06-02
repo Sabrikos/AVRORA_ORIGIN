@@ -3,9 +3,9 @@ define("BX_USE_MYSQLI", true);
 define("DBPersistent", false);
 $DBType = "mysql";
 $DBHost = "localhost";
-$DBLogin = "root";
-$DBPassword = "";
-$DBName = "avrora";
+$DBLogin = "your_user";
+$DBPassword = "your_password";
+$DBName = "your_database";
 $DBDebug = false;
 $DBDebugToFile = false;
 

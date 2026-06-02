@@ -1,10 +1,47 @@
 <?
 require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
+$APPLICATION->AddHeadString('<style>
+.help-text-frame {
+	padding: 30px;
+	border: 1px solid #dedede;
+	background: #fff;
+}
+.help-text-frame > *:first-child {
+	margin-top: 0 !important;
+}
+.help-text-frame h3 {
+	margin: 34px 0 16px;
+	color: #1d2029;
+	font-size: 22px;
+	line-height: 1.3;
+	font-weight: 700;
+}
+.help-text-frame p,
+.help-text-frame li {
+	color: #555;
+	font-size: 14px;
+	line-height: 1.6;
+}
+.help-text-frame p {
+	margin: 0 0 18px;
+}
+.help-text-frame ul,
+.help-text-frame ol {
+	margin-top: 0;
+	margin-bottom: 22px;
+}
+@media (max-width: 767px) {
+	.help-text-frame {
+		padding: 22px;
+	}
+}
+</style>');
 $APPLICATION->SetPageProperty("title", "Условия оплаты");
 $APPLICATION->SetPageProperty("keywords", "Условия оплаты");
 $APPLICATION->SetPageProperty("description", "Условия оплаты");
 $APPLICATION->SetTitle("Условия оплаты");
-?><p>
+?><div class="help-text-frame">
+<p>
 	 Вы можете выбрать один из трёх вариантов оплаты:
 </p>
 <h3>Оплата наличными</h3>
@@ -33,4 +70,4 @@ $APPLICATION->SetTitle("Условия оплаты");
 </ul>
 <p>
 	 Вас перенаправит на страницу платежного сервиса, следуя инструкциям, заполните правильную форму.
-</p><?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>
+</p></div><?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>

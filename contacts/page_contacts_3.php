@@ -1,21 +1,70 @@
 <?$bUseFeedback = CNext::GetFrontParametrValue('CONTACTS_USE_FEEDBACK', SITE_ID) != 'N';?>
 <?$APPLICATION->ShowViewContent('yandex_map');?>
+<style>
+	.contacts-redesign-cell td.icon {
+		display: flex !important;
+		align-items: center;
+		justify-content: center;
+		width: 44px !important;
+		height: 44px;
+		margin-bottom: 14px;
+		border: 0 !important;
+		border-radius: 50%;
+		background: #282b2f !important;
+	}
+	.contacts-redesign-cell .fa.big-icon {
+		display: block !important;
+		width: 23px !important;
+		height: 23px !important;
+		margin: 0 !important;
+		color: transparent !important;
+		background-color: transparent !important;
+		background-position: center center !important;
+		background-repeat: no-repeat !important;
+		background-size: contain !important;
+		font-size: 0 !important;
+		line-height: 1 !important;
+	}
+	.contacts-redesign-cell .fa.big-icon:before {
+		content: "" !important;
+		display: none !important;
+	}
+	.contacts-redesign-cell .fa-map-marker {
+		background-image: url("data:image/svg+xml,%3Csvg width='23' height='23' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23fff' d='M12 2.25A7.25 7.25 0 0 0 4.75 9.5c0 5.15 6.55 11.78 6.83 12.06a.6.6 0 0 0 .84 0c.28-.28 6.83-6.91 6.83-12.06A7.25 7.25 0 0 0 12 2.25Zm0 10.15a2.9 2.9 0 1 1 0-5.8 2.9 2.9 0 0 1 0 5.8Z'/%3E%3C/svg%3E") !important;
+	}
+	.contacts-redesign-cell .fa-phone {
+		background-image: url("data:image/svg+xml,%3Csvg width='23' height='23' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23fff' d='M19.67 15.38c-1.19 0-2.34-.19-3.41-.55a1.55 1.55 0 0 0-1.55.36l-1.5 1.5a13.62 13.62 0 0 1-5.9-5.9l1.5-1.5c.42-.42.56-1.03.36-1.55a11.18 11.18 0 0 1-.55-3.41c0-.86-.7-1.56-1.56-1.56H4.56C3.7 2.77 3 3.47 3 4.33A16.67 16.67 0 0 0 19.67 21c.86 0 1.56-.7 1.56-1.56v-2.5c0-.86-.7-1.56-1.56-1.56Z'/%3E%3C/svg%3E") !important;
+	}
+	.contacts-redesign-cell .fa-envelope {
+		background-image: url("data:image/svg+xml,%3Csvg width='23' height='23' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23fff' d='M4 5h16c.83 0 1.5.67 1.5 1.5v11c0 .83-.67 1.5-1.5 1.5H4c-.83 0-1.5-.67-1.5-1.5v-11C2.5 5.67 3.17 5 4 5Zm8 7.35L4.42 7.1v9.98h15.16V7.1L12 12.35Zm0-1.92L18.2 6.5H5.8L12 10.43Z'/%3E%3C/svg%3E") !important;
+	}
+</style>
 <div itemscope itemtype="http://schema.org/Organization">
-	<div class="contacts contacts-page-map-inline  maxwidth-theme">
+	<div class="contacts contacts-page-map-inline contacts-redesign maxwidth-theme">
 		<div class="contacts-wrapper">
-			<div class="row">
-				<div class="<?=($bUseFeedback ? 'col-md-4' : 'col-md-6')?>">
-					<?CNext::showContactAddr('Центральный офис');?>
-				</div>
-				<div class="<?=($bUseFeedback ? 'col-md-3' : 'col-md-3')?>">
-					<?CNext::showContactPhones('Справочная служба');?>
-				</div>
-				<div class="<?=($bUseFeedback ? 'col-md-3' : 'col-md-3')?>">
-					<?CNext::showContactEmail('E-mail');?>
+			<div class="contacts-redesign-layout">
+				<div class="contacts-redesign-main">
+					<div class="contacts-redesign-head">
+						<div class="contacts-redesign-kicker">Контактная информация</div>
+						<div class="contacts-redesign-title">Свяжитесь с нами удобным способом</div>
+					</div>
+					<div class="contacts-redesign-grid">
+						<div class="contacts-redesign-cell">
+							<?CNext::showContactAddr('Центральный офис');?>
+						</div>
+						<div class="contacts-redesign-cell">
+							<?CNext::showContactPhones('Справочная служба');?>
+						</div>
+						<div class="contacts-redesign-cell">
+							<?CNext::showContactEmail('E-mail');?>
+						</div>
+					</div>
 				</div>
 				<?if($bUseFeedback):?>
-					<div class="col-md-2">
-						<button data-event="jqm" data-param-form_id="ASK" data-name="order_services" class="btn btn-default white btn-block"><span>Задать вопрос</span></button>
+					<div class="contacts-redesign-action">
+						<div class="contacts-redesign-action-title">Нужна консультация?</div>
+						<div class="contacts-redesign-action-text">Оставьте вопрос, и специалист свяжется с вами.</div>
+						<button data-event="jqm" data-param-form_id="ASK" data-name="order_services" class="btn btn-default btn-block"><span>Задать вопрос</span></button>
 					</div>
 				<?endif;?>
 			</div>
@@ -28,7 +77,7 @@
 		</div>
 	</div>
 
-	<div class="contacts maxwidth-theme">
+	<div class="contacts maxwidth-theme contacts-stores-heading">
 		<div class="row">
 			<div class="col-md-12" itemprop="description">
 				<?$APPLICATION->IncludeFile(SITE_DIR."include/contacts-regions-title.php", Array(), Array("MODE" => "html", "NAME" => "Regions"));?>

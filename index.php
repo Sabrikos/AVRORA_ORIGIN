@@ -518,7 +518,7 @@
       href="upload/CNext/6c7/6c7dada7404429896609abc3ce19f69e.png"
     />
     <style>
-      .top_big_banners .flexslider .slides > li:first-child {
+      .top_big_banners .flexslider:not(.is-ready) .slides > li:first-child {
         display: block !important;
         opacity: 1 !important;
         visibility: visible !important;
@@ -527,19 +527,272 @@
       .top_big_banners .flexslider .slides,
       .top_big_banners .flexslider .slides > li,
       .top_big_banners .banner_bg {
-        min-height: 530px;
+        min-height: 450px;
+      }
+
+      .top_big_banners .flexslider .slides > li .banner_bg {
+        background-position: center center !important;
+        background-size: cover;
+      }
+
+      .catalog-sections-spaced {
+        padding-top: 0 !important;
+      }
+
+      .catalog-sections-spaced .top_block {
+        padding-top: 24px !important;
+      }
+
+      body .catalog_section_list .section_item {
+        border-color: #dedede !important;
+      }
+
+      body .catalog_section_list .section_item:hover {
+        border-color: #d4d4d4 !important;
+      }
+
+      body .sections_wrapper .catalog_section_list > .row > div .section_item,
+      body .catalog_section_list.row > div .section_item {
+        border-right-width: 0 !important;
+      }
+
+      body .sections_wrapper .catalog_section_list > .row > div:nth-child(3n) .section_item {
+        border-right-width: 1px !important;
+      }
+
+      body .catalog_section_list.row > .col-md-6:nth-child(2n) .section_item {
+        border-right-width: 1px !important;
+      }
+
+      @media (max-width: 1199px) {
+        body .sections_wrapper .catalog_section_list > .row > div:nth-child(3n) .section_item {
+          border-right-width: 0 !important;
+        }
+
+        body .sections_wrapper .catalog_section_list > .row > div:nth-child(2n) .section_item {
+          border-right-width: 1px !important;
+        }
+      }
+
+      @media (max-width: 767px) {
+        body .sections_wrapper .catalog_section_list > .row > div .section_item,
+        body .catalog_section_list.row > div .section_item {
+          border-right-width: 1px !important;
+        }
+      }
+
+      body .left_block .news_blocks,
+      body .sidearea .news_blocks,
+      body .info_block .brand,
+      body .info_block .viewed_block .item_block .item {
+        border-color: #dedede !important;
+      }
+
+      body .left_block .news_blocks .info_block .item,
+      body .sidearea .news_blocks .info_block .item,
+      body .news_blocks .info_block .item {
+        border-bottom-color: #dedede !important;
+      }
+
+      .top_big_banners .wholesale-hero-slide .wrapper_inner {
+        position: relative;
+      }
+
+      .top_big_banners .wholesale-hero-content {
+        position: absolute;
+        inset: 0;
+        z-index: 3;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 38px;
+        pointer-events: none;
+      }
+
+      .top_big_banners .wholesale-hero-box {
+        width: 85%;
+        max-width: 760px;
+        padding: 52px 42px;
+        color: #fff;
+        text-align: center;
+        background: rgba(0, 0, 0, 0.62);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+      }
+
+      .top_big_banners .wholesale-hero-title {
+        margin: 0 auto 22px;
+        font-size: 34px;
+        font-weight: 700;
+        line-height: 1.18;
+        color: #fff;
+      }
+
+      .top_big_banners .wholesale-hero-text {
+        margin: 0 auto 34px;
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.35;
+        color: #fff;
+      }
+
+      .top_big_banners .wholesale-hero-button {
+        position: relative;
+        z-index: 4;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 260px;
+        min-height: 58px;
+        padding: 15px 34px;
+        color: #111 !important;
+        background: #fff;
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 1.2;
+        text-decoration: none !important;
+        pointer-events: auto;
+      }
+
+      .top_big_banners .wholesale-hero-button:hover {
+        color: #fff !important;
+        background: #282b2f;
+      }
+
+      @media (max-width: 767px) {
+        .top_big_banners .wholesale-hero-content {
+          padding: 24px;
+        }
+
+        .top_big_banners .wholesale-hero-box {
+          width: 92%;
+          padding: 34px 22px;
+        }
+
+        .top_big_banners .wholesale-hero-title {
+          margin-bottom: 16px;
+          font-size: 25px;
+        }
+
+        .top_big_banners .wholesale-hero-text {
+          margin-bottom: 24px;
+          font-size: 15px;
+        }
+
+        .top_big_banners .wholesale-hero-button {
+          min-width: 210px;
+          min-height: 50px;
+          font-size: 16px;
+        }
+      }
+
+      .top_big_banners .flexslider .flex-direction-nav .flex-prev {
+        left: 10px;
+        opacity: 0.85;
+      }
+
+      .top_big_banners .flexslider .flex-direction-nav .flex-next {
+        right: 10px;
+        opacity: 0.85;
+      }
+
+      .logo a.logo-with-text {
+        display: inline-flex;
+        flex-direction: column;
+        align-items: flex-start;
+        text-decoration: none !important;
+        line-height: 1;
+        transform: translateY(4px);
+      }
+
+      .logo a.logo-with-text img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+
+      .logo a.logo-with-text .logo-subtitle {
+        display: block;
+        margin-top: 1px;
+        color: #282828;
+        font-family: "Century Gothic", "Futura", "Trebuchet MS", Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+        line-height: 1;
+        letter-spacing: 0;
+        white-space: nowrap;
+      }
+
+      #headerfixed .logo a.logo-with-text {
+        transform: none;
+        justify-content: center;
+        align-items: center;
+      }
+
+      #headerfixed .logo a.logo-with-text img {
+        max-width: 128px;
+        transform: translateX(3px);
+      }
+
+      #headerfixed .logo a.logo-with-text .logo-subtitle {
+        margin-top: 0;
+        font-size: 10px;
+        transform: scaleX(1.04);
+        transform-origin: left center;
+      }
+
+      .subscribe-form .email_wrap,
+      .subscribe-form_footer .email_wrap {
+        --subscribe-send-gap: 3px;
+        --subscribe-send-width: 44px;
+      }
+
+      .subscribe-form .email_wrap .email_input,
+      .subscribe-form_footer .email_wrap .email_input {
+        padding-right: calc(var(--subscribe-send-width) + 18px) !important;
+      }
+
+      .subscribe-form input.send_btn,
+      .subscribe-form_footer input.send_btn,
+      footer .ext_view .subscribe-form input.send_btn,
+      .left_block .subscribe-form input.send_btn {
+        top: var(--subscribe-send-gap) !important;
+        right: var(--subscribe-send-gap) !important;
+        width: var(--subscribe-send-width) !important;
+        height: calc(100% - (var(--subscribe-send-gap) * 2)) !important;
+        min-height: 0 !important;
+        padding: 0 !important;
+        border: 0 !important;
+        border-radius: 2px !important;
+        background-color: #34383d !important;
+        background-image: url("data:image/svg+xml,%3Csvg width='28' height='28' viewBox='0 0 28 28' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M5 14h17M15 7l7 7-7 7' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+        background-repeat: no-repeat !important;
+        background-position: center center !important;
+        background-size: 24px 24px !important;
+        text-indent: -9999px !important;
+        overflow: hidden !important;
       }
 
       .button_toCalc {
         position: fixed !important;
-        right: 32px !important;
-        bottom: 32px !important;
+        right: 28px !important;
+        bottom: 28px !important;
         z-index: 10000 !important;
         height: auto !important;
-        min-height: 56px !important;
-        padding: 12px 22px !important;
-        line-height: 1.25 !important;
+        min-height: 46px !important;
+        width: 164px !important;
+        padding: 8px 12px !important;
+        font-size: 12px !important;
+        line-height: 1.2 !important;
         white-space: normal !important;
+        color: #fff !important;
+        border-color: #282b2f !important;
+        background: #282b2f !important;
+      }
+
+      a.scroll-to-top {
+        bottom: 102px !important;
+        right: 28px !important;
+        background-color: #282b2f !important;
       }
     </style>
     <meta
@@ -1368,13 +1621,13 @@
                   <div class="row">
                     <div class="logo-block col-md-2 col-sm-3">
                       <div class="logo">
-                        <a href=""
+                        <a class="logo-with-text" href=""
                           ><img
-                            src="upload/CNext/cec/cec0971539c74c106decf85d7d32e03b.png"
+                            src="upload/CNext/cec/avrora-logo-main.png"
                             alt="Ритуальные услуги"
                             title="Ритуальные услуги"
-                            data-src="upload/CNext/cec/cec0971539c74c106decf85d7d32e03b.png"
-                        /></a>
+                            data-src="upload/CNext/cec/avrora-logo-main.png"
+                        /><span class="logo-subtitle">оптовые ритуальные товары</span></a>
                       </div>
                     </div>
                     <div class="col-md-3 col-lg-3 search_wrap">
@@ -1775,14 +2028,14 @@
                                             ></a
                                           >
                                         </li>
-                                        <li class="menu-item">
+                                        <li class="menu-item collapsed">
                                           <a
                                             href="catalog/pamyatniki-i-nadgrobiya/plitka/"
                                             title="Плитка"
                                             ><span class="name">Плитка</span></a
                                           >
                                         </li>
-                                        <li class="menu-item">
+                                        <li class="menu-item collapsed">
                                           <a
                                             href="catalog/pamyatniki-i-nadgrobiya/eksklyuzivnye-modeli-pamyatnikov/"
                                             title="Эксклюзивные модели памятников"
@@ -1792,7 +2045,7 @@
                                             ></a
                                           >
                                         </li>
-                                        <li class="menu-item">
+                                        <li class="menu-item collapsed">
                                           <a
                                             href="catalog/pamyatniki-i-nadgrobiya/stoly-i-lavki-ritualnye-mramor-granit/"
                                             title="Столы и лавки ритуальные (мрамор, гранит)"
@@ -2321,13 +2574,13 @@
           <div class="logo-row v2 row margin0 menu-row">
             <div class="inner-table-block nopadding logo-block">
               <div class="logo">
-                <a href=""
+                <a class="logo-with-text" href=""
                   ><img
-                    src="upload/CNext/cec/cec0971539c74c106decf85d7d32e03b.png"
+                    src="upload/CNext/cec/avrora-logo-main.png"
                     alt="Ритуальные услуги"
                     title="Ритуальные услуги"
-                    data-src="upload/CNext/cec/cec0971539c74c106decf85d7d32e03b.png"
-                /></a>
+                    data-src="upload/CNext/cec/avrora-logo-main.png"
+                /><span class="logo-subtitle">оптовые ритуальные товары</span></a>
               </div>
             </div>
             <div class="inner-table-block menu-block">
@@ -2508,14 +2761,14 @@
                                       ></a
                                     >
                                   </li>
-                                  <li class="menu-item">
+                                  <li class="menu-item collapsed">
                                     <a
                                       href="catalog/pamyatniki-i-nadgrobiya/plitka/"
                                       title="Плитка"
                                       ><span class="name">Плитка</span></a
                                     >
                                   </li>
-                                  <li class="menu-item">
+                                  <li class="menu-item collapsed">
                                     <a
                                       href="catalog/pamyatniki-i-nadgrobiya/eksklyuzivnye-modeli-pamyatnikov/"
                                       title="Эксклюзивные модели памятников"
@@ -2524,7 +2777,7 @@
                                       ></a
                                     >
                                   </li>
-                                  <li class="menu-item">
+                                  <li class="menu-item collapsed">
                                     <a
                                       href="catalog/pamyatniki-i-nadgrobiya/stoly-i-lavki-ritualnye-mramor-granit/"
                                       title="Столы и лавки ритуальные (мрамор, гранит)"
@@ -3192,13 +3445,13 @@
           </div>
           <div class="logo-block pull-left">
             <div class="logo">
-              <a href=""
+              <a class="logo-with-text" href=""
                 ><img
-                  src="upload/CNext/cec/cec0971539c74c106decf85d7d32e03b.png"
+                  src="upload/CNext/cec/avrora-logo-main.png"
                   alt="Ритуальные услуги"
                   title="Ритуальные услуги"
-                  data-src="upload/CNext/cec/cec0971539c74c106decf85d7d32e03b.png"
-              /></a>
+                  data-src="upload/CNext/cec/avrora-logo-main.png"
+              /><span class="logo-subtitle">оптовые ритуальные товары</span></a>
             </div>
           </div>
           <div class="right-icons pull-right">
@@ -4308,14 +4561,14 @@
                         <div class="flexslider">
                           <ul class="slides">
                             <li
-                              class="box wurl light image"
+                              class="box wurl light image wholesale-hero-slide"
                               data-nav_color="lite"
                               data-slide_index="0"
                               id="bx_2161502861_23"
                             >
                               <a
                                 class="target"
-                                href="services/ritualnye-uslugi/organizatsiya-pokhoron/"
+                                href="catalog/"
                               ></a>
                               <div class="wrapper_inner">
                                 <table class="table-no-border">
@@ -4325,7 +4578,7 @@
                                         <div
                                           class="banner_bg"
                                           style="
-                                            background-image: url(&quot;upload/iblock/02b/02bbc66272b7949a30c50cac944b9455.png&quot;);
+                                            background-image: url(&quot;upload/iblock/02b/fon.jpg&quot;);
                                           "
                                         ></div>
                                       </td>
@@ -4335,108 +4588,22 @@
                                     </tr>
                                   </tbody>
                                 </table>
-                              </div>
-                            </li>
-                            <li
-                              class="box wurl image"
-                              data-nav_color="lite"
-                              data-slide_index="1"
-                              id="bx_2161502861_3033"
-                            >
-                              <a
-                                class="target"
-                                href="services/izgotovlenie-i-ustanovka-pamyatnika-na-mogilu/izgotovlenie-i-ustanovka-pamyatnikov/"
-                              ></a>
-                              <div class="wrapper_inner">
-                                <table class="table-no-border">
-                                  <tbody>
-                                    <tr>
-                                      <td class="bg">
-                                        <div
-                                          class="banner_bg"
-                                          style="
-                                            background-image: url(&quot;upload/iblock/f36/f3653fd63808db0b4bc8e63a0ec15357.png&quot;);
-                                          "
-                                        ></div>
-                                      </td>
-                                    </tr>
-                                    <tr>
-                                      <td class="img"></td>
-                                    </tr>
-                                  </tbody>
-                                </table>
+                                <div class="wholesale-hero-content">
+                                  <div class="wholesale-hero-box">
+                                    <div class="wholesale-hero-title">
+                                      Оптовые заказы ритуальных товаров в Ростове-на-Дону
+                                    </div>
+                                    <div class="wholesale-hero-text">
+                                      Мы гарантируем качество произведённой продукции
+                                    </div>
+                                    <a class="wholesale-hero-button" href="catalog/">
+                                      Узнать подробнее
+                                    </a>
+                                  </div>
+                                </div>
                               </div>
                             </li>
                           </ul>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="col-m-20 col-md-3">
-                      <div class="row">
-                        <div class="item normal_block">
-                          <div class="item_inner">
-                            <a
-                              href="services/krematsiya/krematsiya/"
-                              class="opacity_block1 dark_block_animate"
-                              title="Кремация"
-                            ></a>
-                            <div class="wrap_tizer left_blocks light_text">
-                              <div class="wrapper_inner_tizer">
-                                <div class="wr_block">
-                                  <span class="wrap_outer title">
-                                    <a
-                                      class="outer_text"
-                                      href="services/krematsiya/krematsiya/"
-                                    >
-                                      <span class="inner_text"> Кремация </span>
-                                    </a>
-                                  </span>
-                                </div>
-                                <div class="preview">В Ростове-на-Дону</div>
-                              </div>
-                            </div>
-                            <div
-                              class="scale_block_animate img_block"
-                              style="
-                                background-image: url(&quot;upload/iblock/82b/82b8be4070b508277cd601853e902c8d.jpg&quot;);
-                              "
-                            ></div>
-                          </div>
-                        </div>
-
-                        <div class="item normal_block">
-                          <div class="item_inner">
-                            <a
-                              href="catalog/kresty-ritualnye/"
-                              class="opacity_block1 dark_block_animate"
-                              title="Кресты"
-                            ></a>
-                            <div class="wrap_tizer left_blocks light_text">
-                              <div class="wrapper_inner_tizer">
-                                <div class="wr_block">
-                                  <span class="wrap_outer title">
-                                    <a
-                                      class="outer_text"
-                                      href="catalog/kresty-ritualnye/"
-                                    >
-                                      <span class="inner_text">
-                                        Кресты
-                                      </span>
-                                    </a>
-                                  </span>
-                                </div>
-                                <div class="preview">
-                                  Собственное производство
-                                </div>
-                              </div>
-                            </div>
-                            <div
-                              class="scale_block_animate img_block"
-                              style="
-                                background-image: url(&quot;upload/iblock/0e1/0e1a89de1764d5f695b4055a3747f7ac.jpg&quot;);
-                              "
-                            ></div>
-                          </div>
                         </div>
                       </div>
                     </div>
@@ -4453,7 +4620,10 @@
                               <div class="wrapper_inner_tizer">
                                 <div class="wr_block">
                                   <span class="wrap_outer title">
-                                    <a class="outer_text" href="catalog/groby/">
+                                    <a
+                                      class="outer_text"
+                                      href="catalog/groby/"
+                                    >
                                       <span class="inner_text"> Гробы </span>
                                     </a>
                                   </span>
@@ -4464,7 +4634,7 @@
                             <div
                               class="scale_block_animate img_block"
                               style="
-                                background-image: url(&quot;upload/iblock/ad9/ad96ed0f9e3c852199056370e404111b.jpg&quot;);
+                                background-image: url(&quot;upload/iblock/ad9/grob.png&quot;);
                               "
                             ></div>
                           </div>
@@ -4485,7 +4655,9 @@
                                       class="outer_text"
                                       href="catalog/venki-i-korziny/"
                                     >
-                                      <span class="inner_text"> Венки </span>
+                                      <span class="inner_text">
+                                        Венки
+                                      </span>
                                     </a>
                                   </span>
                                 </div>
@@ -4497,7 +4669,71 @@
                             <div
                               class="scale_block_animate img_block"
                               style="
-                                background-image: url(&quot;upload/iblock/acf/acf354961f1b5c3d6daa98d117c87382.JPG&quot;);
+                                background-image: url(&quot;upload/iblock/acf/venok.png&quot;);
+                              "
+                            ></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-m-20 col-md-3">
+                      <div class="row">
+                        <div class="item normal_block">
+                          <div class="item_inner">
+                            <a
+                              href="catalog/kresty-ritualnye/"
+                              class="opacity_block1 dark_block_animate"
+                              title="Кресты"
+                            ></a>
+                            <div class="wrap_tizer left_blocks light_text">
+                              <div class="wrapper_inner_tizer">
+                                <div class="wr_block">
+                                  <span class="wrap_outer title">
+                                    <a class="outer_text" href="catalog/kresty-ritualnye/">
+                                      <span class="inner_text"> Кресты </span>
+                                    </a>
+                                  </span>
+                                </div>
+                                <div class="preview">Собственное производство</div>
+                              </div>
+                            </div>
+                            <div
+                              class="scale_block_animate img_block"
+                              style="
+                                background-image: url(&quot;upload/iblock/0e1/krest.png&quot;);
+                              "
+                            ></div>
+                          </div>
+                        </div>
+
+                        <div class="item normal_block">
+                          <div class="item_inner">
+                            <a
+                              href="catalog/urny-dlya-prakha/"
+                              class="opacity_block1 dark_block_animate"
+                              title="Кремация"
+                            ></a>
+                            <div class="wrap_tizer left_blocks light_text">
+                              <div class="wrapper_inner_tizer">
+                                <div class="wr_block">
+                                  <span class="wrap_outer title">
+                                    <a
+                                      class="outer_text"
+                                      href="catalog/urny-dlya-prakha/"
+                                    >
+                                      <span class="inner_text"> Урны </span>
+                                    </a>
+                                  </span>
+                                </div>
+                                <div class="preview">
+                                  В Ростове-на-Дону
+                                </div>
+                              </div>
+                            </div>
+                            <divс
+                              class="scale_block_animate img_block"
+                              style="
+                                background-image: url(&quot;upload/iblock/82b/5235748456373099582.jpg&quot;);
                               "
                             ></div>
                           </div>
@@ -4510,7 +4746,7 @@
               <hr />
             </div>
 
-            <div class="maxwidth-theme">
+            <div class="maxwidth-theme catalog-sections-spaced">
               <div class="sections_wrapper">
                 <div class="top_block">
                   <h3 class="title_block">
@@ -4940,618 +5176,415 @@
                   </div>
                 </div>
               </div>
-              <div
-                class="js_wrapper_items"
-                data-params='{"SHOW_ABSENT":"","HIDE_NOT_AVAILABLE_OFFERS":"","PRICE_CODE":["OPT","BASE"],"OFFER_TREE_PROPS":["",""],"CACHE_TIME":"36000000","CONVERT_CURRENCY":"N","CURRENCY_ID":"","OFFERS_SORT_FIELD":"sort","OFFERS_SORT_ORDER":"asc","OFFERS_SORT_FIELD2":"id","OFFERS_SORT_ORDER2":"desc","LIST_OFFERS_LIMIT":"0","CACHE_GROUPS":"N","LIST_OFFERS_PROPERTY_CODE":["",""],"SHOW_DISCOUNT_TIME":"N","SHOW_COUNTER_LIST":"","PRICE_VAT_INCLUDE":"Y","USE_PRICE_COUNT":"Y","SHOW_MEASURE":"Y","SHOW_OLD_PRICE":"Y","SHOW_DISCOUNT_PERCENT":"Y","SHOW_DISCOUNT_PERCENT_NUMBER":"N","USE_REGION":"","STORES":{"1":"2"},"DEFAULT_COUNT":"","BASKET_URL":"/basket/","OFFERS_CART_PROPERTIES":[],"PRODUCT_PROPERTIES":[],"PARTIAL_PRODUCT_PROPERTIES":"N","ADD_PROPERTIES_TO_BASKET":"Y","SHOW_DISCOUNT_TIME_EACH_SKU":"N","SHOW_ARTICLE_SKU":"","OFFER_ADD_PICT_PROP":"MORE_PHOTO","PRODUCT_QUANTITY_VARIABLE":"quantity","MAIN_IBLOCK_ID":"17","ADD_PICT_PROP":"MORE_PHOTO","GALLERY_ITEM_SHOW":"N","MAX_GALLERY_ITEMS":"5","ADD_DETAIL_TO_GALLERY_IN_LIST":"Y"}'
-              >
-                <div
-                  class="tab_slider_wrapp specials s_IrdTaW best_block clearfix"
-                  itemscope
-                  itemtype="http://schema.org/WebPage"
-                >
-                  <span
-                    class="request-data"
-                    data-value="a%3A187%3A%7Bs%3A11%3A%22IBLOCK_TYPE%22%3Bs%3A18%3A%22aspro_next_catalog%22%3Bs%3A9%3A%22IBLOCK_ID%22%3Bs%3A2%3A%2217%22%3Bs%3A10%3A%22SECTION_ID%22%3Bs%3A0%3A%22%22%3Bs%3A12%3A%22SECTION_CODE%22%3Bs%3A0%3A%22%22%3Bs%3A9%3A%22TABS_CODE%22%3Bs%3A3%3A%22HIT%22%3Bs%3A19%3A%22SECTION_USER_FIELDS%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A18%3A%22ELEMENT_SORT_FIELD%22%3Bs%3A4%3A%22sort%22%3Bs%3A18%3A%22ELEMENT_SORT_ORDER%22%3Bs%3A3%3A%22asc%22%3Bs%3A19%3A%22ELEMENT_SORT_FIELD2%22%3Bs%3A2%3A%22id%22%3Bs%3A19%3A%22ELEMENT_SORT_ORDER2%22%3Bs%3A4%3A%22desc%22%3Bs%3A11%3A%22FILTER_NAME%22%3Bs%3A13%3A%22arrFilterProp%22%3Bs%3A19%3A%22INCLUDE_SUBSECTIONS%22%3Bs%3A1%3A%22Y%22%3Bs%3A19%3A%22SHOW_ALL_WO_SECTION%22%3Bs%3A1%3A%22Y%22%3Bs%3A18%3A%22HIDE_NOT_AVAILABLE%22%3Bs%3A1%3A%22N%22%3Bs%3A18%3A%22PAGE_ELEMENT_COUNT%22%3Bs%3A2%3A%2210%22%3Bs%3A18%3A%22LINE_ELEMENT_COUNT%22%3Bs%3A1%3A%224%22%3Bs%3A13%3A%22PROPERTY_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A12%3A%22OFFERS_LIMIT%22%3Bs%3A1%3A%220%22%3Bs%3A11%3A%22SECTION_URL%22%3Bs%3A0%3A%22%22%3Bs%3A10%3A%22DETAIL_URL%22%3Bs%3A0%3A%22%22%3Bs%3A10%3A%22BASKET_URL%22%3Bs%3A8%3A%22%2Fbasket%2F%22%3Bs%3A15%3A%22ACTION_VARIABLE%22%3Bs%3A6%3A%22action%22%3Bs%3A19%3A%22PRODUCT_ID_VARIABLE%22%3Bs%3A2%3A%22id%22%3Bs%3A25%3A%22PRODUCT_QUANTITY_VARIABLE%22%3Bs%3A8%3A%22quantity%22%3Bs%3A22%3A%22PRODUCT_PROPS_VARIABLE%22%3Bs%3A4%3A%22prop%22%3Bs%3A19%3A%22SECTION_ID_VARIABLE%22%3Bs%3A10%3A%22SECTION_ID%22%3Bs%3A9%3A%22AJAX_MODE%22%3Bs%3A1%3A%22N%22%3Bs%3A16%3A%22AJAX_OPTION_JUMP%22%3Bs%3A1%3A%22N%22%3Bs%3A17%3A%22AJAX_OPTION_STYLE%22%3Bs%3A1%3A%22Y%22%3Bs%3A19%3A%22AJAX_OPTION_HISTORY%22%3Bs%3A1%3A%22N%22%3Bs%3A10%3A%22CACHE_TYPE%22%3Bs%3A1%3A%22A%22%3Bs%3A10%3A%22CACHE_TIME%22%3Bs%3A8%3A%2236000000%22%3Bs%3A12%3A%22CACHE_GROUPS%22%3Bs%3A1%3A%22N%22%3Bs%3A12%3A%22CACHE_FILTER%22%3Bs%3A1%3A%22Y%22%3Bs%3A13%3A%22META_KEYWORDS%22%3Bs%3A1%3A%22-%22%3Bs%3A16%3A%22META_DESCRIPTION%22%3Bs%3A1%3A%22-%22%3Bs%3A13%3A%22BROWSER_TITLE%22%3Bs%3A1%3A%22-%22%3Bs%3A18%3A%22ADD_SECTIONS_CHAIN%22%3Bs%3A1%3A%22N%22%3Bs%3A15%3A%22DISPLAY_COMPARE%22%3Bs%3A1%3A%22Y%22%3Bs%3A9%3A%22SET_TITLE%22%3Bs%3A1%3A%22N%22%3Bs%3A14%3A%22SET_STATUS_404%22%3Bs%3A1%3A%22N%22%3Bs%3A10%3A%22PRICE_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A3%3A%22OPT%22%3Bi%3A1%3Bs%3A4%3A%22BASE%22%3B%7Ds%3A15%3A%22USE_PRICE_COUNT%22%3Bs%3A1%3A%22Y%22%3Bs%3A16%3A%22SHOW_PRICE_COUNT%22%3Bs%3A1%3A%221%22%3Bs%3A17%3A%22PRICE_VAT_INCLUDE%22%3Bs%3A1%3A%22Y%22%3Bs%3A18%3A%22PRODUCT_PROPERTIES%22%3Ba%3A0%3A%7B%7Ds%3A20%3A%22USE_PRODUCT_QUANTITY%22%3Bs%3A1%3A%22N%22%3Bs%3A16%3A%22CONVERT_CURRENCY%22%3Bs%3A1%3A%22N%22%3Bs%3A17%3A%22DISPLAY_TOP_PAGER%22%3Bs%3A1%3A%22N%22%3Bs%3A20%3A%22DISPLAY_BOTTOM_PAGER%22%3Bs%3A1%3A%22N%22%3Bs%3A11%3A%22PAGER_TITLE%22%3Bs%3A12%3A%22%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D1%8B%22%3Bs%3A17%3A%22PAGER_SHOW_ALWAYS%22%3Bs%3A1%3A%22N%22%3Bs%3A14%3A%22PAGER_TEMPLATE%22%3Bs%3A4%3A%22main%22%3Bs%3A20%3A%22PAGER_DESC_NUMBERING%22%3Bs%3A1%3A%22N%22%3Bs%3A31%3A%22PAGER_DESC_NUMBERING_CACHE_TIME%22%3Bs%3A5%3A%2236000%22%3Bs%3A14%3A%22PAGER_SHOW_ALL%22%3Bs%3A1%3A%22N%22%3Bs%3A19%3A%22DISCOUNT_PRICE_CODE%22%3Bs%3A0%3A%22%22%3Bs%3A22%3A%22AJAX_OPTION_ADDITIONAL%22%3Bs%3A0%3A%22%22%3Bs%3A18%3A%22SHOW_ADD_FAVORITES%22%3Bs%3A1%3A%22Y%22%3Bs%3A19%3A%22SECTION_NAME_FILTER%22%3Bs%3A0%3A%22%22%3Bs%3A21%3A%22SECTION_SLIDER_FILTER%22%3Bs%3A2%3A%2221%22%3Bs%3A18%3A%22COMPONENT_TEMPLATE%22%3Bs%3A4%3A%22main%22%3Bs%3A17%3A%22OFFERS_FIELD_CODE%22%3Ba%3A4%3A%7Bi%3A0%3Bs%3A2%3A%22ID%22%3Bi%3A1%3Bs%3A0%3A%22%22%3Bi%3A2%3Bs%3A15%3A%22DETAIL_PAGE_URL%22%3Bi%3A3%3Bs%3A4%3A%22NAME%22%3B%7Ds%3A20%3A%22OFFERS_PROPERTY_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A17%3A%22OFFERS_SORT_FIELD%22%3Bs%3A4%3A%22sort%22%3Bs%3A17%3A%22OFFERS_SORT_ORDER%22%3Bs%3A3%3A%22asc%22%3Bs%3A18%3A%22OFFERS_SORT_FIELD2%22%3Bs%3A2%3A%22id%22%3Bs%3A18%3A%22OFFERS_SORT_ORDER2%22%3Bs%3A4%3A%22desc%22%3Bs%3A12%3A%22SHOW_MEASURE%22%3Bs%3A1%3A%22Y%22%3Bs%3A22%3A%22OFFERS_CART_PROPERTIES%22%3Ba%3A0%3A%7B%7Ds%3A20%3A%22DISPLAY_WISH_BUTTONS%22%3Bs%3A1%3A%22N%22%3Bs%3A21%3A%22SHOW_DISCOUNT_PERCENT%22%3Bs%3A1%3A%22Y%22%3Bs%3A14%3A%22SHOW_OLD_PRICE%22%3Bs%3A1%3A%22Y%22%3Bs%3A11%3A%22SHOW_RATING%22%3Bs%3A1%3A%22Y%22%3Bs%3A11%3A%22SALE_STIKER%22%3Bs%3A9%3A%22SALE_TEXT%22%3Bs%3A18%3A%22SHOW_DISCOUNT_TIME%22%3Bs%3A1%3A%22N%22%3Bs%3A6%3A%22STORES%22%3Ba%3A1%3A%7Bi%3A1%3Bs%3A1%3A%222%22%3B%7Ds%3A12%3A%22STIKERS_PROP%22%3Bs%3A3%3A%22HIT%22%3Bs%3A32%3A%22OFFER_SHOW_PREVIEW_PICTURE_PROPS%22%3Ba%3A0%3A%7B%7Ds%3A28%3A%22SHOW_DISCOUNT_PERCENT_NUMBER%22%3Bs%3A1%3A%22N%22%3Bs%3A23%3A%22SHOW_MEASURE_WITH_RATIO%22%3Bs%3A1%3A%22N%22%3Bs%3A27%3A%22SHOW_DISCOUNT_TIME_EACH_SKU%22%3Bs%3A1%3A%22N%22%3Bs%3A12%3A%22SHOW_BUY_BTN%22%3Bs%3A1%3A%22Y%22%3Bs%3A20%3A%22COMPOSITE_FRAME_MODE%22%3Bs%3A1%3A%22A%22%3Bs%3A20%3A%22COMPOSITE_FRAME_TYPE%22%3Bs%3A4%3A%22AUTO%22%3Bs%3A24%3A%22ADD_PROPERTIES_TO_BASKET%22%3Bs%3A1%3A%22Y%22%3Bs%3A26%3A%22PARTIAL_PRODUCT_PROPERTIES%22%3Bs%3A1%3A%22N%22%3Bs%3A12%3A%22%7EIBLOCK_TYPE%22%3Bs%3A18%3A%22aspro_next_catalog%22%3Bs%3A10%3A%22%7EIBLOCK_ID%22%3Bs%3A2%3A%2217%22%3Bs%3A11%3A%22%7ESECTION_ID%22%3Bs%3A0%3A%22%22%3Bs%3A13%3A%22%7ESECTION_CODE%22%3Bs%3A0%3A%22%22%3Bs%3A10%3A%22%7ETABS_CODE%22%3Bs%3A3%3A%22HIT%22%3Bs%3A20%3A%22%7ESECTION_USER_FIELDS%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A19%3A%22%7EELEMENT_SORT_FIELD%22%3Bs%3A4%3A%22sort%22%3Bs%3A19%3A%22%7EELEMENT_SORT_ORDER%22%3Bs%3A3%3A%22asc%22%3Bs%3A20%3A%22%7EELEMENT_SORT_FIELD2%22%3Bs%3A2%3A%22id%22%3Bs%3A20%3A%22%7EELEMENT_SORT_ORDER2%22%3Bs%3A4%3A%22desc%22%3Bs%3A12%3A%22%7EFILTER_NAME%22%3Bs%3A13%3A%22arrFilterProp%22%3Bs%3A20%3A%22%7EINCLUDE_SUBSECTIONS%22%3Bs%3A1%3A%22Y%22%3Bs%3A20%3A%22%7ESHOW_ALL_WO_SECTION%22%3Bs%3A1%3A%22Y%22%3Bs%3A19%3A%22%7EHIDE_NOT_AVAILABLE%22%3Bs%3A1%3A%22N%22%3Bs%3A19%3A%22%7EPAGE_ELEMENT_COUNT%22%3Bs%3A2%3A%2210%22%3Bs%3A19%3A%22%7ELINE_ELEMENT_COUNT%22%3Bs%3A1%3A%224%22%3Bs%3A14%3A%22%7EPROPERTY_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A13%3A%22%7EOFFERS_LIMIT%22%3Bs%3A1%3A%220%22%3Bs%3A12%3A%22%7ESECTION_URL%22%3Bs%3A0%3A%22%22%3Bs%3A11%3A%22%7EDETAIL_URL%22%3Bs%3A0%3A%22%22%3Bs%3A11%3A%22%7EBASKET_URL%22%3Bs%3A8%3A%22%2Fbasket%2F%22%3Bs%3A16%3A%22%7EACTION_VARIABLE%22%3Bs%3A6%3A%22action%22%3Bs%3A20%3A%22%7EPRODUCT_ID_VARIABLE%22%3Bs%3A2%3A%22id%22%3Bs%3A26%3A%22%7EPRODUCT_QUANTITY_VARIABLE%22%3Bs%3A8%3A%22quantity%22%3Bs%3A23%3A%22%7EPRODUCT_PROPS_VARIABLE%22%3Bs%3A4%3A%22prop%22%3Bs%3A20%3A%22%7ESECTION_ID_VARIABLE%22%3Bs%3A10%3A%22SECTION_ID%22%3Bs%3A10%3A%22%7EAJAX_MODE%22%3Bs%3A1%3A%22N%22%3Bs%3A17%3A%22%7EAJAX_OPTION_JUMP%22%3Bs%3A1%3A%22N%22%3Bs%3A18%3A%22%7EAJAX_OPTION_STYLE%22%3Bs%3A1%3A%22Y%22%3Bs%3A20%3A%22%7EAJAX_OPTION_HISTORY%22%3Bs%3A1%3A%22N%22%3Bs%3A11%3A%22%7ECACHE_TYPE%22%3Bs%3A1%3A%22A%22%3Bs%3A11%3A%22%7ECACHE_TIME%22%3Bs%3A8%3A%2236000000%22%3Bs%3A13%3A%22%7ECACHE_GROUPS%22%3Bs%3A1%3A%22N%22%3Bs%3A13%3A%22%7ECACHE_FILTER%22%3Bs%3A1%3A%22Y%22%3Bs%3A14%3A%22%7EMETA_KEYWORDS%22%3Bs%3A1%3A%22-%22%3Bs%3A17%3A%22%7EMETA_DESCRIPTION%22%3Bs%3A1%3A%22-%22%3Bs%3A14%3A%22%7EBROWSER_TITLE%22%3Bs%3A1%3A%22-%22%3Bs%3A19%3A%22%7EADD_SECTIONS_CHAIN%22%3Bs%3A1%3A%22N%22%3Bs%3A16%3A%22%7EDISPLAY_COMPARE%22%3Bs%3A1%3A%22Y%22%3Bs%3A10%3A%22%7ESET_TITLE%22%3Bs%3A1%3A%22N%22%3Bs%3A15%3A%22%7ESET_STATUS_404%22%3Bs%3A1%3A%22N%22%3Bs%3A11%3A%22%7EPRICE_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A3%3A%22OPT%22%3Bi%3A1%3Bs%3A4%3A%22BASE%22%3B%7Ds%3A16%3A%22%7EUSE_PRICE_COUNT%22%3Bs%3A1%3A%22Y%22%3Bs%3A17%3A%22%7ESHOW_PRICE_COUNT%22%3Bs%3A1%3A%221%22%3Bs%3A18%3A%22%7EPRICE_VAT_INCLUDE%22%3Bs%3A1%3A%22Y%22%3Bs%3A19%3A%22%7EPRODUCT_PROPERTIES%22%3Ba%3A0%3A%7B%7Ds%3A21%3A%22%7EUSE_PRODUCT_QUANTITY%22%3Bs%3A1%3A%22N%22%3Bs%3A17%3A%22%7ECONVERT_CURRENCY%22%3Bs%3A1%3A%22N%22%3Bs%3A18%3A%22%7EDISPLAY_TOP_PAGER%22%3Bs%3A1%3A%22N%22%3Bs%3A21%3A%22%7EDISPLAY_BOTTOM_PAGER%22%3Bs%3A1%3A%22N%22%3Bs%3A12%3A%22%7EPAGER_TITLE%22%3Bs%3A12%3A%22%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D1%8B%22%3Bs%3A18%3A%22%7EPAGER_SHOW_ALWAYS%22%3Bs%3A1%3A%22N%22%3Bs%3A15%3A%22%7EPAGER_TEMPLATE%22%3Bs%3A8%3A%22.default%22%3Bs%3A21%3A%22%7EPAGER_DESC_NUMBERING%22%3Bs%3A1%3A%22N%22%3Bs%3A32%3A%22%7EPAGER_DESC_NUMBERING_CACHE_TIME%22%3Bs%3A5%3A%2236000%22%3Bs%3A15%3A%22%7EPAGER_SHOW_ALL%22%3Bs%3A1%3A%22N%22%3Bs%3A20%3A%22%7EDISCOUNT_PRICE_CODE%22%3Bs%3A0%3A%22%22%3Bs%3A23%3A%22%7EAJAX_OPTION_ADDITIONAL%22%3Bs%3A0%3A%22%22%3Bs%3A19%3A%22%7ESHOW_ADD_FAVORITES%22%3Bs%3A1%3A%22Y%22%3Bs%3A20%3A%22%7ESECTION_NAME_FILTER%22%3Bs%3A0%3A%22%22%3Bs%3A22%3A%22%7ESECTION_SLIDER_FILTER%22%3Bs%3A2%3A%2221%22%3Bs%3A19%3A%22%7ECOMPONENT_TEMPLATE%22%3Bs%3A4%3A%22main%22%3Bs%3A18%3A%22%7EOFFERS_FIELD_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A2%3A%22ID%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A21%3A%22%7EOFFERS_PROPERTY_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A18%3A%22%7EOFFERS_SORT_FIELD%22%3Bs%3A4%3A%22sort%22%3Bs%3A18%3A%22%7EOFFERS_SORT_ORDER%22%3Bs%3A3%3A%22asc%22%3Bs%3A19%3A%22%7EOFFERS_SORT_FIELD2%22%3Bs%3A2%3A%22id%22%3Bs%3A19%3A%22%7EOFFERS_SORT_ORDER2%22%3Bs%3A4%3A%22desc%22%3Bs%3A13%3A%22%7ESHOW_MEASURE%22%3Bs%3A1%3A%22Y%22%3Bs%3A23%3A%22%7EOFFERS_CART_PROPERTIES%22%3Ba%3A0%3A%7B%7Ds%3A21%3A%22%7EDISPLAY_WISH_BUTTONS%22%3Bs%3A1%3A%22N%22%3Bs%3A22%3A%22%7ESHOW_DISCOUNT_PERCENT%22%3Bs%3A1%3A%22Y%22%3Bs%3A15%3A%22%7ESHOW_OLD_PRICE%22%3Bs%3A1%3A%22Y%22%3Bs%3A12%3A%22%7ESHOW_RATING%22%3Bs%3A1%3A%22Y%22%3Bs%3A12%3A%22%7ESALE_STIKER%22%3Bs%3A9%3A%22SALE_TEXT%22%3Bs%3A19%3A%22%7ESHOW_DISCOUNT_TIME%22%3Bs%3A1%3A%22N%22%3Bs%3A7%3A%22%7ESTORES%22%3Ba%3A3%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A1%3A%222%22%3Bi%3A2%3Bs%3A0%3A%22%22%3B%7Ds%3A13%3A%22%7ESTIKERS_PROP%22%3Bs%3A3%3A%22HIT%22%3Bs%3A33%3A%22%7EOFFER_SHOW_PREVIEW_PICTURE_PROPS%22%3Ba%3A0%3A%7B%7Ds%3A29%3A%22%7ESHOW_DISCOUNT_PERCENT_NUMBER%22%3Bs%3A1%3A%22N%22%3Bs%3A24%3A%22%7ESHOW_MEASURE_WITH_RATIO%22%3Bs%3A1%3A%22N%22%3Bs%3A28%3A%22%7ESHOW_DISCOUNT_TIME_EACH_SKU%22%3Bs%3A1%3A%22N%22%3Bs%3A13%3A%22%7ESHOW_BUY_BTN%22%3Bs%3A1%3A%22Y%22%3Bs%3A21%3A%22%7ECOMPOSITE_FRAME_MODE%22%3Bs%3A1%3A%22A%22%3Bs%3A21%3A%22%7ECOMPOSITE_FRAME_TYPE%22%3Bs%3A4%3A%22AUTO%22%3Bs%3A25%3A%22%7EADD_PROPERTIES_TO_BASKET%22%3Bs%3A1%3A%22Y%22%3Bs%3A27%3A%22%7EPARTIAL_PRODUCT_PROPERTIES%22%3Bs%3A1%3A%22N%22%3Bs%3A13%3A%22SET_SKU_TITLE%22%3Bs%3A0%3A%22%22%3Bs%3A12%3A%22REVIEWS_VIEW%22%3Bb%3A0%3Bs%3A12%3A%22DISPLAY_TYPE%22%3Bs%3A5%3A%22block%22%3Bs%3A15%3A%22USE_PERMISSIONS%22%3Bb%3A0%3Bs%3A17%3A%22GROUP_PERMISSIONS%22%3Ba%3A1%3A%7Bi%3A0%3Bi%3A1%3B%7Ds%3A16%3A%22OFFER_TREE_PROPS%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A9%3A%22PROP_CODE%22%3Bs%3A3%3A%22HIT%22%3Bs%3A13%3A%22ADD_PICT_PROP%22%3Bs%3A10%3A%22MORE_PHOTO%22%3Bs%3A19%3A%22OFFER_ADD_PICT_PROP%22%3Bs%3A10%3A%22MORE_PHOTO%22%3Bs%3A17%3A%22GALLERY_ITEM_SHOW%22%3Bs%3A1%3A%22N%22%3Bs%3A17%3A%22MAX_GALLERY_ITEMS%22%3Bs%3A1%3A%225%22%3Bs%3A29%3A%22ADD_DETAIL_TO_GALLERY_IN_LIST%22%3Bs%3A1%3A%22Y%22%3Bs%3A15%3A%22FILTER_HIT_PROP%22%3Bs%3A3%3A%22HIT%22%3B%7D"
-                  ></span>
-                  <div class="top_blocks">
-                    <ul class="tabs ajax">
-                      <li data-code="HIT" class="cur clicked">
-                        <span>Популярные товары</span>
-                      </li>
-                      <li data-code="RECOMMEND">
-                        <span>Рекомендуемые товары</span>
-                      </li>
-                      <li data-code="STOCK"><span>Акция</span></li>
-                      <li class="stretch"></li>
-                    </ul>
-                  </div>
-                  <ul class="tabs_content">
-                    <li
-                      class="tab HIT_wrapp cur opacity1"
-                      data-code="HIT"
-                      data-col="4"
-                      data-filter="a%3A6%3A%7Bs%3A18%3A%22PROPERTY_HIT_VALUE%22%3Ba%3A1%3A%7Bi%3A0%3Bs%3A33%3A%22%D0%9F%D0%BE%D0%BF%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B5+%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%8B%22%3B%7Ds%3A6%3A%22ACTIVE%22%3Bs%3A1%3A%22Y%22%3Bs%3A11%3A%22ACTIVE_DATE%22%3Bs%3A1%3A%22Y%22%3Bs%3A9%3A%22IBLOCK_ID%22%3Bs%3A2%3A%2217%22%3Bs%3A13%3A%22IBLOCK_ACTIVE%22%3Bs%3A1%3A%22Y%22%3Bs%3A21%3A%22SECTION_GLOBAL_ACTIVE%22%3Bs%3A1%3A%22Y%22%3B%7D"
-                    >
-                      <div class="tabs_slider HIT_slides wr">
-                        <div class="top_wrapper items_wrapper">
-                          <div
-                            class="fast_view_params"
-                            data-params="N%3B"
-                          ></div>
-                          <div
-                            class="catalog_block items row margin0 ajax_load block"
-                          >
-                            <div
-                              class="col-m-20 col-lg-3 col-md-4 col-sm-6 item item_block"
-                              data-col="3"
-                            >
-                              <div class="catalog_item_wrapp">
-                                <div
-                                  class="basket_props_block"
-                                  id="bx_basket_div_1247_HIT"
-                                  style="display: none"
-                                ></div>
+						<div class="js_wrapper_items"
+							data-params='{"SHOW_ABSENT":"","HIDE_NOT_AVAILABLE_OFFERS":"","PRICE_CODE":["OPT","BASE"],"OFFER_TREE_PROPS":["",""],"CACHE_TIME":"36000000","CONVERT_CURRENCY":"N","CURRENCY_ID":"","OFFERS_SORT_FIELD":"sort","OFFERS_SORT_ORDER":"asc","OFFERS_SORT_FIELD2":"id","OFFERS_SORT_ORDER2":"desc","LIST_OFFERS_LIMIT":"0","CACHE_GROUPS":"N","LIST_OFFERS_PROPERTY_CODE":["",""],"SHOW_DISCOUNT_TIME":"N","SHOW_COUNTER_LIST":"","PRICE_VAT_INCLUDE":"Y","USE_PRICE_COUNT":"Y","SHOW_MEASURE":"Y","SHOW_OLD_PRICE":"Y","SHOW_DISCOUNT_PERCENT":"Y","SHOW_DISCOUNT_PERCENT_NUMBER":"N","USE_REGION":"","STORES":{"1":"2"},"DEFAULT_COUNT":"","BASKET_URL":"/basket/","OFFERS_CART_PROPERTIES":[],"PRODUCT_PROPERTIES":[],"PARTIAL_PRODUCT_PROPERTIES":"N","ADD_PROPERTIES_TO_BASKET":"Y","SHOW_DISCOUNT_TIME_EACH_SKU":"N","SHOW_ARTICLE_SKU":"","OFFER_ADD_PICT_PROP":"MORE_PHOTO","PRODUCT_QUANTITY_VARIABLE":"quantity","MAIN_IBLOCK_ID":"17","ADD_PICT_PROP":"MORE_PHOTO","GALLERY_ITEM_SHOW":"N","MAX_GALLERY_ITEMS":"5","ADD_DETAIL_TO_GALLERY_IN_LIST":"Y"}'>
+							<div class="tab_slider_wrapp specials s_IrdTaW best_block clearfix" itemscope
+								itemtype="http://schema.org/WebPage">
+								<span class='request-data'
+									data-value='a%3A187%3A%7Bs%3A11%3A%22IBLOCK_TYPE%22%3Bs%3A18%3A%22aspro_next_catalog%22%3Bs%3A9%3A%22IBLOCK_ID%22%3Bs%3A2%3A%2217%22%3Bs%3A10%3A%22SECTION_ID%22%3Bs%3A0%3A%22%22%3Bs%3A12%3A%22SECTION_CODE%22%3Bs%3A0%3A%22%22%3Bs%3A9%3A%22TABS_CODE%22%3Bs%3A3%3A%22HIT%22%3Bs%3A19%3A%22SECTION_USER_FIELDS%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A18%3A%22ELEMENT_SORT_FIELD%22%3Bs%3A4%3A%22sort%22%3Bs%3A18%3A%22ELEMENT_SORT_ORDER%22%3Bs%3A3%3A%22asc%22%3Bs%3A19%3A%22ELEMENT_SORT_FIELD2%22%3Bs%3A2%3A%22id%22%3Bs%3A19%3A%22ELEMENT_SORT_ORDER2%22%3Bs%3A4%3A%22desc%22%3Bs%3A11%3A%22FILTER_NAME%22%3Bs%3A13%3A%22arrFilterProp%22%3Bs%3A19%3A%22INCLUDE_SUBSECTIONS%22%3Bs%3A1%3A%22Y%22%3Bs%3A19%3A%22SHOW_ALL_WO_SECTION%22%3Bs%3A1%3A%22Y%22%3Bs%3A18%3A%22HIDE_NOT_AVAILABLE%22%3Bs%3A1%3A%22N%22%3Bs%3A18%3A%22PAGE_ELEMENT_COUNT%22%3Bs%3A2%3A%2210%22%3Bs%3A18%3A%22LINE_ELEMENT_COUNT%22%3Bs%3A1%3A%224%22%3Bs%3A13%3A%22PROPERTY_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A12%3A%22OFFERS_LIMIT%22%3Bs%3A1%3A%220%22%3Bs%3A11%3A%22SECTION_URL%22%3Bs%3A0%3A%22%22%3Bs%3A10%3A%22DETAIL_URL%22%3Bs%3A0%3A%22%22%3Bs%3A10%3A%22BASKET_URL%22%3Bs%3A8%3A%22%2Fbasket%2F%22%3Bs%3A15%3A%22ACTION_VARIABLE%22%3Bs%3A6%3A%22action%22%3Bs%3A19%3A%22PRODUCT_ID_VARIABLE%22%3Bs%3A2%3A%22id%22%3Bs%3A25%3A%22PRODUCT_QUANTITY_VARIABLE%22%3Bs%3A8%3A%22quantity%22%3Bs%3A22%3A%22PRODUCT_PROPS_VARIABLE%22%3Bs%3A4%3A%22prop%22%3Bs%3A19%3A%22SECTION_ID_VARIABLE%22%3Bs%3A10%3A%22SECTION_ID%22%3Bs%3A9%3A%22AJAX_MODE%22%3Bs%3A1%3A%22N%22%3Bs%3A16%3A%22AJAX_OPTION_JUMP%22%3Bs%3A1%3A%22N%22%3Bs%3A17%3A%22AJAX_OPTION_STYLE%22%3Bs%3A1%3A%22Y%22%3Bs%3A19%3A%22AJAX_OPTION_HISTORY%22%3Bs%3A1%3A%22N%22%3Bs%3A10%3A%22CACHE_TYPE%22%3Bs%3A1%3A%22A%22%3Bs%3A10%3A%22CACHE_TIME%22%3Bs%3A8%3A%2236000000%22%3Bs%3A12%3A%22CACHE_GROUPS%22%3Bs%3A1%3A%22N%22%3Bs%3A12%3A%22CACHE_FILTER%22%3Bs%3A1%3A%22Y%22%3Bs%3A13%3A%22META_KEYWORDS%22%3Bs%3A1%3A%22-%22%3Bs%3A16%3A%22META_DESCRIPTION%22%3Bs%3A1%3A%22-%22%3Bs%3A13%3A%22BROWSER_TITLE%22%3Bs%3A1%3A%22-%22%3Bs%3A18%3A%22ADD_SECTIONS_CHAIN%22%3Bs%3A1%3A%22N%22%3Bs%3A15%3A%22DISPLAY_COMPARE%22%3Bs%3A1%3A%22Y%22%3Bs%3A9%3A%22SET_TITLE%22%3Bs%3A1%3A%22N%22%3Bs%3A14%3A%22SET_STATUS_404%22%3Bs%3A1%3A%22N%22%3Bs%3A10%3A%22PRICE_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A3%3A%22OPT%22%3Bi%3A1%3Bs%3A4%3A%22BASE%22%3B%7Ds%3A15%3A%22USE_PRICE_COUNT%22%3Bs%3A1%3A%22Y%22%3Bs%3A16%3A%22SHOW_PRICE_COUNT%22%3Bs%3A1%3A%221%22%3Bs%3A17%3A%22PRICE_VAT_INCLUDE%22%3Bs%3A1%3A%22Y%22%3Bs%3A18%3A%22PRODUCT_PROPERTIES%22%3Ba%3A0%3A%7B%7Ds%3A20%3A%22USE_PRODUCT_QUANTITY%22%3Bs%3A1%3A%22N%22%3Bs%3A16%3A%22CONVERT_CURRENCY%22%3Bs%3A1%3A%22N%22%3Bs%3A17%3A%22DISPLAY_TOP_PAGER%22%3Bs%3A1%3A%22N%22%3Bs%3A20%3A%22DISPLAY_BOTTOM_PAGER%22%3Bs%3A1%3A%22N%22%3Bs%3A11%3A%22PAGER_TITLE%22%3Bs%3A12%3A%22%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D1%8B%22%3Bs%3A17%3A%22PAGER_SHOW_ALWAYS%22%3Bs%3A1%3A%22N%22%3Bs%3A14%3A%22PAGER_TEMPLATE%22%3Bs%3A4%3A%22main%22%3Bs%3A20%3A%22PAGER_DESC_NUMBERING%22%3Bs%3A1%3A%22N%22%3Bs%3A31%3A%22PAGER_DESC_NUMBERING_CACHE_TIME%22%3Bs%3A5%3A%2236000%22%3Bs%3A14%3A%22PAGER_SHOW_ALL%22%3Bs%3A1%3A%22N%22%3Bs%3A19%3A%22DISCOUNT_PRICE_CODE%22%3Bs%3A0%3A%22%22%3Bs%3A22%3A%22AJAX_OPTION_ADDITIONAL%22%3Bs%3A0%3A%22%22%3Bs%3A18%3A%22SHOW_ADD_FAVORITES%22%3Bs%3A1%3A%22Y%22%3Bs%3A19%3A%22SECTION_NAME_FILTER%22%3Bs%3A0%3A%22%22%3Bs%3A21%3A%22SECTION_SLIDER_FILTER%22%3Bs%3A2%3A%2221%22%3Bs%3A18%3A%22COMPONENT_TEMPLATE%22%3Bs%3A4%3A%22main%22%3Bs%3A17%3A%22OFFERS_FIELD_CODE%22%3Ba%3A4%3A%7Bi%3A0%3Bs%3A2%3A%22ID%22%3Bi%3A1%3Bs%3A0%3A%22%22%3Bi%3A2%3Bs%3A15%3A%22DETAIL_PAGE_URL%22%3Bi%3A3%3Bs%3A4%3A%22NAME%22%3B%7Ds%3A20%3A%22OFFERS_PROPERTY_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A17%3A%22OFFERS_SORT_FIELD%22%3Bs%3A4%3A%22sort%22%3Bs%3A17%3A%22OFFERS_SORT_ORDER%22%3Bs%3A3%3A%22asc%22%3Bs%3A18%3A%22OFFERS_SORT_FIELD2%22%3Bs%3A2%3A%22id%22%3Bs%3A18%3A%22OFFERS_SORT_ORDER2%22%3Bs%3A4%3A%22desc%22%3Bs%3A12%3A%22SHOW_MEASURE%22%3Bs%3A1%3A%22Y%22%3Bs%3A22%3A%22OFFERS_CART_PROPERTIES%22%3Ba%3A0%3A%7B%7Ds%3A20%3A%22DISPLAY_WISH_BUTTONS%22%3Bs%3A1%3A%22N%22%3Bs%3A21%3A%22SHOW_DISCOUNT_PERCENT%22%3Bs%3A1%3A%22Y%22%3Bs%3A14%3A%22SHOW_OLD_PRICE%22%3Bs%3A1%3A%22Y%22%3Bs%3A11%3A%22SHOW_RATING%22%3Bs%3A1%3A%22Y%22%3Bs%3A11%3A%22SALE_STIKER%22%3Bs%3A9%3A%22SALE_TEXT%22%3Bs%3A18%3A%22SHOW_DISCOUNT_TIME%22%3Bs%3A1%3A%22N%22%3Bs%3A6%3A%22STORES%22%3Ba%3A1%3A%7Bi%3A1%3Bs%3A1%3A%222%22%3B%7Ds%3A12%3A%22STIKERS_PROP%22%3Bs%3A3%3A%22HIT%22%3Bs%3A32%3A%22OFFER_SHOW_PREVIEW_PICTURE_PROPS%22%3Ba%3A0%3A%7B%7Ds%3A28%3A%22SHOW_DISCOUNT_PERCENT_NUMBER%22%3Bs%3A1%3A%22N%22%3Bs%3A23%3A%22SHOW_MEASURE_WITH_RATIO%22%3Bs%3A1%3A%22N%22%3Bs%3A27%3A%22SHOW_DISCOUNT_TIME_EACH_SKU%22%3Bs%3A1%3A%22N%22%3Bs%3A12%3A%22SHOW_BUY_BTN%22%3Bs%3A1%3A%22Y%22%3Bs%3A20%3A%22COMPOSITE_FRAME_MODE%22%3Bs%3A1%3A%22A%22%3Bs%3A20%3A%22COMPOSITE_FRAME_TYPE%22%3Bs%3A4%3A%22AUTO%22%3Bs%3A24%3A%22ADD_PROPERTIES_TO_BASKET%22%3Bs%3A1%3A%22Y%22%3Bs%3A26%3A%22PARTIAL_PRODUCT_PROPERTIES%22%3Bs%3A1%3A%22N%22%3Bs%3A12%3A%22%7EIBLOCK_TYPE%22%3Bs%3A18%3A%22aspro_next_catalog%22%3Bs%3A10%3A%22%7EIBLOCK_ID%22%3Bs%3A2%3A%2217%22%3Bs%3A11%3A%22%7ESECTION_ID%22%3Bs%3A0%3A%22%22%3Bs%3A13%3A%22%7ESECTION_CODE%22%3Bs%3A0%3A%22%22%3Bs%3A10%3A%22%7ETABS_CODE%22%3Bs%3A3%3A%22HIT%22%3Bs%3A20%3A%22%7ESECTION_USER_FIELDS%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A19%3A%22%7EELEMENT_SORT_FIELD%22%3Bs%3A4%3A%22sort%22%3Bs%3A19%3A%22%7EELEMENT_SORT_ORDER%22%3Bs%3A3%3A%22asc%22%3Bs%3A20%3A%22%7EELEMENT_SORT_FIELD2%22%3Bs%3A2%3A%22id%22%3Bs%3A20%3A%22%7EELEMENT_SORT_ORDER2%22%3Bs%3A4%3A%22desc%22%3Bs%3A12%3A%22%7EFILTER_NAME%22%3Bs%3A13%3A%22arrFilterProp%22%3Bs%3A20%3A%22%7EINCLUDE_SUBSECTIONS%22%3Bs%3A1%3A%22Y%22%3Bs%3A20%3A%22%7ESHOW_ALL_WO_SECTION%22%3Bs%3A1%3A%22Y%22%3Bs%3A19%3A%22%7EHIDE_NOT_AVAILABLE%22%3Bs%3A1%3A%22N%22%3Bs%3A19%3A%22%7EPAGE_ELEMENT_COUNT%22%3Bs%3A2%3A%2210%22%3Bs%3A19%3A%22%7ELINE_ELEMENT_COUNT%22%3Bs%3A1%3A%224%22%3Bs%3A14%3A%22%7EPROPERTY_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A13%3A%22%7EOFFERS_LIMIT%22%3Bs%3A1%3A%220%22%3Bs%3A12%3A%22%7ESECTION_URL%22%3Bs%3A0%3A%22%22%3Bs%3A11%3A%22%7EDETAIL_URL%22%3Bs%3A0%3A%22%22%3Bs%3A11%3A%22%7EBASKET_URL%22%3Bs%3A8%3A%22%2Fbasket%2F%22%3Bs%3A16%3A%22%7EACTION_VARIABLE%22%3Bs%3A6%3A%22action%22%3Bs%3A20%3A%22%7EPRODUCT_ID_VARIABLE%22%3Bs%3A2%3A%22id%22%3Bs%3A26%3A%22%7EPRODUCT_QUANTITY_VARIABLE%22%3Bs%3A8%3A%22quantity%22%3Bs%3A23%3A%22%7EPRODUCT_PROPS_VARIABLE%22%3Bs%3A4%3A%22prop%22%3Bs%3A20%3A%22%7ESECTION_ID_VARIABLE%22%3Bs%3A10%3A%22SECTION_ID%22%3Bs%3A10%3A%22%7EAJAX_MODE%22%3Bs%3A1%3A%22N%22%3Bs%3A17%3A%22%7EAJAX_OPTION_JUMP%22%3Bs%3A1%3A%22N%22%3Bs%3A18%3A%22%7EAJAX_OPTION_STYLE%22%3Bs%3A1%3A%22Y%22%3Bs%3A20%3A%22%7EAJAX_OPTION_HISTORY%22%3Bs%3A1%3A%22N%22%3Bs%3A11%3A%22%7ECACHE_TYPE%22%3Bs%3A1%3A%22A%22%3Bs%3A11%3A%22%7ECACHE_TIME%22%3Bs%3A8%3A%2236000000%22%3Bs%3A13%3A%22%7ECACHE_GROUPS%22%3Bs%3A1%3A%22N%22%3Bs%3A13%3A%22%7ECACHE_FILTER%22%3Bs%3A1%3A%22Y%22%3Bs%3A14%3A%22%7EMETA_KEYWORDS%22%3Bs%3A1%3A%22-%22%3Bs%3A17%3A%22%7EMETA_DESCRIPTION%22%3Bs%3A1%3A%22-%22%3Bs%3A14%3A%22%7EBROWSER_TITLE%22%3Bs%3A1%3A%22-%22%3Bs%3A19%3A%22%7EADD_SECTIONS_CHAIN%22%3Bs%3A1%3A%22N%22%3Bs%3A16%3A%22%7EDISPLAY_COMPARE%22%3Bs%3A1%3A%22Y%22%3Bs%3A10%3A%22%7ESET_TITLE%22%3Bs%3A1%3A%22N%22%3Bs%3A15%3A%22%7ESET_STATUS_404%22%3Bs%3A1%3A%22N%22%3Bs%3A11%3A%22%7EPRICE_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A3%3A%22OPT%22%3Bi%3A1%3Bs%3A4%3A%22BASE%22%3B%7Ds%3A16%3A%22%7EUSE_PRICE_COUNT%22%3Bs%3A1%3A%22Y%22%3Bs%3A17%3A%22%7ESHOW_PRICE_COUNT%22%3Bs%3A1%3A%221%22%3Bs%3A18%3A%22%7EPRICE_VAT_INCLUDE%22%3Bs%3A1%3A%22Y%22%3Bs%3A19%3A%22%7EPRODUCT_PROPERTIES%22%3Ba%3A0%3A%7B%7Ds%3A21%3A%22%7EUSE_PRODUCT_QUANTITY%22%3Bs%3A1%3A%22N%22%3Bs%3A17%3A%22%7ECONVERT_CURRENCY%22%3Bs%3A1%3A%22N%22%3Bs%3A18%3A%22%7EDISPLAY_TOP_PAGER%22%3Bs%3A1%3A%22N%22%3Bs%3A21%3A%22%7EDISPLAY_BOTTOM_PAGER%22%3Bs%3A1%3A%22N%22%3Bs%3A12%3A%22%7EPAGER_TITLE%22%3Bs%3A12%3A%22%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D1%8B%22%3Bs%3A18%3A%22%7EPAGER_SHOW_ALWAYS%22%3Bs%3A1%3A%22N%22%3Bs%3A15%3A%22%7EPAGER_TEMPLATE%22%3Bs%3A8%3A%22.default%22%3Bs%3A21%3A%22%7EPAGER_DESC_NUMBERING%22%3Bs%3A1%3A%22N%22%3Bs%3A32%3A%22%7EPAGER_DESC_NUMBERING_CACHE_TIME%22%3Bs%3A5%3A%2236000%22%3Bs%3A15%3A%22%7EPAGER_SHOW_ALL%22%3Bs%3A1%3A%22N%22%3Bs%3A20%3A%22%7EDISCOUNT_PRICE_CODE%22%3Bs%3A0%3A%22%22%3Bs%3A23%3A%22%7EAJAX_OPTION_ADDITIONAL%22%3Bs%3A0%3A%22%22%3Bs%3A19%3A%22%7ESHOW_ADD_FAVORITES%22%3Bs%3A1%3A%22Y%22%3Bs%3A20%3A%22%7ESECTION_NAME_FILTER%22%3Bs%3A0%3A%22%22%3Bs%3A22%3A%22%7ESECTION_SLIDER_FILTER%22%3Bs%3A2%3A%2221%22%3Bs%3A19%3A%22%7ECOMPONENT_TEMPLATE%22%3Bs%3A4%3A%22main%22%3Bs%3A18%3A%22%7EOFFERS_FIELD_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A2%3A%22ID%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A21%3A%22%7EOFFERS_PROPERTY_CODE%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A18%3A%22%7EOFFERS_SORT_FIELD%22%3Bs%3A4%3A%22sort%22%3Bs%3A18%3A%22%7EOFFERS_SORT_ORDER%22%3Bs%3A3%3A%22asc%22%3Bs%3A19%3A%22%7EOFFERS_SORT_FIELD2%22%3Bs%3A2%3A%22id%22%3Bs%3A19%3A%22%7EOFFERS_SORT_ORDER2%22%3Bs%3A4%3A%22desc%22%3Bs%3A13%3A%22%7ESHOW_MEASURE%22%3Bs%3A1%3A%22Y%22%3Bs%3A23%3A%22%7EOFFERS_CART_PROPERTIES%22%3Ba%3A0%3A%7B%7Ds%3A21%3A%22%7EDISPLAY_WISH_BUTTONS%22%3Bs%3A1%3A%22N%22%3Bs%3A22%3A%22%7ESHOW_DISCOUNT_PERCENT%22%3Bs%3A1%3A%22Y%22%3Bs%3A15%3A%22%7ESHOW_OLD_PRICE%22%3Bs%3A1%3A%22Y%22%3Bs%3A12%3A%22%7ESHOW_RATING%22%3Bs%3A1%3A%22Y%22%3Bs%3A12%3A%22%7ESALE_STIKER%22%3Bs%3A9%3A%22SALE_TEXT%22%3Bs%3A19%3A%22%7ESHOW_DISCOUNT_TIME%22%3Bs%3A1%3A%22N%22%3Bs%3A7%3A%22%7ESTORES%22%3Ba%3A3%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A1%3A%222%22%3Bi%3A2%3Bs%3A0%3A%22%22%3B%7Ds%3A13%3A%22%7ESTIKERS_PROP%22%3Bs%3A3%3A%22HIT%22%3Bs%3A33%3A%22%7EOFFER_SHOW_PREVIEW_PICTURE_PROPS%22%3Ba%3A0%3A%7B%7Ds%3A29%3A%22%7ESHOW_DISCOUNT_PERCENT_NUMBER%22%3Bs%3A1%3A%22N%22%3Bs%3A24%3A%22%7ESHOW_MEASURE_WITH_RATIO%22%3Bs%3A1%3A%22N%22%3Bs%3A28%3A%22%7ESHOW_DISCOUNT_TIME_EACH_SKU%22%3Bs%3A1%3A%22N%22%3Bs%3A13%3A%22%7ESHOW_BUY_BTN%22%3Bs%3A1%3A%22Y%22%3Bs%3A21%3A%22%7ECOMPOSITE_FRAME_MODE%22%3Bs%3A1%3A%22A%22%3Bs%3A21%3A%22%7ECOMPOSITE_FRAME_TYPE%22%3Bs%3A4%3A%22AUTO%22%3Bs%3A25%3A%22%7EADD_PROPERTIES_TO_BASKET%22%3Bs%3A1%3A%22Y%22%3Bs%3A27%3A%22%7EPARTIAL_PRODUCT_PROPERTIES%22%3Bs%3A1%3A%22N%22%3Bs%3A13%3A%22SET_SKU_TITLE%22%3Bs%3A0%3A%22%22%3Bs%3A12%3A%22REVIEWS_VIEW%22%3Bb%3A0%3Bs%3A12%3A%22DISPLAY_TYPE%22%3Bs%3A5%3A%22block%22%3Bs%3A15%3A%22USE_PERMISSIONS%22%3Bb%3A0%3Bs%3A17%3A%22GROUP_PERMISSIONS%22%3Ba%3A1%3A%7Bi%3A0%3Bi%3A1%3B%7Ds%3A16%3A%22OFFER_TREE_PROPS%22%3Ba%3A2%3A%7Bi%3A0%3Bs%3A0%3A%22%22%3Bi%3A1%3Bs%3A0%3A%22%22%3B%7Ds%3A9%3A%22PROP_CODE%22%3Bs%3A3%3A%22HIT%22%3Bs%3A13%3A%22ADD_PICT_PROP%22%3Bs%3A10%3A%22MORE_PHOTO%22%3Bs%3A19%3A%22OFFER_ADD_PICT_PROP%22%3Bs%3A10%3A%22MORE_PHOTO%22%3Bs%3A17%3A%22GALLERY_ITEM_SHOW%22%3Bs%3A1%3A%22N%22%3Bs%3A17%3A%22MAX_GALLERY_ITEMS%22%3Bs%3A1%3A%225%22%3Bs%3A29%3A%22ADD_DETAIL_TO_GALLERY_IN_LIST%22%3Bs%3A1%3A%22Y%22%3Bs%3A15%3A%22FILTER_HIT_PROP%22%3Bs%3A3%3A%22HIT%22%3B%7D'></span>
+								<div class="top_blocks">
+									<ul class="tabs ajax">
+										<li data-code="HIT" class='cur clicked'><span>Популярные товары</span></li>
+										<li data-code="RECOMMEND"><span>Рекомендуемые товары</span></li>
+										<li data-code="STOCK"><span>Акция</span></li>
+										<li class="stretch"></li>
+									</ul>
+								</div>
+								<ul class="tabs_content">
+									<li class="tab HIT_wrapp cur opacity1" data-code="HIT" data-col="4"
+										data-filter="a%3A6%3A%7Bs%3A18%3A%22PROPERTY_HIT_VALUE%22%3Ba%3A1%3A%7Bi%3A0%3Bs%3A33%3A%22%D0%9F%D0%BE%D0%BF%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D1%8B%D0%B5+%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%8B%22%3B%7Ds%3A6%3A%22ACTIVE%22%3Bs%3A1%3A%22Y%22%3Bs%3A11%3A%22ACTIVE_DATE%22%3Bs%3A1%3A%22Y%22%3Bs%3A9%3A%22IBLOCK_ID%22%3Bs%3A2%3A%2217%22%3Bs%3A13%3A%22IBLOCK_ACTIVE%22%3Bs%3A1%3A%22Y%22%3Bs%3A21%3A%22SECTION_GLOBAL_ACTIVE%22%3Bs%3A1%3A%22Y%22%3B%7D">
+										<div class="tabs_slider HIT_slides wr">
 
-                                <div
-                                  class="catalog_item item_wrap main_item_wrapper"
-                                  id="bx_3966226736_1247_HIT"
-                                >
-                                  <div class="inner_wrap">
-                                    <div class="image_wrapper_block">
-                                      <div class="stickers">
-                                        <div>
-                                          <div
-                                            class="sticker_populyarnye_tovary"
-                                          >
-                                            Популярные товары
-                                          </div>
-                                        </div>
-                                      </div>
-                                      <div class="like_icons">
-                                        <div class="compare_item_button">
-                                          <span
-                                            title="Сравнить"
-                                            class="compare_item to"
-                                            data-iblock="17"
-                                            data-item="1247"
-                                            ><i></i
-                                          ></span>
-                                          <span
-                                            title="В сравнении"
-                                            class="compare_item in added"
-                                            style="display: none"
-                                            data-iblock="17"
-                                            data-item="1247"
-                                            ><i></i
-                                          ></span>
-                                        </div>
-                                      </div>
-                                      <a
-                                        href="catalog/urny-dlya-prakha/urna-dlya-prakha-metell-lak-molding-bordovyy/"
-                                        class="thumb shine"
-                                      >
-                                        <img
-                                          data-lazyload
-                                          class="lazyload noborder"
-                                          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-                                          data-src="upload/iblock/8c0/8c0b91d5e08b3ec9023fdb1a08ca5829.jpg"
-                                          alt="Урна для праха метелл лак молдинг  (Бордовый)"
-                                          title="Урна для праха метелл лак молдинг  (Бордовый)"
-                                        />
-                                      </a>
-                                      <div
-                                        class="fast_view_block"
-                                        data-event="jqm"
-                                        data-param-form_id="fast_view"
-                                        data-param-iblock_id="17"
-                                        data-param-id="1247"
-                                        data-param-item_href="%2Fcatalog%2Furny-dlya-prakha%2Furna-dlya-prakha-metell-lak-molding-bordovyy%2F"
-                                        data-name="fast_view"
-                                      >
-                                        Быстрый просмотр
-                                      </div>
-                                    </div>
-                                    <div class="item_info TYPE_1">
-                                      <div class="item-title">
-                                        <a
-                                          href="catalog/urny-dlya-prakha/urna-dlya-prakha-metell-lak-molding-bordovyy/"
-                                          class="dark_link"
-                                          ><span
-                                            >Урна для праха метелл лак молдинг
-                                            (Бордовый)</span
-                                          ></a
-                                        >
-                                      </div>
-                                      <div class="rating">
-                                        <!--'start_frame_cache_dv_1247'-->
-                                        <div class="iblock-vote small">
-                                          <table class="table-no-border">
-                                            <tr>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="1"
-                                                ></div>
-                                              </td>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="2"
-                                                ></div>
-                                              </td>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="3"
-                                                ></div>
-                                              </td>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="4"
-                                                ></div>
-                                              </td>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="5"
-                                                ></div>
-                                              </td>
-                                            </tr>
-                                          </table>
-                                        </div>
-                                        <!--'end_frame_cache_dv_1247'-->
-                                      </div>
-                                      <div class="sa_block">
-                                        <div class="item-stock">
-                                          <span
-                                            class="icon stock stock_range_2"
-                                          ></span
-                                          ><span class="value">Достаточно</span>
-                                        </div>
-                                        <div class="article_block"></div>
-                                      </div>
-                                      <div class="cost prices clearfix"></div>
-                                    </div>
-                                    <div
-                                      class="footer_button inner_content js_offers__1247_HIT"
-                                    >
-                                      <div class="sku_props"></div>
-                                      <div class="counter_wrapp">
-                                        <div
-                                          id="bx_3966226736_1247_HIT_basket_actions"
-                                          class="button_block wide"
-                                        >
-                                          <!--noindex-->
-                                          <span
-                                            class="small to-order btn btn-default white grey transition_bg transparent animate-load"
-                                            data-event="jqm"
-                                            data-param-form_id="TOORDER"
-                                            data-name="toorder"
-                                            data-autoload-product_name="Урна для праха метелл лак молдинг  (Бордовый)"
-                                            data-autoload-product_id="1247"
-                                            ><i></i><span>Под заказ</span></span
-                                          >
-                                          <div class="more_text">
-                                            Наши менеджеры обязательно свяжутся
-                                            с вами и уточнят условия заказа
-                                          </div>
-                                          <!--/noindex-->
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
 
-                            <div
-                              class="col-m-20 col-lg-3 col-md-4 col-sm-6 item item_block"
-                              data-col="3"
-                            >
-                              <div class="catalog_item_wrapp">
-                                <div
-                                  class="basket_props_block"
-                                  id="bx_basket_div_1243_HIT"
-                                  style="display: none"
-                                ></div>
 
-                                <div
-                                  class="catalog_item item_wrap main_item_wrapper"
-                                  id="bx_3966226736_1243_HIT"
-                                >
-                                  <div class="inner_wrap">
-                                    <div class="image_wrapper_block">
-                                      <div class="stickers">
-                                        <div>
-                                          <div
-                                            class="sticker_populyarnye_tovary"
-                                          >
-                                            Популярные товары
-                                          </div>
-                                        </div>
-                                      </div>
-                                      <div class="like_icons">
-                                        <div class="compare_item_button">
-                                          <span
-                                            title="Сравнить"
-                                            class="compare_item to"
-                                            data-iblock="17"
-                                            data-item="1243"
-                                            ><i></i
-                                          ></span>
-                                          <span
-                                            title="В сравнении"
-                                            class="compare_item in added"
-                                            style="display: none"
-                                            data-iblock="17"
-                                            data-item="1243"
-                                            ><i></i
-                                          ></span>
-                                        </div>
-                                      </div>
-                                      <a
-                                        href="catalog/venki-i-korziny/lenty/ruchnaya-lenta/"
-                                        class="thumb shine"
-                                      >
-                                        <img
-                                          data-lazyload
-                                          class="lazyload noborder"
-                                          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-                                          data-src="upload/iblock/318/318f074476493d703c18e385fe053c32.jpg"
-                                          alt="Ручная лента"
-                                          title="Ручная лента"
-                                        />
-                                      </a>
-                                      <div
-                                        class="fast_view_block"
-                                        data-event="jqm"
-                                        data-param-form_id="fast_view"
-                                        data-param-iblock_id="17"
-                                        data-param-id="1243"
-                                        data-param-item_href="%2Fcatalog%2Fvenki-i-korziny%2Flenty%2Fruchnaya-lenta%2F"
-                                        data-name="fast_view"
-                                      >
-                                        Быстрый просмотр
-                                      </div>
-                                    </div>
-                                    <div class="item_info TYPE_1">
-                                      <div class="item-title">
-                                        <a
-                                          href="catalog/venki-i-korziny/lenty/ruchnaya-lenta/"
-                                          class="dark_link"
-                                          ><span>Ручная лента</span></a
-                                        >
-                                      </div>
-                                      <div class="rating">
-                                        <!--'start_frame_cache_dv_1243'-->
-                                        <div class="iblock-vote small">
-                                          <table class="table-no-border">
-                                            <tr>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="1"
-                                                ></div>
-                                              </td>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="2"
-                                                ></div>
-                                              </td>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="3"
-                                                ></div>
-                                              </td>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="4"
-                                                ></div>
-                                              </td>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="5"
-                                                ></div>
-                                              </td>
-                                            </tr>
-                                          </table>
-                                        </div>
-                                        <!--'end_frame_cache_dv_1243'-->
-                                      </div>
-                                      <div class="sa_block">
-                                        <div class="item-stock">
-                                          <span
-                                            class="icon stock stock_range_3"
-                                          ></span
-                                          ><span class="value">Много</span>
-                                        </div>
-                                        <div class="article_block"></div>
-                                      </div>
-                                      <div class="cost prices clearfix"></div>
-                                    </div>
-                                    <div
-                                      class="footer_button inner_content js_offers__1243_HIT"
-                                    >
-                                      <div class="sku_props"></div>
-                                      <div class="counter_wrapp">
-                                        <div
-                                          id="bx_3966226736_1243_HIT_basket_actions"
-                                          class="button_block wide"
-                                        >
-                                          <!--noindex-->
-                                          <span
-                                            class="small to-order btn btn-default white grey transition_bg transparent animate-load"
-                                            data-event="jqm"
-                                            data-param-form_id="TOORDER"
-                                            data-name="toorder"
-                                            data-autoload-product_name="Ручная лента"
-                                            data-autoload-product_id="1243"
-                                            ><i></i><span>Под заказ</span></span
-                                          >
-                                          <div class="more_text">
-                                            Наши менеджеры обязательно свяжутся
-                                            с вами и уточнят условия заказа
-                                          </div>
-                                          <!--/noindex-->
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
 
-                            <div
-                              class="col-m-20 col-lg-3 col-md-4 col-sm-6 item item_block"
-                              data-col="3"
-                            >
-                              <div class="catalog_item_wrapp">
-                                <div
-                                  class="basket_props_block"
-                                  id="bx_basket_div_1154_HIT"
-                                  style="display: none"
-                                ></div>
+											<div class="top_wrapper items_wrapper">
+												<div class="fast_view_params" data-params="N%3B"></div>
+												<div class="catalog_block items row margin0 ajax_load block">
 
-                                <div
-                                  class="catalog_item item_wrap main_item_wrapper"
-                                  id="bx_3966226736_1154_HIT"
-                                >
-                                  <div class="inner_wrap">
-                                    <div class="image_wrapper_block">
-                                      <div class="stickers">
-                                        <div>
-                                          <div
-                                            class="sticker_populyarnye_tovary"
-                                          >
-                                            Популярные товары
-                                          </div>
-                                        </div>
-                                      </div>
-                                      <div class="like_icons">
-                                        <div class="compare_item_button">
-                                          <span
-                                            title="Сравнить"
-                                            class="compare_item to"
-                                            data-iblock="17"
-                                            data-item="1154"
-                                            ><i></i
-                                          ></span>
-                                          <span
-                                            title="В сравнении"
-                                            class="compare_item in added"
-                                            style="display: none"
-                                            data-iblock="17"
-                                            data-item="1154"
-                                            ><i></i
-                                          ></span>
-                                        </div>
-                                      </div>
-                                      <a
-                                        href="catalog/kresty-ritualnye/krest-sosnovyy-na-mogilu/krest-sosna-obozhennyy-2-1kh0-60kh0-09/"
-                                        class="thumb shine"
-                                      >
-                                        <img
-                                          data-lazyload
-                                          class="lazyload noborder"
-                                          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-                                          data-src="upload/iblock/907/90762bf9f2cc8db50a12c45d49a13ec0.png"
-                                          alt="Крест сосна обоженный(2,1х0,60х0,09)"
-                                          title="Крест сосна обоженный(2,1х0,60х0,09)"
-                                        />
-                                      </a>
-                                      <div
-                                        class="fast_view_block"
-                                        data-event="jqm"
-                                        data-param-form_id="fast_view"
-                                        data-param-iblock_id="17"
-                                        data-param-id="1154"
-                                        data-param-item_href="%2Fcatalog%2Fkresty-ritualnye%2Fkrest-sosnovyy-na-mogilu%2Fkrest-sosna-obozhennyy-2-1kh0-60kh0-09%2F"
-                                        data-name="fast_view"
-                                      >
-                                        Быстрый просмотр
-                                      </div>
-                                    </div>
-                                    <div class="item_info TYPE_1">
-                                      <div class="item-title">
-                                        <a
-                                          href="catalog/kresty-ritualnye/krest-sosnovyy-na-mogilu/krest-sosna-obozhennyy-2-1kh0-60kh0-09/"
-                                          class="dark_link"
-                                          ><span
-                                            >Крест сосна
-                                            обоженный(2,1х0,60х0,09)</span
-                                          ></a
-                                        >
-                                      </div>
-                                      <div class="rating">
-                                        <!--'start_frame_cache_dv_1154'-->
-                                        <div class="iblock-vote small">
-                                          <table class="table-no-border">
-                                            <tr>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="1"
-                                                ></div>
-                                              </td>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="2"
-                                                ></div>
-                                              </td>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="3"
-                                                ></div>
-                                              </td>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="4"
-                                                ></div>
-                                              </td>
-                                              <td>
-                                                <div
-                                                  class="star-active star-voted"
-                                                  title="5"
-                                                ></div>
-                                              </td>
-                                            </tr>
-                                          </table>
-                                        </div>
-                                        <!--'end_frame_cache_dv_1154'-->
-                                      </div>
-                                      <div class="sa_block">
-                                        <div class="item-stock">
-                                          <span
-                                            class="icon stock stock_range_1"
-                                          ></span
-                                          ><span class="value">Мало</span>
-                                        </div>
-                                        <div class="article_block"></div>
-                                      </div>
-                                      <div class="cost prices clearfix"></div>
-                                    </div>
-                                    <div
-                                      class="footer_button inner_content js_offers__1154_HIT"
-                                    >
-                                      <div class="sku_props"></div>
-                                      <div class="counter_wrapp">
-                                        <div
-                                          id="bx_3966226736_1154_HIT_basket_actions"
-                                          class="button_block wide"
-                                        >
-                                          <!--noindex-->
-                                          <span
-                                            class="small to-order btn btn-default white grey transition_bg transparent animate-load"
-                                            data-event="jqm"
-                                            data-param-form_id="TOORDER"
-                                            data-name="toorder"
-                                            data-autoload-product_name="Крест сосна обоженный(2,1х0,60х0,09)"
-                                            data-autoload-product_id="1154"
-                                            ><i></i><span>Под заказ</span></span
-                                          >
-                                          <div class="more_text">
-                                            Наши менеджеры обязательно свяжутся
-                                            с вами и уточнят условия заказа
-                                          </div>
-                                          <!--/noindex-->
-                                        </div>
-                                      </div>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <script>
-                          BX.Currency.setCurrencies([
-                            {
-                              CURRENCY: "BYN",
-                              FORMAT: {
-                                FORMAT_STRING: "# руб.",
-                                DEC_POINT: ".",
-                                THOUSANDS_SEP: "&nbsp;",
-                                DECIMALS: 2,
-                                THOUSANDS_VARIANT: "B",
-                                HIDE_ZERO: "Y",
-                              },
-                            },
-                            {
-                              CURRENCY: "EUR",
-                              FORMAT: {
-                                FORMAT_STRING: "# &euro;",
-                                DEC_POINT: ".",
-                                THOUSANDS_SEP: "&nbsp;",
-                                DECIMALS: 2,
-                                THOUSANDS_VARIANT: "B",
-                                HIDE_ZERO: "Y",
-                              },
-                            },
-                            {
-                              CURRENCY: "RUB",
-                              FORMAT: {
-                                FORMAT_STRING: "# руб.",
-                                DEC_POINT: ".",
-                                THOUSANDS_SEP: "&nbsp;",
-                                DECIMALS: 2,
-                                THOUSANDS_VARIANT: "B",
-                                HIDE_ZERO: "Y",
-                              },
-                            },
-                            {
-                              CURRENCY: "UAH",
-                              FORMAT: {
-                                FORMAT_STRING: "# грн.",
-                                DEC_POINT: ".",
-                                THOUSANDS_SEP: "&nbsp;",
-                                DECIMALS: 2,
-                                THOUSANDS_VARIANT: "B",
-                                HIDE_ZERO: "Y",
-                              },
-                            },
-                            {
-                              CURRENCY: "USD",
-                              FORMAT: {
-                                FORMAT_STRING: "$#",
-                                DEC_POINT: ".",
-                                THOUSANDS_SEP: ",",
-                                DECIMALS: 2,
-                                THOUSANDS_VARIANT: "C",
-                                HIDE_ZERO: "Y",
-                              },
-                            },
-                          ]);
-                        </script>
-                      </div>
-                    </li>
-                    <li
-                      class="tab RECOMMEND_wrapp"
-                      data-code="RECOMMEND"
-                      data-col="4"
-                      data-filter="a%3A6%3A%7Bs%3A18%3A%22PROPERTY_HIT_VALUE%22%3Ba%3A1%3A%7Bi%3A0%3Bs%3A39%3A%22%D0%A0%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5+%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%8B%22%3B%7Ds%3A6%3A%22ACTIVE%22%3Bs%3A1%3A%22Y%22%3Bs%3A11%3A%22ACTIVE_DATE%22%3Bs%3A1%3A%22Y%22%3Bs%3A9%3A%22IBLOCK_ID%22%3Bs%3A2%3A%2217%22%3Bs%3A13%3A%22IBLOCK_ACTIVE%22%3Bs%3A1%3A%22Y%22%3Bs%3A21%3A%22SECTION_GLOBAL_ACTIVE%22%3Bs%3A1%3A%22Y%22%3B%7D"
-                    >
-                      <div class="tabs_slider RECOMMEND_slides wr"></div>
-                    </li>
-                    <li
-                      class="tab STOCK_wrapp"
-                      data-code="STOCK"
-                      data-col="4"
-                      data-filter="a%3A6%3A%7Bs%3A18%3A%22PROPERTY_HIT_VALUE%22%3Ba%3A1%3A%7Bi%3A0%3Bs%3A10%3A%22%D0%90%D0%BA%D1%86%D0%B8%D1%8F%22%3B%7Ds%3A6%3A%22ACTIVE%22%3Bs%3A1%3A%22Y%22%3Bs%3A11%3A%22ACTIVE_DATE%22%3Bs%3A1%3A%22Y%22%3Bs%3A9%3A%22IBLOCK_ID%22%3Bs%3A2%3A%2217%22%3Bs%3A13%3A%22IBLOCK_ACTIVE%22%3Bs%3A1%3A%22Y%22%3Bs%3A21%3A%22SECTION_GLOBAL_ACTIVE%22%3Bs%3A1%3A%22Y%22%3B%7D"
-                    >
-                      <div class="tabs_slider STOCK_slides wr"></div>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-            </div>
+
+
+													<div class="col-m-20 col-lg-3 col-md-4 col-sm-6 item item_block"
+														data-col="3">
+														<div class="catalog_item_wrapp">
+															<div class="basket_props_block" id="bx_basket_div_1247_HIT"
+																style="display: none;">
+															</div>
+
+															<div class="catalog_item item_wrap main_item_wrapper"
+																id="bx_3966226736_1247_HIT">
+																<div class="inner_wrap">
+																	<div class="image_wrapper_block">
+																		<div class="stickers">
+																			<div>
+																				<div class="sticker_populyarnye_tovary">
+																					Популярные товары</div>
+																			</div>
+																		</div>
+																		<div class="like_icons">
+																			<div class="compare_item_button">
+																				<span title="Сравнить"
+																					class="compare_item to"
+																					data-iblock="17"
+																					data-item="1247"><i></i></span>
+																				<span title="В сравнении"
+																					class="compare_item in added"
+																					style="display: none;"
+																					data-iblock="17"
+																					data-item="1247"><i></i></span>
+																			</div>
+																		</div>
+																		<a href="catalog/urny-dlya-prakha/urna-dlya-prakha-metell-lak-molding-bordovyy/"
+																			class="thumb shine">
+																			<img data-lazyload class="lazyload noborder"
+																				src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+																				data-src="upload/iblock/8c0/8c0b91d5e08b3ec9023fdb1a08ca5829.jpg"
+																				alt="Урна для праха метелл лак молдинг  (Бордовый)"
+																				title="Урна для праха метелл лак молдинг  (Бордовый)" />
+																		</a>
+																		<div class="fast_view_block" data-event="jqm"
+																			data-param-form_id="fast_view"
+																			data-param-iblock_id="17"
+																			data-param-id="1247"
+																			data-param-item_href="%2Fcatalog%2Furny-dlya-prakha%2Furna-dlya-prakha-metell-lak-molding-bordovyy%2F"
+																			data-name="fast_view">Быстрый просмотр</div>
+																	</div>
+																	<div class="item_info TYPE_1">
+																		<div class="item-title">
+																			<a href="catalog/urny-dlya-prakha/urna-dlya-prakha-metell-lak-molding-bordovyy/"
+																				class="dark_link"><span>Урна для праха
+																					метелл лак молдинг
+																					(Бордовый)</span></a>
+																		</div>
+																		<div class="rating">
+																			<!--'start_frame_cache_dv_1247'-->
+																			<div class="iblock-vote small">
+																				<table class="table-no-border">
+																					<tr>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="1"></div>
+																						</td>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="2"></div>
+																						</td>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="3"></div>
+																						</td>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="4"></div>
+																						</td>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="5"></div>
+																						</td>
+																					</tr>
+																				</table>
+																			</div> <!--'end_frame_cache_dv_1247'-->
+																		</div>
+																		<div class="sa_block">
+																			<div class="item-stock  "><span
+																					class="icon stock stock_range_2"></span><span
+																					class="value">Достаточно</span>
+																			</div>
+																			<div class="article_block">
+																			</div>
+																		</div>
+																		<div class="cost prices clearfix">
+																		</div>
+																	</div>
+																	<div
+																		class="footer_button  inner_content js_offers__1247_HIT">
+																		<div class="sku_props">
+																		</div>
+																		<div class="counter_wrapp ">
+																			<div id="bx_3966226736_1247_HIT_basket_actions"
+																				class="button_block wide">
+																				<!--noindex-->
+																				<span
+																					class="small to-order btn btn-default white grey transition_bg transparent animate-load"
+																					data-event="jqm"
+																					data-param-form_id="TOORDER"
+																					data-name="toorder"
+																					data-autoload-product_name="Урна для праха метелл лак молдинг  (Бордовый)"
+																					data-autoload-product_id="1247"><i></i><span>Под
+																						заказ</span></span>
+																				<div class="more_text">Наши менеджеры
+																					обязательно свяжутся с вами и
+																					уточнят условия заказа</div>
+																				<!--/noindex-->
+																			</div>
+																		</div>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+
+													<div class="col-m-20 col-lg-3 col-md-4 col-sm-6 item item_block"
+														data-col="3">
+														<div class="catalog_item_wrapp">
+															<div class="basket_props_block" id="bx_basket_div_1243_HIT"
+																style="display: none;">
+															</div>
+
+															<div class="catalog_item item_wrap main_item_wrapper"
+																id="bx_3966226736_1243_HIT">
+																<div class="inner_wrap">
+																	<div class="image_wrapper_block">
+																		<div class="stickers">
+																			<div>
+																				<div class="sticker_populyarnye_tovary">
+																					Популярные товары</div>
+																			</div>
+																		</div>
+																		<div class="like_icons">
+																			<div class="compare_item_button">
+																				<span title="Сравнить"
+																					class="compare_item to"
+																					data-iblock="17"
+																					data-item="1243"><i></i></span>
+																				<span title="В сравнении"
+																					class="compare_item in added"
+																					style="display: none;"
+																					data-iblock="17"
+																					data-item="1243"><i></i></span>
+																			</div>
+																		</div>
+																		<a href="catalog/venki-i-korziny/lenty/ruchnaya-lenta/"
+																			class="thumb shine">
+																			<img data-lazyload class="lazyload noborder"
+																				src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+																				data-src="upload/iblock/318/318f074476493d703c18e385fe053c32.jpg"
+																				alt="Ручная лента"
+																				title="Ручная лента" />
+																		</a>
+																		<div class="fast_view_block" data-event="jqm"
+																			data-param-form_id="fast_view"
+																			data-param-iblock_id="17"
+																			data-param-id="1243"
+																			data-param-item_href="%2Fcatalog%2Fvenki-i-korziny%2Flenty%2Fruchnaya-lenta%2F"
+																			data-name="fast_view">Быстрый просмотр</div>
+																	</div>
+																	<div class="item_info TYPE_1">
+																		<div class="item-title">
+																			<a href="catalog/venki-i-korziny/lenty/ruchnaya-lenta/"
+																				class="dark_link"><span>Ручная
+																					лента</span></a>
+																		</div>
+																		<div class="rating">
+																			<!--'start_frame_cache_dv_1243'-->
+																			<div class="iblock-vote small">
+																				<table class="table-no-border">
+																					<tr>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="1"></div>
+																						</td>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="2"></div>
+																						</td>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="3"></div>
+																						</td>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="4"></div>
+																						</td>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="5"></div>
+																						</td>
+																					</tr>
+																				</table>
+																			</div> <!--'end_frame_cache_dv_1243'-->
+																		</div>
+																		<div class="sa_block">
+																			<div class="item-stock  "><span
+																					class="icon stock stock_range_3"></span><span
+																					class="value">Много</span></div>
+																			<div class="article_block">
+																			</div>
+																		</div>
+																		<div class="cost prices clearfix">
+																		</div>
+																	</div>
+																	<div
+																		class="footer_button  inner_content js_offers__1243_HIT">
+																		<div class="sku_props">
+																		</div>
+																		<div class="counter_wrapp ">
+																			<div id="bx_3966226736_1243_HIT_basket_actions"
+																				class="button_block wide">
+																				<!--noindex-->
+																				<span
+																					class="small to-order btn btn-default white grey transition_bg transparent animate-load"
+																					data-event="jqm"
+																					data-param-form_id="TOORDER"
+																					data-name="toorder"
+																					data-autoload-product_name="Ручная лента"
+																					data-autoload-product_id="1243"><i></i><span>Под
+																						заказ</span></span>
+																				<div class="more_text">Наши менеджеры
+																					обязательно свяжутся с вами и
+																					уточнят условия заказа</div>
+																				<!--/noindex-->
+																			</div>
+																		</div>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+
+													<div class="col-m-20 col-lg-3 col-md-4 col-sm-6 item item_block"
+														data-col="3">
+														<div class="catalog_item_wrapp">
+															<div class="basket_props_block" id="bx_basket_div_1154_HIT"
+																style="display: none;">
+															</div>
+
+															<div class="catalog_item item_wrap main_item_wrapper"
+																id="bx_3966226736_1154_HIT">
+																<div class="inner_wrap">
+																	<div class="image_wrapper_block">
+																		<div class="stickers">
+																			<div>
+																				<div class="sticker_populyarnye_tovary">
+																					Популярные товары</div>
+																			</div>
+																		</div>
+																		<div class="like_icons">
+																			<div class="compare_item_button">
+																				<span title="Сравнить"
+																					class="compare_item to"
+																					data-iblock="17"
+																					data-item="1154"><i></i></span>
+																				<span title="В сравнении"
+																					class="compare_item in added"
+																					style="display: none;"
+																					data-iblock="17"
+																					data-item="1154"><i></i></span>
+																			</div>
+																		</div>
+																		<a href="catalog/kresty-ritualnye/krest-sosnovyy-na-mogilu/krest-sosna-obozhennyy-2-1kh0-60kh0-09/"
+																			class="thumb shine">
+																			<img data-lazyload class="lazyload noborder"
+																				src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+																				data-src="upload/iblock/907/90762bf9f2cc8db50a12c45d49a13ec0.png"
+																				alt="Крест сосна обоженный(2,1х0,60х0,09)"
+																				title="Крест сосна обоженный(2,1х0,60х0,09)" />
+																		</a>
+																		<div class="fast_view_block" data-event="jqm"
+																			data-param-form_id="fast_view"
+																			data-param-iblock_id="17"
+																			data-param-id="1154"
+																			data-param-item_href="%2Fcatalog%2Fkresty-ritualnye%2Fkrest-sosnovyy-na-mogilu%2Fkrest-sosna-obozhennyy-2-1kh0-60kh0-09%2F"
+																			data-name="fast_view">Быстрый просмотр</div>
+																	</div>
+																	<div class="item_info TYPE_1">
+																		<div class="item-title">
+																			<a href="catalog/kresty-ritualnye/krest-sosnovyy-na-mogilu/krest-sosna-obozhennyy-2-1kh0-60kh0-09/"
+																				class="dark_link"><span>Крест сосна
+																					обоженный(2,1х0,60х0,09)</span></a>
+																		</div>
+																		<div class="rating">
+																			<!--'start_frame_cache_dv_1154'-->
+																			<div class="iblock-vote small">
+																				<table class="table-no-border">
+																					<tr>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="1"></div>
+																						</td>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="2"></div>
+																						</td>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="3"></div>
+																						</td>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="4"></div>
+																						</td>
+																						<td>
+																							<div class="star-active star-voted"
+																								title="5"></div>
+																						</td>
+																					</tr>
+																				</table>
+																			</div> <!--'end_frame_cache_dv_1154'-->
+																		</div>
+																		<div class="sa_block">
+																			<div class="item-stock  "><span
+																					class="icon stock stock_range_1"></span><span
+																					class="value">Мало</span></div>
+																			<div class="article_block">
+																			</div>
+																		</div>
+																		<div class="cost prices clearfix">
+																		</div>
+																	</div>
+																	<div
+																		class="footer_button  inner_content js_offers__1154_HIT">
+																		<div class="sku_props">
+																		</div>
+																		<div class="counter_wrapp ">
+																			<div id="bx_3966226736_1154_HIT_basket_actions"
+																				class="button_block wide">
+																				<!--noindex-->
+																				<span
+																					class="small to-order btn btn-default white grey transition_bg transparent animate-load"
+																					data-event="jqm"
+																					data-param-form_id="TOORDER"
+																					data-name="toorder"
+																					data-autoload-product_name="Крест сосна обоженный(2,1х0,60х0,09)"
+																					data-autoload-product_id="1154"><i></i><span>Под
+																						заказ</span></span>
+																				<div class="more_text">Наши менеджеры
+																					обязательно свяжутся с вами и
+																					уточнят условия заказа</div>
+																				<!--/noindex-->
+																			</div>
+																		</div>
+																	</div>
+																</div>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<script>
+												BX.Currency.setCurrencies([{ 'CURRENCY': 'BYN', 'FORMAT': { 'FORMAT_STRING': '# руб.', 'DEC_POINT': '.', 'THOUSANDS_SEP': '&nbsp;', 'DECIMALS': 2, 'THOUSANDS_VARIANT': 'B', 'HIDE_ZERO': 'Y' } }, { 'CURRENCY': 'EUR', 'FORMAT': { 'FORMAT_STRING': '# &euro;', 'DEC_POINT': '.', 'THOUSANDS_SEP': '&nbsp;', 'DECIMALS': 2, 'THOUSANDS_VARIANT': 'B', 'HIDE_ZERO': 'Y' } }, { 'CURRENCY': 'RUB', 'FORMAT': { 'FORMAT_STRING': '# руб.', 'DEC_POINT': '.', 'THOUSANDS_SEP': '&nbsp;', 'DECIMALS': 2, 'THOUSANDS_VARIANT': 'B', 'HIDE_ZERO': 'Y' } }, { 'CURRENCY': 'UAH', 'FORMAT': { 'FORMAT_STRING': '# грн.', 'DEC_POINT': '.', 'THOUSANDS_SEP': '&nbsp;', 'DECIMALS': 2, 'THOUSANDS_VARIANT': 'B', 'HIDE_ZERO': 'Y' } }, { 'CURRENCY': 'USD', 'FORMAT': { 'FORMAT_STRING': '$#', 'DEC_POINT': '.', 'THOUSANDS_SEP': ',', 'DECIMALS': 2, 'THOUSANDS_VARIANT': 'C', 'HIDE_ZERO': 'Y' } }]);
+											</script>
+
+										</div>
+									</li>
+									<li class="tab RECOMMEND_wrapp " data-code="RECOMMEND" data-col="4"
+										data-filter="a%3A6%3A%7Bs%3A18%3A%22PROPERTY_HIT_VALUE%22%3Ba%3A1%3A%7Bi%3A0%3Bs%3A39%3A%22%D0%A0%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D1%83%D0%B5%D0%BC%D1%8B%D0%B5+%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D1%8B%22%3B%7Ds%3A6%3A%22ACTIVE%22%3Bs%3A1%3A%22Y%22%3Bs%3A11%3A%22ACTIVE_DATE%22%3Bs%3A1%3A%22Y%22%3Bs%3A9%3A%22IBLOCK_ID%22%3Bs%3A2%3A%2217%22%3Bs%3A13%3A%22IBLOCK_ACTIVE%22%3Bs%3A1%3A%22Y%22%3Bs%3A21%3A%22SECTION_GLOBAL_ACTIVE%22%3Bs%3A1%3A%22Y%22%3B%7D">
+										<div class="tabs_slider RECOMMEND_slides wr">
+										</div>
+									</li>
+									<li class="tab STOCK_wrapp " data-code="STOCK" data-col="4"
+										data-filter="a%3A6%3A%7Bs%3A18%3A%22PROPERTY_HIT_VALUE%22%3Ba%3A1%3A%7Bi%3A0%3Bs%3A10%3A%22%D0%90%D0%BA%D1%86%D0%B8%D1%8F%22%3B%7Ds%3A6%3A%22ACTIVE%22%3Bs%3A1%3A%22Y%22%3Bs%3A11%3A%22ACTIVE_DATE%22%3Bs%3A1%3A%22Y%22%3Bs%3A9%3A%22IBLOCK_ID%22%3Bs%3A2%3A%2217%22%3Bs%3A13%3A%22IBLOCK_ACTIVE%22%3Bs%3A1%3A%22Y%22%3Bs%3A21%3A%22SECTION_GLOBAL_ACTIVE%22%3Bs%3A1%3A%22Y%22%3B%7D">
+										<div class="tabs_slider STOCK_slides wr">
+										</div>
+									</li>
+								</ul>
+							</div>
+						</div>
+
+					</div>
+
+
+
 
             <div class="maxwidth-theme">
               <div class="company_bottom_block">
@@ -5590,10 +5623,10 @@
         </div>
         <a href="raschet-cen-na-ritualnye-uslugi/index.php">
           <div
-            title="Расcчитать стоимость похоронных услуг"
+            title="Рассчитать стоимость оптового заказа"
             class="button_toCalc btn-lg w_icons btn btn-default transition_bg animate-load"
           >
-            Расcчитать стоимость похоронных услуг
+            Рассчитать стоимость оптового заказа
           </div>
         </a>
       </div>
@@ -6086,6 +6119,88 @@
     <!--'start_frame_cache_all-basketitems-block'-->
     <!--'end_frame_cache_all-basketitems-block'-->
     <script>
+      (function () {
+        function getBasketInfo(doc, selector) {
+          var link =
+            doc.querySelector(".header_wrap " + selector) ||
+            doc.querySelector(selector);
+
+          if (!link) {
+            return null;
+          }
+
+          var directCount = link.querySelector(".js-basket-block > .count");
+          var titleCount = link.querySelector(".title .count");
+          var anyCount = directCount || titleCount || link.querySelector(".count");
+          var prices = link.querySelector(".prices");
+
+          return {
+            href: link.getAttribute("href"),
+            title: link.getAttribute("title"),
+            count: anyCount ? anyCount.textContent.trim() : "",
+            price: prices ? prices.textContent.trim() : "",
+            filled: link.classList.contains("basket-count"),
+          };
+        }
+
+        function applyBasketInfo(selector, info) {
+          if (!info) {
+            return;
+          }
+
+          document.querySelectorAll(selector).forEach(function (link) {
+            if (info.href) {
+              link.setAttribute("href", info.href);
+            }
+
+            if (info.title) {
+              link.setAttribute("title", info.title);
+            }
+
+            link.classList.toggle("basket-count", info.filled);
+
+            link.querySelectorAll(".count").forEach(function (count) {
+              count.textContent = info.count;
+              count.classList.toggle("empted", !info.filled);
+            });
+
+            link.querySelectorAll(".prices").forEach(function (price) {
+              if (info.price) {
+                price.textContent = info.price;
+              }
+            });
+          });
+        }
+
+        function syncBasketHeader() {
+          if (!window.fetch || !window.DOMParser) {
+            return;
+          }
+
+          fetch("/basket/?clear_cache=Y", {
+            credentials: "same-origin",
+            cache: "no-store",
+          })
+            .then(function (response) {
+              return response.text();
+            })
+            .then(function (html) {
+              var doc = new DOMParser().parseFromString(html, "text/html");
+
+              applyBasketInfo(".basket-link.basket", getBasketInfo(doc, ".basket-link.basket"));
+              applyBasketInfo(".basket-link.delay", getBasketInfo(doc, ".basket-link.delay"));
+            })
+            .catch(function () {});
+        }
+
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", syncBasketHeader);
+        } else {
+          syncBasketHeader();
+        }
+      })();
+    </script>
+    <script>
       document.addEventListener("DOMContentLoaded", function () {
         document.querySelectorAll("img[data-src]").forEach(function (img) {
           var src = img.getAttribute("data-src");
@@ -6102,6 +6217,97 @@
           }
         });
       });
+    </script>
+    <script>
+      (function () {
+        if (window.avroraFloatingButtonsDocked) {
+          return;
+        }
+
+        function initDocking() {
+          var footer = document.getElementById("footer");
+          var footerGap = 18;
+          var ticking = false;
+          var buttons = [
+            { selector: ".button_toCalc", bottom: 28, extraLift: 0 },
+            { selector: "a.scroll-to-top", bottom: 102, extraLift: 74 },
+          ];
+
+          if (!footer) {
+            return;
+          }
+
+          window.avroraFloatingButtonsDocked = true;
+
+          function setImportantStyle(element, property, value) {
+            element.style.setProperty(property, value, "important");
+          }
+
+          function getAbsoluteParent(element) {
+            var parent = element.parentElement;
+
+            while (parent && parent !== document.body) {
+              if (window.getComputedStyle(parent).position !== "static") {
+                return parent;
+              }
+
+              parent = parent.parentElement;
+            }
+
+            return document.body;
+          }
+
+          function update() {
+            ticking = false;
+
+            var scrollTop = window.pageYOffset || document.documentElement.scrollTop || 0;
+            var viewportBottom = scrollTop + window.innerHeight;
+            var footerTop = footer.getBoundingClientRect().top + scrollTop;
+
+            buttons.forEach(function (button) {
+              var element = document.querySelector(button.selector);
+
+              if (!element) {
+                return;
+              }
+
+              var height = element.offsetHeight;
+              var fixedTop = viewportBottom - button.bottom - height;
+              var dockedTop = footerTop - footerGap - button.extraLift - height;
+              var offsetParent = getAbsoluteParent(element);
+              var parentRect = offsetParent.getBoundingClientRect();
+              var parentTop = parentRect.top + scrollTop;
+
+              if (fixedTop >= dockedTop) {
+                setImportantStyle(element, "position", "absolute");
+                setImportantStyle(element, "top", dockedTop - parentTop + "px");
+                setImportantStyle(element, "bottom", "auto");
+              } else {
+                setImportantStyle(element, "position", "fixed");
+                element.style.removeProperty("top");
+                element.style.removeProperty("bottom");
+              }
+            });
+          }
+
+          function requestUpdate() {
+            if (!ticking) {
+              ticking = true;
+              window.requestAnimationFrame(update);
+            }
+          }
+
+          update();
+          window.addEventListener("scroll", requestUpdate, { passive: true });
+          window.addEventListener("resize", requestUpdate);
+        }
+
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", initDocking);
+        } else {
+          initDocking();
+        }
+      })();
     </script>
   </body>
 </html>

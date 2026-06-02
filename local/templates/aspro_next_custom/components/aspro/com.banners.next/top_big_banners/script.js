@@ -5,14 +5,16 @@ function checkNavColor(slider){
 	else
 		slider.find('.flex-control-nav').removeClass('flex-dark');
 
-	var eventdata = {slider: slider};
-	BX.onCustomEvent('onSlide', [eventdata]);
+	if(typeof BX !== 'undefined' && BX.onCustomEvent){
+		var eventdata = {slider: slider};
+		BX.onCustomEvent('onSlide', [eventdata]);
+	}
 }
 
 $(document).ready(function(){
 	if($('.top_slider_wrapp .flexslider').length){
-		var config = {"controlNav": true, "animationLoop": true, "pauseOnHover" : true};
-		if(typeof(arNextOptions['THEME']) != 'undefined'){
+		var config = {"controlNav": true, "directionNav": true, "animationLoop": true, "pauseOnHover" : true};
+		if(typeof arNextOptions !== 'undefined' && typeof(arNextOptions['THEME']) != 'undefined'){
 			var slideshowSpeed = Math.abs(parseInt(arNextOptions['THEME']['BIGBANNER_SLIDESSHOWSPEED']));
 			var animationSpeed = Math.abs(parseInt(arNextOptions['THEME']['BIGBANNER_ANIMATIONSPEED']));
 			config["slideshow"] = (slideshowSpeed && arNextOptions['THEME']['BIGBANNER_ANIMATIONTYPE'].length ? true : false);
@@ -27,6 +29,7 @@ $(document).ready(function(){
 				config["direction"] = (arNextOptions['THEME']['BIGBANNER_ANIMATIONTYPE'] === 'SLIDE_VERTICAL' ? 'vertical' : 'horizontal');
 			}
 			config.start = function(slider){
+				slider.addClass('is-ready');
 				checkNavColor(slider);
 
 				if(slider.count <= 1){
@@ -39,6 +42,11 @@ $(document).ready(function(){
 			}
 		}
 
-		$(".top_slider_wrapp .flexslider").flexslider(config);
+		$(".top_slider_wrapp .flexslider").each(function(){
+			var slider = $(this);
+			if(!slider.data('flexslider')){
+				slider.flexslider(config);
+			}
+		});
 	}
 });

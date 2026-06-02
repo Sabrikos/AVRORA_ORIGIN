@@ -1,11 +1,91 @@
 <?
 require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
+$APPLICATION->AddHeadString('<style>
+.useful-info-frame {
+	padding: 30px;
+	border: 1px solid #dedede;
+	background: #fff;
+}
+.useful-info-frame:after {
+	content: "";
+	display: block;
+	clear: both;
+}
+.useful-info-frame .detailimage {
+	float: left;
+	width: 48%;
+	max-width: 560px;
+	margin: 0 28px 18px 0;
+}
+.useful-info-frame .detailimage a,
+.useful-info-frame .detailimage img {
+	display: block;
+}
+.useful-info-frame .detailimage img {
+	width: 100% !important;
+	height: auto !important;
+}
+.useful-info-frame .content {
+	color: #555;
+	font-size: 14px;
+	line-height: 1.6;
+}
+.useful-info-frame .content p,
+.useful-info-frame .content li {
+	color: #555;
+	font-size: 14px;
+	line-height: 1.6;
+}
+.useful-info-frame .content p {
+	margin: 0 0 18px;
+}
+.useful-info-frame .content ol,
+.useful-info-frame .content ul {
+	margin-top: 0;
+	margin-bottom: 22px;
+}
+.useful-info-frame .content ol {
+	padding-left: 22px;
+	list-style: decimal;
+	overflow: hidden;
+}
+.useful-info-frame .content ul {
+	padding-left: 22px;
+	list-style: disc;
+	overflow: hidden;
+}
+.useful-info-frame .content ol li,
+.useful-info-frame .content ul li {
+	display: list-item;
+}
+.useful-info-frame .content b,
+.useful-info-frame .content h5 {
+	color: #1d2029;
+	font-size: 15px;
+	line-height: 1.3;
+	font-weight: 700;
+}
+.useful-info-frame .content h5 {
+	margin: 30px 0 14px;
+}
+@media (max-width: 767px) {
+	.useful-info-frame {
+		padding: 22px;
+	}
+	.useful-info-frame .detailimage {
+		float: none;
+		width: 100%;
+		max-width: none;
+		margin: 0 0 22px;
+	}
+}
+</style>');
 $APPLICATION->SetPageProperty("keywords_inner", "что делать если умер человек, что делать если человек умер дома,что делать если человек умер в квартире, что делать если умер близкий человек, что надо делать если человек умер в больнице, если человек умер дома что делать в первую очередь");
 $APPLICATION->SetPageProperty("title", "Что делать , если умер близкий человек");
 $APPLICATION->SetPageProperty("keywords", "Что делать если умер человек, умер человек");
 $APPLICATION->SetPageProperty("description", "Что делать если умер близкий человек?");
 $APPLICATION->SetTitle("Что делать , если умер близкий человек");
-?><div class="detail services">
+?><div class="detail services useful-info-frame">
 	 <script>
 				$('h1').addClass('shares');
 				$(document).ready(function(){

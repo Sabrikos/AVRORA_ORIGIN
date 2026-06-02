@@ -1,6 +1,8 @@
 <?
 if($arResult){
 	$arResult = CNext::getChilds($arResult);
+	require_once $_SERVER['DOCUMENT_ROOT'].'/local/include/avrora_menu_filter.php';
+	$arResult = avroraFilterRemovedMenuItems($arResult);
 	$isCatalog=false;
 	$arCatalogItem=array();
 	foreach($arResult as $key=>$arItem){

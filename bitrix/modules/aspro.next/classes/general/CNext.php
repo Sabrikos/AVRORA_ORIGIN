@@ -2555,14 +2555,11 @@ class CNext{
 
 	public static function ShowLogo(){
 		global $arSite;
-		$arTheme = self::GetFrontParametrsValues(SITE_ID);
-		$text = '<a href="'.SITE_DIR.'">';
-		if($arImg = unserialize(Option::get(self::moduleID, "LOGO_IMAGE", serialize(array()))))
-			$text .= '<img src="'.CFile::GetPath($arImg[0]).'" alt="'.$arSite["SITE_NAME"].'" title="'.$arSite["SITE_NAME"].'" data-src="" />';
-		elseif(self::checkContentFile(SITE_DIR.'/include/logo_svg.php'))
-			$text .= File::getFileContents($_SERVER['DOCUMENT_ROOT'].SITE_DIR.'/include/logo_svg.php');
-		else
-			$text .= '<img src="'.$arTheme["LOGO_IMAGE"].'" alt="'.$arSite["SITE_NAME"].'" title="'.$arSite["SITE_NAME"].'" data-src="" />';
+		$logoPath = SITE_DIR.'upload/CNext/cec/avrora-logo-main.png';
+		$alt = htmlspecialcharsbx($arSite["SITE_NAME"]);
+		$text = '<a class="logo-with-text" href="'.SITE_DIR.'">';
+		$text .= '<img src="'.$logoPath.'" alt="'.$alt.'" title="'.$alt.'" data-src="'.$logoPath.'" />';
+		$text .= '<span class="logo-subtitle">оптовые ритуальные товары</span>';
 		$text .= '</a>';
 
 		return $text;
@@ -2570,16 +2567,11 @@ class CNext{
 
 	public static function ShowLogoFixed(){
 		global $arSite;
-		$arTheme = self::GetFrontParametrsValues(SITE_ID);
-		$text = '<a href="'.SITE_DIR.'">';
-		if($arImg = unserialize(Option::get(self::moduleID, "LOGO_IMAGE_FIXED", serialize(array()))))
-			$text .= '<img src="'.CFile::GetPath($arImg[0]).'" alt="'.$arSite["SITE_NAME"].'" title="'.$arSite["SITE_NAME"].'" data-src="" />';
-		elseif($arImg = unserialize(Option::get(self::moduleID, "LOGO_IMAGE", serialize(array()))))
-			$text .= '<img src="'.CFile::GetPath($arImg[0]).'" alt="'.$arSite["SITE_NAME"].'" title="'.$arSite["SITE_NAME"].'" data-src="" />';
-		elseif(self::checkContentFile(SITE_DIR.'/include/logo_svg.php'))
-			$text .= File::getFileContents($_SERVER['DOCUMENT_ROOT'].SITE_DIR.'/include/logo_svg.php');
-		else
-			$text .= '<img src="'.$arTheme["LOGO_IMAGE"].'" alt="'.$arSite["SITE_NAME"].'" title="'.$arSite["SITE_NAME"].'" data-src="" />';
+		$logoPath = SITE_DIR.'upload/CNext/cec/avrora-logo-main.png';
+		$alt = htmlspecialcharsbx($arSite["SITE_NAME"]);
+		$text = '<a class="logo-with-text" href="'.SITE_DIR.'">';
+		$text .= '<img src="'.$logoPath.'" alt="'.$alt.'" title="'.$alt.'" data-src="'.$logoPath.'" />';
+		$text .= '<span class="logo-subtitle">оптовые ритуальные товары</span>';
 		$text .= '</a>';
 
 		return $text;
@@ -5641,7 +5633,7 @@ class CNext{
 		if($bShowBasket === NULL)
 		{
 			$arFrontParametrs = self::GetFrontParametrsValues(SITE_ID);
-			$bShowBasket = ($arFrontParametrs['SHOW_BASKET_ON_PAGES'] == 'Y' || ($arFrontParametrs['SHOW_BASKET_ON_PAGES'] == 'N' && (!self::IsBasketPage() && !self::IsOrderPage())));
+			$bShowBasket = ($arFrontParametrs['SHOW_BASKET_ON_PAGES'] == 'Y' || ($arFrontParametrs['SHOW_BASKET_ON_PAGES'] == 'N' && !self::IsOrderPage()));
 		}
 		return $bShowBasket;
 	}
@@ -7849,4 +7841,3 @@ class CNext{
 		return $arResult;
 	}
 }
-

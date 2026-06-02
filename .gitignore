@@ -6,6 +6,8 @@
 *.err
 
 # Bitrix runtime/cache
+/bitrix/.settings.php
+/bitrix/php_interface/dbconn.php
 /bitrix/cache/
 /bitrix/managed_cache/
 /bitrix/stack_cache/

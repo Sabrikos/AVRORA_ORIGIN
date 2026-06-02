@@ -120,6 +120,19 @@ list($bPhoneAuthSupported, $bPhoneAuthShow, $bPhoneAuthRequired, $bPhoneAuthUse)
 								});
 								<?endif;?>
 
+								function syncRegisterLoginWithEmail(){
+									var $login = $('#input_LOGIN');
+									var $email = $('#input_EMAIL');
+
+									if($login.length && $login.attr('type') === 'hidden' && $email.length){
+										$login.val($email.val());
+									}
+								}
+
+								$('#input_EMAIL').on('input change', syncRegisterLoginWithEmail);
+								$('form#registraion-page-form').on('submit', syncRegisterLoginWithEmail);
+								syncRegisterLoginWithEmail();
+
 								$("form#registraion-page-form").validate
 								({
 									rules:{ emails: "email"},
@@ -275,7 +288,13 @@ list($bPhoneAuthSupported, $bPhoneAuthShow, $bPhoneAuthRequired, $bPhoneAuthUse)
 												<?break;
 												default:?>
 													<?// hide login?>
-													<input size="30" id="input_<?=$FIELD;?>" <?=(($FIELD == "LOGIN" && $arTheme["LOGIN_EQUAL_EMAIL"]["VALUE"] == "Y") ? 'type="hidden" value="1"' : 'type="text"');?> name="REGISTER[<?=$FIELD?>]" value="<?=$arResult["VALUES"][$FIELD]?>" />
+													<?
+													$value = $arResult["VALUES"][$FIELD];
+													if($FIELD == "LOGIN" && $arTheme["LOGIN_EQUAL_EMAIL"]["VALUE"] == "Y"){
+														$value = $arResult["VALUES"]["EMAIL"] ?: $_REQUEST["REGISTER"]["EMAIL"];
+													}
+													?>
+													<input size="30" id="input_<?=$FIELD;?>" type="<?=(($FIELD == "LOGIN" && $arTheme["LOGIN_EQUAL_EMAIL"]["VALUE"] == "Y") ? "hidden" : "text");?>" name="REGISTER[<?=$FIELD?>]" value="<?=htmlspecialcharsbx($value)?>" />
 													<?if ($FIELD == "PERSONAL_BIRTHDAY"){?>
 														<?$APPLICATION->IncludeComponent(
 															'bitrix:main.calendar',

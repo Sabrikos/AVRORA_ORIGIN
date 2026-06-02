@@ -1,9 +1,41 @@
 <?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
+$APPLICATION->AddHeadString('<style>
+.policy-text-frame {
+	padding: 30px;
+	border: 1px solid #dedede;
+	background: #fff;
+}
+.policy-text-frame > *:first-child {
+	margin-top: 0 !important;
+}
+.policy-text-frame h2 {
+	margin: 0 0 22px;
+	color: #1d2029;
+	font-size: 22px;
+	line-height: 1.3;
+	font-weight: 700;
+}
+.policy-text-frame p,
+.policy-text-frame li {
+	color: #555;
+	font-size: 14px;
+	line-height: 1.6;
+}
+.policy-text-frame p {
+	margin: 0 0 18px;
+}
+@media (max-width: 767px) {
+	.policy-text-frame {
+		padding: 22px;
+	}
+}
+</style>');
 $APPLICATION->SetPageProperty("title", "Соглашение на обработку персональных данных");
 $APPLICATION->SetPageProperty("keywords", "Соглашение на обработку персональных данных");
 $APPLICATION->SetPageProperty("description", "Соглашение на обработку персональных данных");
 $APPLICATION->SetPageProperty("HIDE_LEFT_BLOCK", "Y");
-$APPLICATION->SetTitle("Соглашение на обработку персональных данных");?><h2> <b>Текст соглашения на обработку данных:&nbsp;</b> </h2>
+$APPLICATION->SetTitle("Соглашение на обработку персональных данных");?><div class="policy-text-frame">
+<h2> <b>Текст соглашения на обработку данных:&nbsp;</b> </h2>
 <p>
 	 Настоящим в соответствии с Федеральным законом № 152-ФЗ «О персональных данных» от 27.07.2006 года Вы подтверждаете свое согласие на обработку ИП Дюбин Василием Анатольевичем персональных данных: сбор, систематизацию, накопление, хранение, уточнение (обновление, изменение), использование, передачу исключительно в целях продажи программного обеспечения на Ваше имя, как это описано ниже, блокирование, обезличивание, уничтожение.&nbsp;
 </p>
@@ -32,4 +64,4 @@ $APPLICATION->SetTitle("Соглашение на обработку персо�
  <br>
 </p>
 <ul>
-</ul><?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>
+</ul></div><?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>

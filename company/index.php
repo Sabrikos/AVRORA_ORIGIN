@@ -1,16 +1,66 @@
 <?
 require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
+$APPLICATION->AddHeadString('<style>
+.company-text-frame {
+	padding: 30px;
+	border: 1px solid #dedede;
+	background: #fff;
+}
+.company-text-frame > *:first-child {
+	margin-top: 0 !important;
+}
+.company-text-frame + .company-text-frame {
+	margin-top: 28px;
+}
+.company-intro-note {
+	margin-bottom: 28px;
+	padding: 24px 26px 6px;
+	border: 1px solid #dedede;
+	background: #f9f9fa;
+}
+.company-text-frame h2 {
+	margin: 30px 0 16px;
+	color: #1d2029;
+	font-size: 22px;
+	line-height: 1.3;
+	font-weight: 700;
+}
+.company-text-frame p,
+.company-text-frame li {
+	color: #555;
+	font-size: 14px;
+	line-height: 1.6;
+}
+.company-text-frame p {
+	margin: 0 0 18px;
+}
+.company-text-frame ul {
+	margin-top: 0;
+	margin-bottom: 22px;
+}
+@media (max-width: 767px) {
+	.company-text-frame {
+		padding: 22px;
+	}
+	.company-intro-note {
+		padding: 20px 20px 4px;
+	}
+}
+</style>');
 $APPLICATION->SetPageProperty("keywords_inner", "Аврора ритуальные услуги в Ростове-на-Дону, ритуальные услуги Аврора");
 $APPLICATION->SetPageProperty("title", "О компании");
 $APPLICATION->SetPageProperty("keywords", "О компании, Аврора, похоронный дом, собственное производство");
 $APPLICATION->SetPageProperty("description", "О компании");
 $APPLICATION->SetTitle("О компании Аврора");
-?><p>
+?><div class="company-text-frame">
+<div class="company-intro-note">
+<p>
 	 Городское похоронное бюро «Аврора» создано в 2010 году. Сейчас мы занимаем одно из главных мест в сфере ритуального обслуживания и предоставляем нашим заказчикам весь спектр услуг и товаров, необходимых для погребения. Наши особенности индивидуальный и чуткий подходом к каждому заказчику, максимально качественное и достойным обслуживание, широчайший ассортимент ритуальной продукции и услуг рассчитан на потребителей разного социального уровня.
 </p>
 <p>
 	 Наше ритуальное агентство «Аврора» работает, чтобы снять со своих заказчиков лишние заботы и помочь им почтить память близкого человека, максимально облегчив организацию прощания и похорон.
 </p>
+</div>
 <h2>Комплекс ритуальных услуг включает в себя:</h2>
 <ul>
 	<li>Вызов ритуального агента</li>
@@ -43,6 +93,8 @@ $APPLICATION->SetTitle("О компании Аврора");
 <p>
 	 Наличие собственного автотранспорта позволяет предоставить услуги по установке памятников и своевременной доставке заказчикам продукции в любой населенный пункт Ростовской области.<br>
 </p>
+</div>
+<div class="company-text-frame">
 <h2>Собственное производство</h2>
 <p>
 	 Компания имея собственную производственную базу, готова предложить своим клиентам наилучшее соотношение цена/качество, поскольку не облагает свои товары и услуги дополнительными наценками, связанными с посредничеством. Мы&nbsp; приглашаем к сотрудничеству, как индивидуальных клиентов, так и партнёров по ритуальному бизнесу и предприятия любых форм собственности.
@@ -56,8 +108,4 @@ $APPLICATION->SetTitle("О компании Аврора");
 	<li>Мастерская по изготовлению и гравировке памятников из мрамора и гранита</li>
 	<li>Цех по изготовлению бетонных оснований</li>
 </ul>
-<p class="textleft">
- <br>
-</p>
-<ul>
-</ul><?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>
+</div><?require($_SERVER["DOCUMENT_ROOT"]."/bitrix/footer.php");?>

@@ -36,7 +36,7 @@
 					</div> <?// .wrapper_inner?>				
 				<?endif;?>
 					<a href="/raschet-cen-na-ritualnye-uslugi/">
-						<div title="Расcчитать стоимость похоронных услуг" class="button_toCalc btn-lg w_icons  btn btn-default transition_bg animate-load">Расcчитать стоимость похоронных услуг</div>	
+						<div title="Рассчитать стоимость оптового заказа" class="button_toCalc btn-lg w_icons  btn btn-default transition_bg animate-load">Рассчитать стоимость оптового заказа</div>	
 					</a>
 			</div>
 			 <?// #content?>
@@ -74,5 +74,120 @@
 		<?CNext::ShowPageType('search_title_component');?>
 		<?CNext::setFooterTitle();
 		CNext::showFooterBasket();?>
+		<style>
+			.button_toCalc {
+				position: fixed !important;
+				right: 28px !important;
+				bottom: 28px !important;
+				z-index: 10000 !important;
+				height: auto !important;
+				min-height: 46px !important;
+				width: 164px !important;
+				padding: 8px 12px !important;
+				font-size: 12px !important;
+				line-height: 1.2 !important;
+				white-space: normal !important;
+				color: #fff !important;
+				border-color: #282b2f !important;
+				background: #282b2f !important;
+			}
+
+			a.scroll-to-top {
+				right: 28px !important;
+				bottom: 102px !important;
+				background-color: #282b2f !important;
+			}
+		</style>
+		<script>
+			(function () {
+				if (window.avroraFloatingButtonsDocked) {
+					return;
+				}
+
+				function initDocking() {
+					var footer = document.getElementById('footer');
+					var footerGap = 18;
+					var ticking = false;
+					var buttons = [
+						{ selector: '.button_toCalc', bottom: 28, extraLift: 0 },
+						{ selector: 'a.scroll-to-top', bottom: 102, extraLift: 74 }
+					];
+
+					if (!footer) {
+						return;
+					}
+
+					window.avroraFloatingButtonsDocked = true;
+
+					function setImportantStyle(element, property, value) {
+						element.style.setProperty(property, value, 'important');
+					}
+
+					function getAbsoluteParent(element) {
+						var parent = element.parentElement;
+
+						while (parent && parent !== document.body) {
+							if (window.getComputedStyle(parent).position !== 'static') {
+								return parent;
+							}
+
+							parent = parent.parentElement;
+						}
+
+						return document.body;
+					}
+
+					function update() {
+						ticking = false;
+
+						var scrollTop = window.pageYOffset || document.documentElement.scrollTop || 0;
+						var viewportBottom = scrollTop + window.innerHeight;
+						var footerTop = footer.getBoundingClientRect().top + scrollTop;
+
+						buttons.forEach(function (button) {
+							var element = document.querySelector(button.selector);
+
+							if (!element) {
+								return;
+							}
+
+							var height = element.offsetHeight;
+							var fixedTop = viewportBottom - button.bottom - height;
+							var dockedTop = footerTop - footerGap - button.extraLift - height;
+							var offsetParent = getAbsoluteParent(element);
+							var parentRect = offsetParent.getBoundingClientRect();
+							var parentTop = parentRect.top + scrollTop;
+
+							if (fixedTop >= dockedTop) {
+								setImportantStyle(element, 'position', 'absolute');
+								setImportantStyle(element, 'top', (dockedTop - parentTop) + 'px');
+								setImportantStyle(element, 'bottom', 'auto');
+							} else {
+								setImportantStyle(element, 'position', 'fixed');
+								element.style.removeProperty('top');
+								element.style.removeProperty('bottom');
+							}
+						});
+					}
+
+					function requestUpdate() {
+						if (!ticking) {
+							ticking = true;
+							window.requestAnimationFrame(update);
+						}
+					}
+
+					update();
+					window.addEventListener('scroll', requestUpdate, { passive: true });
+					window.addEventListener('resize', requestUpdate);
+				}
+
+				if (document.readyState === 'loading') {
+					document.addEventListener('DOMContentLoaded', initDocking);
+				} else {
+					initDocking();
+				}
+			})();
+		</script>
 	</body>
 </html>

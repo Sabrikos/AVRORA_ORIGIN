@@ -1,10 +1,15 @@
 <?
 require($_SERVER["DOCUMENT_ROOT"]."/bitrix/header.php");
+$APPLICATION->AddHeadString('<style>
+.rekvizity-table tbody tr:last-child td {
+	border-bottom: 1px solid #ddd;
+}
+</style>');
 $APPLICATION->SetPageProperty("title", "Реквизиты");
 $APPLICATION->SetPageProperty("keywords", "Реквизиты");
 $APPLICATION->SetPageProperty("description", "Реквизиты");
 $APPLICATION->SetTitle("Реквизиты");
-?><table class="table table-striped">
+?><table class="table table-striped rekvizity-table">
 <tbody>
 <tr>
 	<td>

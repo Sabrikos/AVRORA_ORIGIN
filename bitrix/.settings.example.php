@@ -1,39 +1,39 @@
 <?php
 return array (
-  'session' => 
+  'session' =>
   array (
-    'value' => 
+    'value' =>
     array (
       'mode' => 'default',
     ),
     'readonly' => true,
   ),
-  'utf_mode' => 
+  'utf_mode' =>
   array (
     'value' => true,
     'readonly' => true,
   ),
-  'cache_flags' => 
+  'cache_flags' =>
   array (
-    'value' => 
+    'value' =>
     array (
       'config_options' => 3600,
       'site_domain' => 3600,
     ),
     'readonly' => false,
   ),
-  'cookies' => 
+  'cookies' =>
   array (
-    'value' => 
+    'value' =>
     array (
       'secure' => false,
       'http_only' => true,
     ),
     'readonly' => false,
   ),
-  'exception_handling' => 
+  'exception_handling' =>
   array (
-    'value' => 
+    'value' =>
     array (
       'debug' => true,
       'handled_errors_types' => 4437,
@@ -45,27 +45,27 @@ return array (
     ),
     'readonly' => false,
   ),
-  'connections' => 
+  'connections' =>
   array (
-    'value' => 
+    'value' =>
     array (
-      'default' => 
+      'default' =>
       array (
         'className' => '\\Bitrix\\Main\\DB\\MysqliConnection',
         'host' => 'localhost',
-        'database' => 'avrora',
-        'login' => 'root',
-        'password' => '',
+        'database' => 'your_database',
+        'login' => 'your_user',
+        'password' => 'your_password',
         'options' => 2,
       ),
     ),
     'readonly' => true,
   ),
-  'crypto' => 
+  'crypto' =>
   array (
-    'value' => 
+    'value' =>
     array (
-      'crypto_key' => '9f5ece07ca0ebbe32d106657a28fb551',
+      'crypto_key' => 'replace_with_local_crypto_key',
     ),
     'readonly' => true,
   ),

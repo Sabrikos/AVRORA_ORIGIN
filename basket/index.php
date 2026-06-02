@@ -22,6 +22,7 @@ $APPLICATION->SetTitle("Корзина");
 			1 => "COLOR_REF",
 		),
 		"PATH_TO_ORDER" => SITE_DIR."order/",
+		"EMPTY_BASKET_HINT_PATH" => SITE_DIR."catalog/",
 		"HIDE_COUPON" => "N",
 		"PRICE_VAT_SHOW_VALUE" => "Y",
 		"COUNT_DISCOUNT_4_ALL_QUANTITY" => "N",

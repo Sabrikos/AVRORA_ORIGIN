@@ -38,10 +38,17 @@ $iVisibleItemsMenu = ($arTheme['MAX_VISIBLE_ITEMS_MENU']['VALUE'] ? $arTheme['MA
 											<a href="<?=$arSubItem["LINK"]?>" title="<?=$arSubItem["TEXT"]?>"><span class="name"><?=$arSubItem["TEXT"]?></span><?=($arSubItem["CHILD"] && $bShowChilds ? '<span class="arrow"><i></i></span>' : '')?></a>
 											<?if($arSubItem["CHILD"] && $bShowChilds):?>
 												<?$iCountChilds = count($arSubItem["CHILD"]);?>
+												<?$bCollapseFromPlitka = (strpos($arSubItem["LINK"], 'catalog/pamyatniki-i-nadgrobiya/') !== false);?>
 												<ul class="dropdown-menu toggle_menu">
+													<?$bCollapseRest = false;?>
 													<?foreach($arSubItem["CHILD"] as $key => $arSubSubItem):?>
 														<?$bShowChilds = $arParams["MAX_LEVEL"] > 3;?>
-														<li class="menu-item <?=(++$key > $iVisibleItemsMenu ? 'collapsed' : '');?> <?=($arSubSubItem["CHILD"] && $bShowChilds ? "dropdown-submenu" : "")?> <?=($arSubSubItem["SELECTED"] ? "active" : "")?>">
+														<?
+														if($bCollapseFromPlitka && strpos($arSubSubItem["LINK"], 'catalog/pamyatniki-i-nadgrobiya/plitka/') !== false)
+															$bCollapseRest = true;
+														$bCollapsed = (++$key > $iVisibleItemsMenu || $bCollapseRest);
+														?>
+														<li class="menu-item <?=($bCollapsed ? 'collapsed' : '');?> <?=($arSubSubItem["CHILD"] && $bShowChilds ? "dropdown-submenu" : "")?> <?=($arSubSubItem["SELECTED"] ? "active" : "")?>">
 															<a href="<?=$arSubSubItem["LINK"]?>" title="<?=$arSubSubItem["TEXT"]?>"><span class="name"><?=$arSubSubItem["TEXT"]?></span></a>
 															<?if($arSubSubItem["CHILD"] && $bShowChilds):?>
 																<ul class="dropdown-menu">
@@ -55,7 +62,7 @@ $iVisibleItemsMenu = ($arTheme['MAX_VISIBLE_ITEMS_MENU']['VALUE'] ? $arTheme['MA
 															<?endif;?>
 														</li>
 													<?endforeach;?>
-													<?if($iCountChilds > $iVisibleItemsMenu && $bWideMenu):?>
+													<?if(($iCountChilds > $iVisibleItemsMenu || $bCollapseFromPlitka) && $bWideMenu):?>
 														<li><span class="colored more_items with_dropdown"><?=\Bitrix\Main\Localization\Loc::getMessage("S_MORE_ITEMS");?></span></li>
 													<?endif;?>
 												</ul>

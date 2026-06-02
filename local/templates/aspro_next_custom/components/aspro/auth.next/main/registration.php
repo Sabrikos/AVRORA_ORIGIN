@@ -43,6 +43,19 @@ $APPLICATION->SetPageProperty("TITLE_CLASS", "center");
 			$arRequiredFields[] = "PERSONAL_PHONE";
 		}
 	}
+
+	if($arTheme["LOGIN_EQUAL_EMAIL"]["VALUE"] == "Y" && is_array($_REQUEST["REGISTER"])){
+		$email = trim((string)$_REQUEST["REGISTER"]["EMAIL"]);
+		$login = trim((string)$_REQUEST["REGISTER"]["LOGIN"]);
+
+		if($email !== "" && strlen($login) < 3){
+			$_REQUEST["REGISTER"]["LOGIN"] = $email;
+
+			if(is_array($_POST["REGISTER"])){
+				$_POST["REGISTER"]["LOGIN"] = $email;
+			}
+		}
+	}
 	?>
 	<?$APPLICATION->IncludeComponent(
 		"bitrix:main.register",
