@@ -81,47 +81,23 @@ else
 	}
 
 	?>
+	<?if ($filterHistory === 'Y'):?>
 		<div class="">
 			<?
-			$nothing = !isset($_REQUEST["filter_history"]) && !isset($_REQUEST["show_all"]);
 			$clearFromLink = array("filter_history","filter_status","show_all", "show_canceled");
-
-			if ($nothing || $filterHistory === 'N')
+			?>
+			<a class="mr-4" href="<?=$APPLICATION->GetCurPageParam("", $clearFromLink, false)?>"><?echo Loc::getMessage("SPOL_TPL_CUR_ORDERS")?></a>
+			<?
+			if ($filterShowCanceled !== 'Y')
 			{
 				?>
-				<a class="mr-4" href="<?=$APPLICATION->GetCurPageParam("filter_history=Y", $clearFromLink, false)?>"><?echo Loc::getMessage("SPOL_TPL_VIEW_ORDERS_HISTORY")?></a>
+				<a class="mr-4" href="<?=$APPLICATION->GetCurPageParam("filter_history=Y&show_canceled=Y", $clearFromLink, false)?>"><?echo Loc::getMessage("SPOL_TPL_VIEW_ORDERS_CANCELED")?></a>
 				<?
-			}
-			if ($filterHistory === 'Y')
-			{
-				?>
-				<a class="mr-4" href="<?=$APPLICATION->GetCurPageParam("", $clearFromLink, false)?>"><?echo Loc::getMessage("SPOL_TPL_CUR_ORDERS")?></a>
-				<?
-				if ($filterShowCanceled === 'Y')
-				{
-					?>
-					<a class="mr-4" href="<?=$APPLICATION->GetCurPageParam("filter_history=Y", $clearFromLink, false)?>"><?echo Loc::getMessage("SPOL_TPL_VIEW_ORDERS_HISTORY")?></a>
-					<?
-				}
-				else
-				{
-					?>
-					<a class="mr-4" href="<?=$APPLICATION->GetCurPageParam("filter_history=Y&show_canceled=Y", $clearFromLink, false)?>"><?echo Loc::getMessage("SPOL_TPL_VIEW_ORDERS_CANCELED")?></a>
-					<?
-				}
 			}
 			?>
 		</div>
+	<?endif;?>
 	<?
-	if (empty($arResult['ORDERS']))
-	{
-		?>
-			<div class="">
-				<a href="<?=htmlspecialcharsbx($arParams['PATH_TO_CATALOG'])?>" class="mr-4"><?=Loc::getMessage('SPOL_TPL_LINK_TO_CATALOG')?></a>
-			</div>
-		<?
-	}
-
 	if ($filterHistory !== 'Y')
 	{
 		$paymentChangeData = array();

@@ -60,3 +60,32 @@ $APPLICATION->IncludeComponent(
 	),
 	$component
 );
+?>
+<script>
+(function () {
+	function removeEmptyOrderActions() {
+		var labels = ['Посмотреть историю заказов', 'Перейти в каталог'];
+		var wrappers = document.querySelectorAll('.personal_wrapper, .orders_wrapper, .sale-personal-section-wrapper');
+		wrappers = wrappers.length ? wrappers : [document.body];
+
+		wrappers.forEach(function (wrapper) {
+			wrapper.querySelectorAll('a').forEach(function (link) {
+				var text = link.textContent.replace(/\s+/g, ' ').trim();
+
+				if (labels.indexOf(text) === -1) {
+					return;
+				}
+
+				var block = link.closest('.row') || link.closest('.sale-personal-section-index-block') || link.parentElement || link;
+				block.remove();
+			});
+		});
+	}
+
+	if (document.readyState === 'loading') {
+		document.addEventListener('DOMContentLoaded', removeEmptyOrderActions);
+	} else {
+		removeEmptyOrderActions();
+	}
+})();
+</script>

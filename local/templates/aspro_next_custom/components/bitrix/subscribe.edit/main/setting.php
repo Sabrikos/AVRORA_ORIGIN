@@ -7,7 +7,11 @@
 <form action="<?=$arResult["FORM_ACTION"]?>" method="post">
 <?echo bitrix_sessid_post();?>
 <table width="100%" border="0" cellpadding="0" cellspacing="0" class="data-table top">
-<thead><tr><td colspan="2"><h4><?echo GetMessage("subscr_title_settings")?></h4></td></tr></thead>
+<thead><tr><td colspan="2"><h4><?echo GetMessage("subscr_title_settings")?>
+	<?if($arResult["SUBSCRIPTION"]["CONFIRMED"] == "Y" && $arResult["SUBSCRIPTION"]["ACTIVE"] == "Y"):?>
+		<span class="subscribe-status-note">Ваша рассылка активна</span>
+	<?endif;?>
+</h4></td></tr></thead>
 <tr valign="top">
 	<td class="left_blocks">
 		<div class="form-control">
@@ -16,26 +20,21 @@
 		</div>
 		<div class="adaptive more_text">
 			<div class="more_text_small">
-				<?echo GetMessage("subscr_settings_note1")?><br/>
-				<?echo GetMessage("subscr_settings_note2")?>
+				После сохранения мы отправим письмо для подтверждения рассылки.
 			</div>
 		</div>
-		<h5><?echo GetMessage("subscr_rub")?><span class="star">*</span></h5/>
-		<div class="filter label_block">
+		<h5 class="subscribe-rubrics-title"><?echo GetMessage("subscr_rub")?><span class="star">*</span>
 			<?foreach($arResult["RUBRICS"] as $itemID => $itemValue):?>
-				<input type="checkbox" name="RUB_ID[]" id="RUB_ID_<?=$itemValue["ID"]?>" value="<?=$itemValue["ID"]?>"<?if($itemValue["CHECKED"]) echo " checked"?> />
-				<label for="RUB_ID_<?=$itemValue["ID"]?>"><?=$itemValue["NAME"]?></label>
+				<?$rubricName = ($itemValue["NAME"] === "Новости магазина" ? "Акции магазина" : $itemValue["NAME"]);?>
+				<input type="hidden" name="RUB_ID[]" value="<?=$itemValue["ID"]?>" />
+				<span class="subscribe-rubric-note"><?=$rubricName?></span>
 			<?endforeach;?>
-		</div>
-		<h5><?echo GetMessage("subscr_fmt")?></h5>
-		<div class="filter label_block radio">
-			<input type="radio" name="FORMAT" id="txt" value="text"<?if($arResult["SUBSCRIPTION"]["FORMAT"] == "text") echo " checked"?> /><label for="txt"><?echo GetMessage("subscr_text")?></label>&nbsp;/&nbsp;<input type="radio" name="FORMAT" id="html" value="html"<?if($arResult["SUBSCRIPTION"]["FORMAT"] == "html") echo " checked"?> /><label for="html">HTML</label>
-		</div>
+		</h5>
+		<input type="hidden" name="FORMAT" value="<?=($arResult["SUBSCRIPTION"]["FORMAT"] == "text" ? "text" : "html")?>" />
 	</td>
 	<td class="right_blocks">
-		<div class="more_text_small">
-			<?echo GetMessage("subscr_settings_note1")?><br/>
-			<?echo GetMessage("subscr_settings_note2")?>
+		<div class="more_text_small subscribe-email-note">
+			После сохранения мы отправим письмо для подтверждения рассылки.
 		</div>
 	</td>
 </tr>
@@ -68,3 +67,20 @@
 	<input type="hidden" name="check_condition" value="YES" />
 </form>
 <br />
+<style>
+	.subscribe-edit .subscribe-email-note {
+		margin-top: 28px;
+	}
+	.subscribe-edit .subscribe-rubric-note {
+		color: #777;
+		font-size: inherit;
+		font-weight: 400;
+		margin-left: 10px;
+	}
+	.subscribe-edit .subscribe-status-note {
+		color: #777;
+		font-size: inherit;
+		font-weight: 400;
+		margin-left: 14px;
+	}
+</style>

@@ -15,13 +15,6 @@ $aMenuLinks = Array(
 		"" 
 	),
 	Array(
-		"Сменить пароль", 
-		"/personal/change-password/", 
-		Array(), 
-		Array(), 
-		"" 
-	),
-	Array(
 		"Текущие заказы", 
 		"/personal/orders/", 
 		Array(), 
@@ -50,15 +43,8 @@ $aMenuLinks = Array(
 		"" 
 	),
 	Array(
-		"Подписки", 
+		"Рассылки", 
 		"/personal/subscribe/", 
-		Array(), 
-		Array(), 
-		"" 
-	),
-	Array(
-		"Контакты", 
-		"/contacts/", 
 		Array(), 
 		Array(), 
 		"" 

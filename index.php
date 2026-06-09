@@ -362,7 +362,7 @@
           (k.async = 1),
           (k.src = r),
           a.parentNode.insertBefore(k, a));
-      })(window, document, "script", "../mc.yandex.ru/metrika/tag.js", "ym");
+      })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
 
       ym("105846172", "init", {
         clickmap: true,
@@ -5955,7 +5955,7 @@
                           window,
                           document,
                           "script",
-                          "../mc.yandex.ru/metrika/tag.js",
+                          "https://mc.yandex.ru/metrika/tag.js",
                           "ym",
                         );
 
@@ -5970,7 +5970,7 @@
                       <noscript
                         ><div>
                           <img
-                            src="../mc.yandex.ru/watch/27397844.html"
+                            src="https://mc.yandex.ru/watch/27397844"
                             style="position: absolute; left: -9999px"
                             alt=""
                           /></div
@@ -6312,26 +6312,48 @@
           return;
         }
 
+        var authorizedIcon =
+          '<svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 21 21">' +
+          '<path fill="#222" fill-rule="evenodd" d="M10.5,11.5c-3.59,0-6.5,2.46-6.5,5.5v1h13v-1C17,13.96,14.09,11.5,10.5,11.5Zm0-2A4.5,4.5,0,1,0,10.5,0a4.5,4.5,0,0,0,0,9.5Zm0-2A2.5,2.5,0,1,1,10.5,2a2.5,2.5,0,0,1,0,5.5ZM6.23,16c.68-1.45,2.34-2.5,4.27-2.5s3.59,1.05,4.27,2.5H6.23Z"/>' +
+          "</svg>";
+
         function updatePersonalLinks(state) {
           var links = document.querySelectorAll(".personal-link.dark-color");
           var isAuthorized = !!(state && state.authorized);
           var profileUrl = state && state.profileUrl ? state.profileUrl : "/personal/";
+          var displayName =
+            state && state.displayName ? state.displayName : "Мой кабинет";
 
           links.forEach(function (link) {
             link.setAttribute("href", profileUrl);
-            link.removeAttribute("data-event");
-            link.removeAttribute("data-param-type");
-            link.removeAttribute("data-name");
-            link.classList.remove("animate-load");
+            link.setAttribute("title", isAuthorized ? displayName : "Мой кабинет");
+
+            if (isAuthorized) {
+              link.removeAttribute("data-event");
+              link.removeAttribute("data-param-type");
+              link.removeAttribute("data-name");
+              link.classList.remove("animate-load");
+            }
 
             var name = link.querySelector(".name");
             if (name) {
-              name.textContent = isAuthorized ? "Мой кабинет" : "Войти";
+              name.textContent = isAuthorized ? displayName : "Войти";
             }
 
             var title = link.querySelector(".title");
             if (title) {
-              title.textContent = isAuthorized ? "" : "Мой кабинет";
+              title.textContent = "Мой кабинет";
+            }
+
+            var icon = link.querySelector(".svg-inline-cabinet");
+            if (icon) {
+              if (!icon.getAttribute("data-default-icon")) {
+                icon.setAttribute("data-default-icon", icon.innerHTML);
+              }
+
+              icon.innerHTML = isAuthorized
+                ? authorizedIcon
+                : icon.getAttribute("data-default-icon");
             }
           });
         }

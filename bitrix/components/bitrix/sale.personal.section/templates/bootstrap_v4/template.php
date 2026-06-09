@@ -88,15 +88,6 @@ if ($arParams['SHOW_SUBSCRIBE_PAGE'] === 'Y')
 	);
 }
 
-if ($arParams['SHOW_CONTACT_PAGE'] === 'Y')
-{
-	$availablePages[] = array(
-		"path" => $arParams['PATH_TO_CONTACT'],
-		"name" => Loc::getMessage("SPS_CONTACT_PAGE_NAME"),
-		"icon" => '<i class="fa fa-info-circle"></i>'
-	);
-}
-
 if (!empty($arParams['~CUSTOM_PAGES']))
 {
 	$customPagesList = CUtil::JsObjectToPhp($arParams['~CUSTOM_PAGES']);

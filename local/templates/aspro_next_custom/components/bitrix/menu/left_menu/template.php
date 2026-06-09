@@ -3,6 +3,8 @@
 <?if($arResult):?>
 	<ul class="left_menu">
 		<?foreach($arResult as $arItem):?>
+			<?if(strpos($arItem["LINK"], "/personal/change-password/") !== false) continue;?>
+			<?if($arItem["LINK"] === "/contacts/" || strpos($arItem["LINK"], "/contacts/?") === 0) continue;?>
 			<?if($arParams["MAX_LEVEL"] == 1 && $arItem["DEPTH_LEVEL"] > 1) continue;?>
 			<li class="<?if($arItem["SELECTED"]){?> current <?}?> <?=($arItem["CHILD"] ? "has-childs" :"");?> item <?=(strlen($arItem["PARAMS"]["class"]) ? $arItem["PARAMS"]["class"] : '')?>">
 				<a class="icons_fa" href="<?=$arItem["LINK"]?>">
@@ -13,6 +15,8 @@
 						<div class="child_wrapp">
 							<ul class="child">
 								<?foreach($arItem["CHILD"] as $arChildItem){?>
+									<?if(strpos($arChildItem["LINK"], "/personal/change-password/") !== false) continue;?>
+									<?if($arChildItem["LINK"] === "/contacts/" || strpos($arChildItem["LINK"], "/contacts/?") === 0) continue;?>
 									<li class="menu_item <?if($arChildItem["SELECTED"]){?> current <?}?>"><a href="<?=$arChildItem["LINK"];?>"><?=$arChildItem["TEXT"];?></a></li>
 								<?}?>
 							</ul>

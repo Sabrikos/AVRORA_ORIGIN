@@ -205,6 +205,18 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && !empty($_REQUEST['PostAction']) && c
 		else
 		{
 			//can add without authorization
+			$rsExistingSubscription = CSubscription::GetList([], ['EMAIL' => $_REQUEST['EMAIL']]);
+			if ($arExistingSubscription = $rsExistingSubscription->Fetch())
+			{
+				$ID = (int)$arExistingSubscription['ID'];
+				CSubscription::Authorize($ID);
+				if ($arExistingSubscription['CONFIRMED'] !== 'Y')
+				{
+					CSubscription::ConfirmEvent($ID);
+					$iMsg = 'SENT';
+				}
+				LocalRedirect($APPLICATION->GetCurPage() . '?ID=' . $ID . ($iMsg !== '' ? '&mess_code=' . urlencode($iMsg) : ''));
+			}
 			$arFields['ACTIVE'] = 'Y';
 			$ID = $obSubscription->Add($arFields);
 			$res = ($ID > 0);

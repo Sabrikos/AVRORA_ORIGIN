@@ -8,10 +8,6 @@
 			{
 				?><a href="<?=$arResult["CURRENT_PAGE"]?>?filter_history=N"><?echo GetMessage("STPOL_CUR_ORDERS")?></a><?
 			}
-			else
-			{
-				?><a href="<?=$arResult["CURRENT_PAGE"]?>?filter_history=Y&filter_status=F"><?echo GetMessage("STPOL_ORDERS_HISTORY")?></a><?
-			}
 			echo "<br /><br />";
 			$bNoOrder = true;
 			foreach($arResult["ORDER_BY_STATUS"] as $key => $val)
