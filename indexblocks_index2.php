@@ -1,5 +1,5 @@
 <?if(!defined("B_PROLOG_INCLUDED") || B_PROLOG_INCLUDED !== true) die();?>
-<?global $isShowSale, $isShowCatalogSections, $isShowCatalogElements, $isShowMiddleAdvBottomBanner, $isShowBlog;?>
+<?global $isShowSale, $isShowCatalogSections, $isShowCatalogElements, $isShowMiddleAdvBottomBanner;?>
 <?$APPLICATION->IncludeComponent(
 	"aspro:com.banners.next", 
 	"top_one_banner", 
@@ -104,22 +104,6 @@
 
 
 
-
-<?if($isShowBlog):?>
-	<div class="maxwidth-theme">
-		<?$APPLICATION->IncludeComponent("bitrix:main.include", ".default",
-			array(
-				"COMPONENT_TEMPLATE" => ".default",
-				"PATH" => SITE_DIR."include/mainpage/comp_blog.php",
-				"AREA_FILE_SHOW" => "file",
-				"AREA_FILE_SUFFIX" => "",
-				"AREA_FILE_RECURSIVE" => "Y",
-				"EDIT_TEMPLATE" => "standard.php"
-			),
-			false
-		);?>	
-	</div>
-<?endif;?>
 
 <?$APPLICATION->IncludeComponent("bitrix:main.include", ".default",
 	array(

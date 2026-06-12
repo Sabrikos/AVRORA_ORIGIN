@@ -27,13 +27,6 @@ $aMenuLinks = Array(
 		Array(), 
 		Array(), 
 		"" 
-	),
-	Array(
-		"Статьи", 
-		"/blog/", 
-		Array(), 
-		Array(), 
-		"" 
 	)
 );
 ?>

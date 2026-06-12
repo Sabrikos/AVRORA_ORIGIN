@@ -1,11 +1,10 @@
 <?
-global $is404, $isIndex, $isForm, $isWidePage, $isBlog, $isHideLeftBlock, $isShowTopAdvBottomBanner, $isShowFloatBanner, $isShowTizers, $isShowSale,
-$isShowBottomBanner, $isShowCompany, $isShowBrands, $isShowCatalogSections, $isShowCatalogElements, $isShowIndexLeftBlock, $isShowMiddleAdvBottomBanner, $isShowBlog,
+global $is404, $isIndex, $isForm, $isWidePage, $isHideLeftBlock, $isShowTopAdvBottomBanner, $isShowFloatBanner, $isShowTizers, $isShowSale,
+$isShowBottomBanner, $isShowCompany, $isShowBrands, $isShowCatalogSections, $isShowCatalogElements, $isShowIndexLeftBlock, $isShowMiddleAdvBottomBanner,
 $bInstagrammIndex, $bShowHeaderSimple;
 $is404 = (defined("ERROR_404") && ERROR_404 === "Y");
 $isIndex = CNext::IsMainPage();
 $isForm = CNext::IsFormPage();
-$isBlog = (CSite::inDir(SITE_DIR.'blog/') || $APPLICATION->GetProperty("BLOG_PAGE") == "Y");
 $isWidePage = ($APPLICATION->GetProperty("WIDE_PAGE") == "Y");
 $isHideLeftBlock = ($APPLICATION->GetProperty("HIDE_LEFT_BLOCK") == "Y");
 
@@ -21,8 +20,6 @@ $isShowCompany = ($arTheme["INDEX_TYPE"]["SUB_PARAMS"][$indexType]["COMPANY_TEXT
 $isShowBrands = ($arTheme["INDEX_TYPE"]["SUB_PARAMS"][$indexType]["BRANDS"]["VALUE"] != "N");
 $isShowCatalogSections = ($arTheme["INDEX_TYPE"]["SUB_PARAMS"][$indexType]["CATALOG_SECTIONS"]["VALUE"] != "N");
 $isShowCatalogElements = ($arTheme["INDEX_TYPE"]["SUB_PARAMS"][$indexType]["CATALOG_TAB"]["VALUE"] != "N");
-$isShowBlog = ($arTheme["INDEX_TYPE"]["SUB_PARAMS"][$indexType]["BLOG"]["VALUE"] != "N");
-$isShowBlog = ($arTheme["INDEX_TYPE"]["SUB_PARAMS"][$indexType]["BLOG"]["VALUE"] != "N");
 $bInstagrammIndex = (isset($arTheme["INDEX_TYPE"]["SUB_PARAMS"][$indexType]["INSTAGRAMM"]["VALUE"]) ? $arTheme["INDEX_TYPE"]["SUB_PARAMS"][$indexType]["INSTAGRAMM"]["VALUE"] != "N" : true);
 
 

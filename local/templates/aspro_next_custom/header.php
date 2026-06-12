@@ -93,7 +93,7 @@ $bIncludedModule = (\Bitrix\Main\Loader::includeModule("aspro.next"));?>
 				<div class="wrapper_inner <?=($isHideLeftBlock ? "wide_page" : "");?>">
 			<?endif;?>
 
-				<?if(($isIndex && $isShowIndexLeftBlock) || (!$isIndex && !$isHideLeftBlock) && !$isBlog):?>
+				<?if(($isIndex && $isShowIndexLeftBlock) || (!$isIndex && !$isHideLeftBlock)):?>
 					<div class="right_block <?=(defined("ERROR_404") ? "error_page" : "");?> wide_<?=CNext::ShowPageProps("HIDE_LEFT_BLOCK");?>">
 				<?endif;?>
 					<div class="middle <?=($is404 ? 'error-page' : '');?>">
@@ -103,10 +103,6 @@ $bIncludedModule = (\Bitrix\Main\Loader::includeModule("aspro.next"));?>
 								<?//h1?>
 								<?if($isHideLeftBlock && !$isWidePage):?>
 									<div class="maxwidth-theme">
-								<?endif;?>
-								<?if($isBlog):?>
-									<div class="row">
-										<div class="col-md-9 col-sm-12 col-xs-12 content-md <?=CNext::ShowPageProps("ERROR_404");?>">
 								<?endif;?>
 						<?endif;?>
 						<?CNext::checkRestartBuffer();?>

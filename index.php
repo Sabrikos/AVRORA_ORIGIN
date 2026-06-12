@@ -5880,13 +5880,6 @@
                           </div>
                         </div>
                       </div>
-                      <div class="item-link">
-                        <div class="item">
-                          <div class="title">
-                            <a href="blog/">Статьи</a>
-                          </div>
-                        </div>
-                      </div>
                     </div>
                     <div class="footer-rating">
                       <!-- noindex -->

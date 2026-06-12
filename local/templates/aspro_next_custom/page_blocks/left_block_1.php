@@ -44,14 +44,3 @@
 	),
 	false
 );?>
-<?$APPLICATION->IncludeComponent("bitrix:main.include", ".default",
-	array(
-		"COMPONENT_TEMPLATE" => ".default",
-		"PATH" => SITE_DIR."include/left_block/comp_news_articles.php",
-		"AREA_FILE_SHOW" => "file",
-		"AREA_FILE_SUFFIX" => "",
-		"AREA_FILE_RECURSIVE" => "Y",
-		"EDIT_TEMPLATE" => "include_area.php"
-	),
-	false
-);?>
